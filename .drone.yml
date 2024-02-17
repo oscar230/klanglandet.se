@@ -7,6 +7,7 @@ steps:
     image: alpine:3
     commands:
     - apk add --no-cache hugo
+    - cd ./klanglandet.se
     - hugo --minify
 
   - name: rsync-copy
