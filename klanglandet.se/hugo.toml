@@ -1,4 +1,4 @@
 baseURL = 'https://klanglandet.se/'
 languageCode = 'en-us'
 title = 'klanglandet'
-theme = 'ananke'
+theme = 'nightfall'
