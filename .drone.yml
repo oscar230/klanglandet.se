@@ -7,9 +7,8 @@ steps:
     image: alpine:3
     commands:
     - apk add --no-cache hugo git
-    - cd ./klanglandet.se/themes/ananke
-    - git pull
-    - cd ..
+    - git submodule update --init --recursive
+    - cd ./klanglandet.se
     - hugo --minify
 
   - name: rsync-copy
