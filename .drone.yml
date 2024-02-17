@@ -7,6 +7,7 @@ steps:
     image: alpine:3
     commands:
     - apk add --no-cache hugo
+    - git submodule update
     - cd ./klanglandet.se
     - hugo --minify
 
