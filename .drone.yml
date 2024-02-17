@@ -7,7 +7,7 @@ steps:
     image: alpine:3
     commands:
     - apk add --no-cache hugo
-    - hugo --minify --destination ./out
+    - hugo --minify
 
   - name: rsync-copy
     image: drillster/drone-rsync
@@ -18,7 +18,7 @@ steps:
         from_secret: ssh_username
       key:
         from_secret: ssh_key
-      source: ./out/
+      source: ./klanglandet.se/public/
       target: /var/www/klanglandet/
       recursive: true
       delete: true
