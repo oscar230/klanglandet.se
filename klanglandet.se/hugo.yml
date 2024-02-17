@@ -1,0 +1,9 @@
+baseURL: "https://klanglandet.se/"
+languageCode: en-us
+title: Klanglandet
+paginate: 5
+theme: PaperMod
+
+minify:
+  disableXML: true
+  minifyOutput: true
