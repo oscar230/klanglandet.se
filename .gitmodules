@@ -1,9 +1,0 @@
-[submodule "klanglandet.se/themes/ananke"]
-	path = klanglandet.se/themes/ananke
-	url = https://github.com/theNewDynamic/gohugo-theme-ananke.git
-[submodule "klanglandet.se/hugo-theme-nightfall"]
-	path = klanglandet.se/hugo-theme-nightfall
-	url = https://github.com/LordMathis/hugo-theme-nightfall
-[submodule "klanglandet.se/themes/PaperMod"]
-	path = klanglandet.se/themes/PaperMod
-	url = https://github.com/adityatelange/hugo-PaperMod.git

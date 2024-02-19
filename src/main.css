@@ -1,0 +1,21 @@
+body {
+    background-color: black;
+}
+article {
+    display: flex;
+    flex-direction: column; /* Stack children vertically */
+    align-items: center; /* Center items horizontally */
+    justify-content: center; /* Center items vertically in the container */
+    text-align: center; /* Center the text */
+    height: 25vh; /* Take full height of the viewport */
+    margin: 0; /* Remove default margin */
+}
+h1,h2,h3,h4,h5,p,a {
+    color: white;
+    font-family: "Akira Expanded Demo", "TS Block Bold", Arial, Helvetica, sans-serif;
+    text-align: center
+}
+p {
+    font-size: 2vw;
+    margin-top: 20px;
+}

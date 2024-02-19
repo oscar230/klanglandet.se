@@ -3,14 +3,6 @@ type: docker
 name: default
 
 steps:
-  - name: build
-    image: alpine:3
-    commands:
-    - apk add --no-cache hugo git
-    - git submodule update --init --recursive
-    - cd ./klanglandet.se
-    - hugo
-
   - name: rsync-copy
     image: drillster/drone-rsync
     settings:
@@ -20,7 +12,7 @@ steps:
         from_secret: ssh_username
       key:
         from_secret: ssh_key
-      source: ./klanglandet.se/public/
+      source: ./src/
       target: /var/www/klanglandet/
       recursive: true
       delete: true
