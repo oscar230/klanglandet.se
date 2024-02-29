@@ -14,10 +14,19 @@ body {
     background-position: center;
 }
 article {
+    display: -webkit-box;
+    display: -ms-flexbox;
     display: flex;
-    flex-direction: column; /* Stack children vertically */
-    align-items: center; /* Center items horizontally */
-    justify-content: center; /* Center items vertically in the container */
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column; /* Stack children vertically */
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center; /* Center items horizontally */
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center; /* Center items vertically in the container */
     text-align: center; /* Center the text */
     height: 100vh; /* Take full height of the viewport */
     width: 50vw;
