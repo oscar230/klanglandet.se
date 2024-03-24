@@ -1,5 +1,5 @@
 body {
-    background-color: #f7ebae;
+    background-color: #130c0b;
     overflow-y: hidden;
     /* background-image: url("resources/images/beach.jpg");
     background-size: cover;
@@ -42,10 +42,9 @@ article {
 h1,h2,h3,h4,h5,p,a {
     margin: 5px;
     padding: 5px 15px;
-    color: white;
+    color: #E0D4B7;
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;
-    text-shadow: 1px 1px 0px black;
 }
 h2,h3,h4,h5,p,a {
     text-transform: uppercase;
@@ -53,22 +52,21 @@ h2,h3,h4,h5,p,a {
 h1 {
     font-size: 9em;
     font-family: "Hey August", Arial, Helvetica, sans-serif;
-    text-shadow: 2px 2px 0px red, 4px 4px 0px green;
 }
 
-.poster {
-    height: 80vh;
+.logo {
+    height: 70vh;
     width: auto;
     max-width: 95vw;
 }
 
 .buyButton {
-    background: #fffef5;
-    border: #5e3936 2px solid;
+    background: #E0D4B7;
+    border: #5E3936 2px solid;
     border-radius: 10px;
-    padding: 5px;
+    padding: 8px;
 
-    color: #5e3936;
+    color: #5E3936;
     font-size: x-large;
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;
@@ -77,7 +75,9 @@ h1 {
 }
 
 .buyButton:hover {
-    background: #5e3936;
-    border-color: #fffef5;
-    color: #fffef5;
+    background: #FFFEF5;
+}
+
+a:hover {
+    color: #FFFEF5;
 }
