@@ -1,10 +1,6 @@
 body {
     background-color: #130c0b;
     overflow-y: hidden;
-    /* background-image: url("resources/images/beach.jpg");
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center; */
 }
 
 article {
@@ -26,17 +22,11 @@ article {
     width: 50vw;
     margin: auto; /* Remove default margin */
 }
-@media only screen and (max-width: 1300px) {
-    article {
-        height: 100vh; /* Take full height of the viewport */
-        width: 75vw;
-    }
-}
-@media only screen and (max-width: 500px) {
-    article {
-        height: 100vh; /* Take full height of the viewport */
-        width: 100vw;
-    }
+
+.logo {
+    height: 70vh;
+    width: auto;
+    max-width: 95vw;
 }
 
 h1,h2,h3,h4,h5,p,a {
@@ -45,26 +35,18 @@ h1,h2,h3,h4,h5,p,a {
     color: #E0D4B7;
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;
-}
-h2,h3,h4,h5,p,a {
     text-transform: uppercase;
 }
-h1 {
-    font-size: 9em;
-    font-family: "Hey August", Arial, Helvetica, sans-serif;
-}
 
-.logo {
-    height: 70vh;
-    width: auto;
-    max-width: 95vw;
+p,a {
+    font-size: large;
 }
 
 .buyButton {
     background: #E0D4B7;
     border: #5E3936 2px solid;
     border-radius: 10px;
-    padding: 8px;
+    padding: 8px 10px;
 
     color: #5E3936;
     font-size: x-large;
@@ -80,4 +62,38 @@ h1 {
 
 a:hover {
     color: #FFFEF5;
+}
+
+@media only screen and (max-width: 1300px) {
+    article {
+        height: 100vh; /* Take full height of the viewport */
+        width: 75vw;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    article {
+        height: 100vh;
+        width: 100vw;
+    }
+
+    .logo {
+        height: auto;
+        width: 90vw;
+        max-width: 95vw;
+    }
+
+    .buyButton {
+        border-width: 1px;
+        padding: 6px 8px;
+        font-size: large;
+    }
+
+    h1,h2,h3,h4,h5,p,a {
+        margin: 3px;
+    }
+
+    p,a {
+        font-size: medium;
+    }
 }
