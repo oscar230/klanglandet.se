@@ -16,3 +16,7 @@ steps:
       target: /var/www/klanglandet/
       recursive: true
       delete: true
+
+trigger:
+  branch:
+  - main
