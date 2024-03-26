@@ -6,6 +6,7 @@ import NoMatch from './routes/NoMatch';
 import TheFestival from './routes/TheFestival';
 import Volunteer from './routes/Volunteer';
 import { useEffect } from 'react';
+import Footer from './components/Footer';
 
 function App() {
   const params = useParams();
@@ -25,6 +26,7 @@ function App() {
         <Route path="/funktionar" element={<Volunteer />} />
         <Route path="*" element={<NoMatch />} />
       </Routes>
+      <Footer />
     </Router>
   )
 }
