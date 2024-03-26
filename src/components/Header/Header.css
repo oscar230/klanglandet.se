@@ -1,0 +1,23 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__section {
+    margin-top: 2rem;
+    display: flex;
+    gap: 2rem;
+}
+
+.header__logo {
+    max-width: 8rem;
+}
+
+.header__nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: .8rem;
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+}
