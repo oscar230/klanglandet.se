@@ -1,27 +1,30 @@
 function Curve({ color }) {
 
+    <svg width="1440" height="759" viewBox="0 0 1440 759" fill="none" xmlns="http://www.w3.org/2000/svg">
+    </svg>
+
     if (color === 'green') {
         return (
-            <svg className="curve--green" width="864" height="728" viewBox="0 0 864 728" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M375.102 553.256C564.287 553.256 803.257 645.092 863 727H1V1C12.3796 130.48 114.795 138.754 157.469 224.385C200.142 310.015 126.496 553.256 375.102 553.256Z" fill="#B0BA91" stroke="#212121" />
+            <svg className="curve--green curve" width="1440" height="759" viewBox="0 0 1440 759"  fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M374.102 585.256C563.287 585.256 802.257 677.092 862 759H0V33C11.3796 162.48 113.795 170.754 156.469 256.385C199.142 342.015 125.496 585.256 374.102 585.256Z" fill="#B0BA91" stroke="#212121" />
             </svg>
         );
     } else if (color === 'blue') {
         return (
-            <svg className="curve--blue" width="636" height="664" viewBox="0 0 636 664" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M298.424 560.629C205.693 636.384 29.8494 617.957 1 663H635V1C629.505 72.2048 576.889 237.682 459.843 308.113C313.535 396.153 391.154 484.874 298.424 560.629Z" fill="#839C8F" stroke="#212121" />
+            <svg className="curve--blue curve" width="1440" height="759" viewBox="0 0 1440 759" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1028.04 656.629C914.54 732.384 699.311 713.957 664 759H1440V97C1433.27 168.205 1368.87 333.682 1225.61 404.113C1046.54 492.153 1141.54 580.874 1028.04 656.629Z" fill="#839C8F" stroke="#212121" />
             </svg>
         );
     } else if (color === 'yellow') {
         return (
-            <svg className="curve--yellow" width="1072" height="764" viewBox="0 0 1072 764" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M252 350C232.5 227 1 123 1 0V760.943L1071 763.5C1069 754.123 1027.3 648.424 874.5 619.861C402.5 531.631 276.334 503.49 252 350Z" fill="#F7EBAE" stroke="#212121" />
+            <svg className="curve--yellow curve" width="1440" height="759" viewBox="0 0 1440 759" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M246 350.5C226.5 227.5 -5 123.5 -5 0.5V761.443L1065 764C1063 754.623 1021.3 648.924 868.5 620.361C396.5 532.131 270.334 503.99 246 350.5Z" fill="#F7EBAE" stroke="#212121" />
             </svg>
         );
     } else if (color === 'pink') {
         return (
-            <svg className="curve--pink" width="1443" height="750" viewBox="0 0 1443 750" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M677.536 633.33C466.919 718.926 67.5255 698.105 2 749H1442V1C1429.52 81.455 1310.01 268.429 1044.17 348.01C711.859 447.487 888.154 547.734 677.536 633.33Z" fill="#E8A682" stroke="#212121" />
+            <svg className="curve--pink curve" width="1440" height="759" viewBox="0 0 1440 759" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M675.536 643.33C464.919 728.926 65.5255 708.105 0 759H1440V11C1427.52 91.455 1308.01 278.429 1042.17 358.01C709.859 457.487 886.154 557.734 675.536 643.33Z" fill="#E8A682" stroke="#212121" />
             </svg>
         );
     } else {
