@@ -11,13 +11,15 @@ function Footer() {
                 <p>ÖSTANÅS, Värmland</p>
             </section>
 
+            {/* Uppdatera efter behov - kanske ta bort Om oss på första sidan för att ge plats åt line up? */}
             <nav className="footer__nav">
                 <Link to={'/festivalen'}>Festivalen</Link>
                 <Link to={'/om-oss'}>Om oss</Link>
                 <Link to={'/funktionar'}>Bli funktionär</Link>
+                <Link to={'/kontakt'}>Kontakt</Link>
             </nav>
 
-            <BuyButton>Köp biljett</BuyButton>
+            <BuyButton>Biljetter &gt;&gt;</BuyButton>
         </footer>
     );
 }

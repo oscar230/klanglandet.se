@@ -37,7 +37,8 @@ body {
   padding: 1rem;
 }
 
-h1, h2 {
+h1,
+h2 {
   font-family: var(--font-heading);
   text-transform: uppercase;
 }
@@ -85,13 +86,16 @@ img {
 #main-date {
   position: absolute;
   font-family: var(--font-heading);
-  font-size: 1.2rem;
+  font-size: 1.4rem;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  /* transform: rotateZ(180deg); */
 }
 
-@media screen and (max-width: 768px) {
+/* @media screen and (max-width: 768px) {
   #main-date {
     left: 0;
     width: 100%;
     text-align: center;
   }
-}
+} */

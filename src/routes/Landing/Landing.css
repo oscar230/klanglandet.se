@@ -68,15 +68,18 @@
 }
 
 .landing-page .curve--yellow {
-    left: 0;
+    left: -1rem;
 }
 
 .landing-page .curve--pink {
-    right: 0;
+    right: -1rem;
 }
 
 .landing-page .curve--blue {
-    right: 0;
+    right: -1rem;
+}
+.landing-page .curve--green {
+    left: -1rem;
 }
 
 @media screen and (max-width: 768px) {
@@ -111,11 +114,11 @@
     }
 
     .landing-page .curve--pink {
-        right: 2rem;
+        right: 0rem;
     }
 
     .landing-page .curve--blue {
-        right: 2rem;
+        right: 0rem;
     }
 
     .landing-page .curve--yellow {

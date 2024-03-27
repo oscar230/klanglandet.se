@@ -1,4 +1,24 @@
 .about-page {
+    position: relative;
+    height: 100vh;
+}
+.about-page .curve--blue {
+    position: absolute;
+    transform: rotateX(180deg);
+    top: -1rem;
+    right: -1rem;
+    z-index: -1;
+    max-width: 80%;
+    height: fit-content;
+}
+
+.about-page .curve--green,
+.about-page .curve--yellow {
+    position: absolute;
+    left: -1rem;
+    bottom: 0;
+    width: 70%;
+    height: fit-content;
 }
 
 .about-page__content {
@@ -6,6 +26,11 @@
     flex-direction: column;
     align-items: center;
     gap: 2rem;
-    max-width: 37.5rem;
+    max-width: 40rem;
     margin: auto;
+    height: 55vh;
+    overflow-y: scroll;
+    position: relative;
+    padding: 2rem;
+    z-index: 2;
 }

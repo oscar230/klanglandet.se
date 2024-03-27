@@ -1,16 +1,22 @@
 .header {
     display: flex;
     justify-content: space-between;
+    margin-bottom: 3rem;
 }
 
 .header__section {
-    margin-top: 2rem;
+    margin-left: 3rem;
     display: flex;
     gap: 2rem;
 }
 
 .header__logo {
     max-width: 8rem;
+    transition: transform .3s;
+}
+
+.header__logo:hover {
+    transform: scale(1.1);
 }
 
 .header__nav {
@@ -20,4 +26,5 @@
     gap: .8rem;
     font-family: var(--font-heading);
     text-transform: uppercase;
+    font-size: 1.2rem;
 }
