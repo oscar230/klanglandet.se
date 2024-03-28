@@ -7,6 +7,8 @@ import TheFestival from './routes/TheFestival';
 import Volunteer from './routes/Volunteer';
 import { useEffect } from 'react';
 import Footer from './components/Footer';
+import Contact from './routes/Contact';
+import Lineup from './routes/Lineup';
 
 function App() {
   const params = useParams();
@@ -22,6 +24,8 @@ function App() {
       <Routes>
         <Route path="/" element={<Landing />} />
         <Route path="/om-oss" element={<About />} />
+        <Route path="/kontakt" element={<Contact />} />
+        <Route path="/lineup" element={<Lineup />} />
         <Route path="/festivalen" element={<TheFestival />} />
         <Route path="/funktionar" element={<Volunteer />} />
         <Route path="*" element={<NoMatch />} />

@@ -18,6 +18,18 @@
     gap: .6rem
 }
 
+.watermark {
+    position: absolute;
+    padding-bottom: 1rem;
+    right: 1rem;
+    font-size: .8rem;
+    opacity: .3;
+    font-style: italic;
+}
+.watermark:hover {
+    opacity: 1;
+}
+
 @media screen and (max-width: 768px) {
     .footer {
         text-align: center;

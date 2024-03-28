@@ -1,0 +1,47 @@
+.mobile-nav__container {
+    height: 100vh;
+    position: absolute;
+    left: -1rem;
+    top: -1rem;
+    width: calc(100% + 2rem);
+    background-color: var(--bg-black);
+    z-index: 100;
+
+    border: 1px solid hotpink;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 3rem;
+    padding: 1rem;
+}
+
+.mobile-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+}
+.mobile-nav a {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    font-size: 2.4rem;
+}
+.mobile-nav .active {
+    color: var(--yellow)
+}
+
+.mobile-nav__container .buy-button {
+    width: 70%;
+    border-width: 2px;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    font-size: 1.3rem;
+    background-color: var(--bg-black);
+    margin-bottom: 30%;
+}
+
+.mobile-nav__logo {
+    max-width: 50%;
+}
