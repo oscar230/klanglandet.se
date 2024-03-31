@@ -15,7 +15,12 @@
 .footer__nav {
     display: flex;
     flex-direction: column;
-    gap: .6rem
+    flex-wrap: wrap;
+    gap: .6rem;
+    max-height: 6.5rem;
+}
+.footer__nav a {
+    padding: 0 1rem;
 }
 
 .watermark {
@@ -33,5 +38,8 @@
 @media screen and (max-width: 768px) {
     .footer {
         text-align: center;
+    }
+    .footer__nav {
+        max-height: none;
     }
 }

@@ -7,14 +7,6 @@ function MobileNav({ toggle }) {
     const navigate = useNavigate();
     const location = useLocation();
 
-    function navigateTo(path) {
-        // Run toggle function if the path is the same
-        if (path === location.pathname) {
-            toggle(); 
-        }
-        navigate(path);
-    }
-
     function navigateHome() {
         toggle();
         navigate('/');
@@ -29,9 +21,9 @@ function MobileNav({ toggle }) {
                 transition={{ duration: .5, type: "spring", stiffness: 100 }}
                 className="mobile-nav"
             >
-                <Link to={'/festivalen'} onClick={() => navigateTo('/festivalen')} className={location.pathname === '/festivalen' ? 'active' : ''}>Festivalen</Link>
-                <Link to={'/om-oss'} onClick={() => navigateTo('/om-oss')} className={location.pathname === '/om-oss' ? 'active' : ''}>Om oss</Link>
-                <Link to={'/funktionar'} onClick={() => navigateTo('/funktionar')} className={location.pathname === '/funktionar' ? 'active' : ''}>Bli funktionär</Link>
+                <Link to={'/festivalen'} onClick={toggle} className={location.pathname === '/festivalen' ? 'active' : ''}>Festivalen</Link>
+                <Link to={'/om-oss'} onClick={toggle} className={location.pathname === '/om-oss' ? 'active' : ''}>Om oss</Link>
+                <Link to={'/funktionar'} onClick={toggle} className={location.pathname === '/funktionar' ? 'active' : ''}>Bli funktionär</Link>
             </motion.nav>
             <BuyButton>Biljetter &gt;&gt;</BuyButton>
             <motion.figure className="mobile-nav__logo" onClick={navigateHome} whileTap={{ scale: .9 }}>

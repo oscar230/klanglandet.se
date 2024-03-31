@@ -9,6 +9,11 @@ function Header() {
     const [isOpen, setIsOpen] = useState(false);
 
     function toggleMenu() {
+        if (isOpen) {
+            document.body.style.position = 'static';
+        } else {
+            document.body.style.position = 'fixed';
+        }
         setIsOpen(!isOpen);
     }
 
@@ -51,7 +56,7 @@ function Header() {
             </header>
             {
                 isOpen && (
-                    <MobileNav toggle={setIsOpen} />
+                    <MobileNav toggle={toggleMenu} />
                 )
             }
 

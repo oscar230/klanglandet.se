@@ -1,6 +1,14 @@
 .the-festival-page {
     position: relative;
 }
+.the-festival-page h1 {
+    text-align: center;
+}
+.the-festival-page__time-and-place {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--pink)
+}
 
 .the-festival-page__content {
     display: flex;
@@ -33,7 +41,7 @@
     position: absolute;
     right: -1rem;
     bottom: 0;
-    height: 30%;
+    height: 20%;
     width: fit-content;
     z-index: -1;
 }

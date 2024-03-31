@@ -10,7 +10,11 @@ function TheFestival() {
             <Header />
             <FadeInAnimationWrapper>
                 <section className="the-festival-page__content" >
-                    <h1>Festivalen</h1>
+                    <div>
+                        <h1>Festivalen</h1>
+                        <p className="the-festival-page__time-and-place">19-21 juli 2024 | Östanås, Värmland</p>
+                    </div>
+
                     <div>
                         <p>
                             Välkommen till Klanglandet – en elektronisk musikfestival där ljud och rytm förenas i en unik upplevelse. Här, där den fantastiska naturen samspelar med pulserande fest i industrilokaler, utforskar vi elektroniska toner och melodier. Låt dig svepas med av kraften i musiken och upplev en värld där varje ljud bär på sin egen unika känsla.
