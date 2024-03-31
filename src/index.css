@@ -22,7 +22,7 @@
   --font-heading: 'Poiret One';
   --font-main: 'Poppins';
 
-  --border-radius: 1rem;
+  --border-radius: 3rem;
 }
 
 body {
@@ -56,9 +56,9 @@ p {
 button,
 .button-lookalike {
   appearance: none;
-  border: 1px solid var(--yellow);
+  border: 2px solid var(--yellow);
   background-color: transparent;
-  padding: .6rem 1.5rem;
+  padding: .6rem 2.3rem;
   border-radius: var(--border-radius);
   font-family: var(--font-main);
   text-transform: uppercase;

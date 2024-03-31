@@ -50,8 +50,7 @@
     }
 
     .buy-button {
-        width: 70%;
-        border-width: 2px;
+        min-width: 70%;
         font-size: 1.3rem;
         background-color: var(--bg-black);
         margin-bottom: 3rem;
