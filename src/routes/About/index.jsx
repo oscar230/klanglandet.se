@@ -12,7 +12,6 @@ function About() {
         <div className="about-page">
             <Header />
             <FadeInAnimationWrapper>
-                <div className="about-page__black-banner-top"></div>
                 <div className="about-page__content" >
                     <h1>Om oss</h1>
                     <p>
@@ -32,7 +31,6 @@ function About() {
                         <BuyButton>Köp biljetter</BuyButton>
                     </div>
                 </div>
-                <div className="about-page__black-banner-bottom"></div>
             </FadeInAnimationWrapper>
 
             <section className="about-page__curves">
