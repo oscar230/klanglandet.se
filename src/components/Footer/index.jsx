@@ -1,9 +1,19 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import BuyButton from "../BuyButton";
 import './Footer.css';
+import { useEffect } from "react";
 
 function Footer() {
+    // Use useLocation hook to get current location
+    const location = useLocation();
+    
+    // Scroll to top when path changes
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, [location.pathname]);
+
     const currentYear = new Date().getFullYear();
+
     return (
         <>
             <footer className="footer">
