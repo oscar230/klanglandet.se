@@ -1,0 +1,52 @@
+kind: pipeline
+type: docker
+name: default
+
+platform:
+  os: linux
+  arch: arm64
+
+steps:
+  - name: set-tag
+    image: alpine
+    commands:
+      - >
+        if [ "$DRONE_SOURCE_BRANCH" = "main" ]; then
+          echo "latest" > .tag;
+        elif [ "$DRONE_SOURCE_BRANCH" = "react-dev" ]; then
+          echo "test" > .tag;
+        else
+          echo $DRONE_SOURCE_BRANCH > .tag;
+        fi
+    when:
+      event:
+        - push
+        
+  - name: build-and-push
+    image: plugins/docker
+    settings:
+      registry: registry.e012.se
+      username:
+        from_secret: registry_username
+      password:
+        from_secret: registry_password
+      repo: registry.e012.se/grupp054/klanglandet.se
+      tags: latest
+      dockerfile: Dockerfile
+      force_tag: false
+      purge: true
+
+  - name: deploy
+    image: alpine:latest
+    environment:
+      WATCHTOWER_HOST:
+        from_secret: watchtower-host
+      WATCHTOWER_AUTH_TOKEN:
+        from_secret: watchtower-token
+    commands:
+      - apk add --no-cache curl
+      - |
+        curl -H "Authorization: Bearer $WATCHTOWER_AUTH_TOKEN" "https://$WATCHTOWER_HOST/v1/update"
+    when:
+      status:
+        - success
