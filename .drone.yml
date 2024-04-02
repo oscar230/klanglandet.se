@@ -6,6 +6,14 @@ platform:
   os: linux
   arch: arm64
 
+trigger:
+  branch:
+    - main
+    - react-dev
+    - dev
+    - test
+    - qa
+
 steps:
   - name: build-and-push
     image: plugins/docker
