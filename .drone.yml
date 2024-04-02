@@ -18,10 +18,7 @@ steps:
         else
           echo $DRONE_SOURCE_BRANCH > .tag;
         fi
-    when:
-      event:
-        - push
-        
+
   - name: build-and-push
     image: plugins/docker
     settings:
