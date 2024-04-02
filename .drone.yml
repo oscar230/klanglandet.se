@@ -7,19 +7,6 @@ platform:
   arch: arm64
 
 steps:
-  - name: set-tag
-    image: alpine
-    commands:
-      - >
-        if [ "$DRONE_SOURCE_BRANCH" = "main" ]; then
-          echo "latest" > .tag;
-        elif [ "$DRONE_SOURCE_BRANCH" = "react-dev" ]; then
-          echo "test" > .tag;
-        else
-          echo $DRONE_SOURCE_BRANCH > .tag;
-        fi
-      - echo tag=$DRONE_SOURCE_BRANCH
-
   - name: build-and-push
     image: plugins/docker
     settings:
@@ -29,7 +16,7 @@ steps:
       password:
         from_secret: registry_password
       repo: registry.e012.se/grupp054/klanglandet.se
-      tags: latest
+      tags: "${DRONE_SOURCE_BRANCH}"
       dockerfile: Dockerfile
       force_tag: false
       purge: true
