@@ -64,7 +64,7 @@
     position: absolute;
     max-width: 75%;
     bottom: 0rem;
-    height: fit-content;
+    height: auto;
 }
 
 .landing-page .curve--yellow {

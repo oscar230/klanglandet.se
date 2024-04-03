@@ -18,7 +18,7 @@
 
 .contact-page .curve {
     position: absolute;
-    height: fit-content;
+    height: auto;
     z-index: -1;
 }
 
@@ -32,7 +32,7 @@
     left: -1rem;
     bottom: 0;
     height: 50%;
-    width: fit-content;
+    width: auto;
     z-index: -1;
 }
 
@@ -42,7 +42,7 @@
         text-align: center;
     }
     .contact-page .curve--green {
-        height: fit-content;
+        height: auto;
         max-width: 100%;
     }
     .contact-page .curve--blue {
