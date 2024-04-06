@@ -1,0 +1,127 @@
+.landing-page {
+    position: relative;
+    z-index: 0;
+    min-height: 100vh;
+}
+
+.landing-page__header {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.landing-page__hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    position: relative;
+    z-index: 2;
+}
+
+.landing-page__hero figure {
+    max-width: 26rem;
+}
+
+.landing-page__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-width: 26rem;
+}
+
+.landing-page__link {
+    font-size: 2.25rem;
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+
+    transition: margin-left .3s;
+}
+
+.landing-page__link:hover {
+    margin-left: .5rem;
+}
+
+.landing-page__cta {
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    transition: gap .3s;
+}
+
+.landing-page__cta:hover {
+    gap: 2rem;
+}
+
+.landing-page__curves {
+    width: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.landing-page .curve {
+    position: absolute;
+    max-width: 75%;
+    bottom: 0rem;
+    height: auto;
+}
+
+.landing-page .curve--yellow {
+    left: -1rem;
+    max-width: 58%;
+}
+
+.landing-page .curve--pink {
+    right: -1rem;
+    max-width: 76%;
+}
+
+.landing-page .curve--blue {
+    right: -1rem;
+    max-width: 48%;
+}
+.landing-page .curve--green {
+    left: -1rem;
+    max-width: 45%;
+}
+
+@media screen and (max-width: 768px) {
+    .landing-page__hero {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .landing-page__hero figure {
+        max-width: 80%;
+        padding: 3rem 0 1rem;
+    }
+
+    .landing-page__nav {
+        align-items: center;
+    }
+
+    .landing-page__nav .buy-button {
+        margin-top: 1.5rem;
+        min-width: 70%;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        font-size: 1.3rem;
+        background-color: var(--bg-black);
+    }
+
+    .landing-page .curve--yellow {
+        max-width: 64%;
+    }
+    
+    .landing-page .curve--pink {
+        max-width: 85%;
+    }
+    
+    .landing-page .curve--blue {
+        max-width: 55%;
+    }
+    .landing-page .curve--green {
+        max-width: 52%;
+    }
+}

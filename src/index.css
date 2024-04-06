@@ -1,0 +1,105 @@
+@import './fonts/PoiretOne/stylesheet.css';
+@import './fonts/Poppins/stylesheet.css';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  color: var(--font-white);
+}
+
+:root {
+  --bg-black: #212121;
+  --font-white: #FFFEF5;
+
+  --yellow: #F7EBAE;
+  --green: #B0BA91;
+  --blue: #839C8F;
+  --pink: #E8A682;
+
+  --font-heading: 'Poiret One';
+  --font-main: 'Poppins';
+
+  --border-radius: 3rem;
+}
+
+body {
+  background-color: var(--bg-black);
+  min-height: 100vh;
+  width: 100%;
+
+  font-family: var(--font-main);
+}
+
+#root {
+  padding: 1rem;
+}
+
+h1,
+h2 {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 170%;
+  max-width: 40rem;
+}
+
+button,
+.button-lookalike {
+  appearance: none;
+  border: 2px solid var(--yellow);
+  background-color: transparent;
+  padding: .6rem 2.3rem;
+  border-radius: var(--border-radius);
+  font-family: var(--font-main);
+  text-transform: uppercase;
+  font-size: 1rem;
+
+  transition: background-color .4s, color .3s;
+}
+
+button:hover,
+.button-lookalike:hover {
+  background-color: var(--yellow);
+  color: var(--bg-black);
+  cursor: pointer;
+}
+
+
+a {
+  transition: color .2s;
+}
+
+a:hover {
+  color: var(--yellow);
+}
+
+img {
+  width: 100%;
+}
+
+#main-date {
+  position: absolute;
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  /* transform: rotateZ(180deg); */
+}
+
+/* @media screen and (max-width: 768px) {
+  #main-date {
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
+} */

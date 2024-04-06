@@ -1,0 +1,33 @@
+.lineup-page {
+    min-height: 100vh;
+}
+
+.lineup-page h1, 
+.lineup-page p {
+    text-align: center;
+    width: 100%;
+    max-width: 100%;
+}
+
+.lineup-page .curve {
+    position: absolute;
+    height: auto;
+    z-index: -1;
+}
+
+.lineup-page .curve--blue {
+    transform: rotateX(180deg);
+    top: -1rem;
+    right: -1rem;
+    max-width: 40%;
+}
+
+@media screen and (max-width: 768px) {
+    .contact-page {
+        text-align: center;
+    }
+
+    .contact-page .curve--blue {
+        max-width: 65%;
+    }
+}

@@ -1,0 +1,45 @@
+.footer {
+    display: flex;
+    padding: 3rem 4rem;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.footer__section h2 {
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.footer__nav {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: .6rem;
+    max-height: 6.5rem;
+}
+.footer__nav a {
+    padding: 0 1rem;
+}
+
+.watermark {
+    position: absolute;
+    padding-bottom: 1rem;
+    right: 1rem;
+    font-size: .8rem;
+    opacity: .3;
+    font-style: italic;
+}
+.watermark:hover {
+    opacity: 1;
+}
+
+@media screen and (max-width: 768px) {
+    .footer {
+        text-align: center;
+    }
+    .footer__nav {
+        max-height: none;
+    }
+}
