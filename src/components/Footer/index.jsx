@@ -29,6 +29,7 @@ function Footer() {
                     <Link to={'/om-oss'}>Om oss</Link>
                     <Link to={'/funktionar'}>Bli funktionär</Link>
                     <Link to={'/kontakt'}>Kontakt</Link>
+                    <Link to={'/lineup'}>Lineup</Link>
                 </nav>
 
                 <BuyButton>Biljetter &gt;&gt;</BuyButton>
