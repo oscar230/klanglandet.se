@@ -1,0 +1,95 @@
+.work-shop-page {
+    min-height: 100vh;
+    position: relative;
+}
+
+.work-shop-page h1, 
+.work-shop-page p {
+    text-align: center;
+    width: 100%;
+    max-width: 100%;
+}
+.work-shop-page h1 {
+    margin-bottom: 2rem;
+    margin-top: 4rem;
+}
+.work-shops-page__work-shops {
+    max-width: 64rem;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    max-width: 50%;
+    padding: 2rem 0;
+}
+
+
+.work-shop-page__buttons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+.lineup__volunteer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 0 5rem;
+    margin: 3rem 1rem;
+    gap: 1rem;
+}
+
+.lineup__artist {
+    padding-right: .5rem;
+}
+.lineup__artist h3 {
+    font-weight: 400;
+    transition: color .3s;
+}
+.lineup__artist.is-active h3 {
+    color: var(--pink);
+}
+.lineup__artist h3:hover {
+    cursor: pointer;
+    color: var(--yellow)
+}
+
+.work-shop-page .curve {
+    position: absolute;
+    height: auto;
+    z-index: -1;
+}
+
+.work-shop-page .curve--blue {
+    transform: rotateX(180deg);
+    top: -1rem;
+    right: -1rem;
+    max-width: 40%;
+}
+.work-shop-page .curve--pink {
+    transform: rotateY(180deg);
+    left: -1rem;
+    bottom: -1rem;
+    max-width: 40%;
+}
+
+@media screen and (max-width: 768px) {
+    .work-shop-page {
+        text-align: center;
+    }
+
+    .work-shop-page .curve--blue {
+        max-width: 65%;
+    }
+    .work-shop-page .curve--pink {
+        max-width: 65%;
+    }
+
+    .work-shop-page__artists {
+        max-width: 100%;
+        justify-content: center;
+    }
+    .button-lookalike {
+        min-width: 70%;
+        font-size: 1.3rem !important;
+    }
+}

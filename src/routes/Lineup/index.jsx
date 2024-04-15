@@ -51,7 +51,7 @@ function Lineup() {
             </div>
             {
                 activeCardIndex && artists && (
-                    <Modal artist={artists[activeCardIndex - 1]} setActiveCardIndex={setActiveCardIndex} />
+                    <Modal details={artists[activeCardIndex - 1]} setActiveCardIndex={setActiveCardIndex} />
                 )
             }
         </>

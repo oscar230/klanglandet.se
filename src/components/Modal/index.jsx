@@ -1,8 +1,8 @@
 import FadeInAnimationWrapper from '../FadeInAnimationWrapper';
 import './Modal.css';
 
-function Modal({ artist, setActiveCardIndex }) {
-    const { name, desc, imgUrl } = artist;
+function Modal({ details, setActiveCardIndex }) {
+    const { name, desc, imgUrl } = details;
     return (
         <div className="modal__backdrop">
             <FadeInAnimationWrapper>
@@ -13,9 +13,12 @@ function Modal({ artist, setActiveCardIndex }) {
                             <path d="M21.4 23L16 17.6L10.6 23L9 21.4L14.4 16L9 10.6L10.6 9L16 14.4L21.4 9L23 10.6L17.6 16L23 21.4L21.4 23Z" fill="white" />
                         </svg>
                     </div>
-                    <figure className='modal__figure'>
-                        <img src={imgUrl} />
-                    </figure>
+                    {
+                        imgUrl &&
+                        <figure className='modal__figure'>
+                            <img src={imgUrl} />
+                        </figure>
+                    }
                     <div className='modal__info'>
                         <div>
                             <h2 className='modal__h2'>{name}</h2>

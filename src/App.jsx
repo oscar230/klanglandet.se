@@ -8,6 +8,8 @@ import Volunteer from './routes/Volunteer';
 import Footer from './components/Footer';
 import Contact from './routes/Contact';
 import Lineup from './routes/Lineup';
+import WorkShops from './routes/WorkShops';
+
 
 function App() {
 
@@ -19,6 +21,7 @@ function App() {
         <Route path="/om-oss" element={<About />} />
         <Route path="/kontakt" element={<Contact />} />
         <Route path="/lineup" element={<Lineup />} />
+        <Route path="/workshops" element={<WorkShops />} />
         <Route path="/festivalen" element={<TheFestival />} />
         <Route path="/funktionar" element={<Volunteer />} />
         <Route path="*" element={<NoMatch />} />
