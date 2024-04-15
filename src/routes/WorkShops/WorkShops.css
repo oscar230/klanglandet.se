@@ -1,15 +1,15 @@
-.work-shop-page {
+.work-shops-page {
     min-height: 100vh;
     position: relative;
 }
 
-.work-shop-page h1, 
-.work-shop-page p {
+.work-shops-page h1, 
+.work-shops-page p {
     text-align: center;
     width: 100%;
     max-width: 100%;
 }
-.work-shop-page h1 {
+.work-shops-page h1 {
     margin-bottom: 2rem;
     margin-top: 4rem;
 }
@@ -18,54 +18,48 @@
     margin: auto;
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 1rem;
     max-width: 50%;
     padding: 2rem 0;
 }
 
 
-.work-shop-page__buttons {
+.work-shops-page__button {
     display: flex;
     justify-content: center;
     margin-bottom: 3rem;
-}
-.lineup__volunteer {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 3rem 0 5rem;
-    margin: 3rem 1rem;
-    gap: 1rem;
+    margin-top: 3rem;
 }
 
-.lineup__artist {
+.work-shops__work-shop {
     padding-right: .5rem;
 }
-.lineup__artist h3 {
+.work-shops__work-shop h3 {
     font-weight: 400;
     transition: color .3s;
 }
-.lineup__artist.is-active h3 {
+.work-shops__work-shop.is-active h3 {
     color: var(--pink);
 }
-.lineup__artist h3:hover {
+.work-shops__work-shop h3:hover {
     cursor: pointer;
     color: var(--yellow)
 }
 
-.work-shop-page .curve {
+.work-shops-page .curve {
     position: absolute;
     height: auto;
     z-index: -1;
 }
 
-.work-shop-page .curve--blue {
+.work-shops-page .curve--blue {
     transform: rotateX(180deg);
     top: -1rem;
     right: -1rem;
     max-width: 40%;
 }
-.work-shop-page .curve--pink {
+.work-shops-page .curve--pink {
     transform: rotateY(180deg);
     left: -1rem;
     bottom: -1rem;
@@ -73,18 +67,18 @@
 }
 
 @media screen and (max-width: 768px) {
-    .work-shop-page {
+    .work-shops-page {
         text-align: center;
     }
 
-    .work-shop-page .curve--blue {
+    .work-shops-page .curve--blue {
         max-width: 65%;
     }
-    .work-shop-page .curve--pink {
+    .work-shops-page .curve--pink {
         max-width: 65%;
     }
 
-    .work-shop-page__artists {
+    .work-shops-page__artists {
         max-width: 100%;
         justify-content: center;
     }

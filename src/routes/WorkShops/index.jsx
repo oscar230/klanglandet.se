@@ -19,11 +19,11 @@ function WorkShops() {
             <div className="work-shops-page">
                 <Header />
                 <FadeInAnimationWrapper>
-                    <h1>Work Shops</h1>
+                    <h1>Workshops</h1>
 
                     <div className="work-shops-page__work-shops">
                         {workShops && workShops.map(workShop => {
-                            console.log('reloads')
+
                             return (
                                 <article
                                     className={`work-shops__work-shop ${activeCardIndex === workShop.id ? 'is-active' : ''}`}

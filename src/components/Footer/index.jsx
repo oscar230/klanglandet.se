@@ -30,6 +30,7 @@ function Footer() {
                     <Link to={'/funktionar'}>Bli funktionär</Link>
                     <Link to={'/kontakt'}>Kontakt</Link>
                     <Link to={'/lineup'}>Lineup</Link>
+                    <Link to={'/workshops'}>Workshops</Link>
                 </nav>
 
                 <BuyButton>Biljetter &gt;&gt;</BuyButton>
