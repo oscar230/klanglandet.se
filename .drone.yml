@@ -15,7 +15,7 @@ trigger:
     - qa
 
 steps:
-  - name: compress
+  - name: compress-images
     image: alpine:3
     commands:
       - apk update && apk add jpegoptim optipng
