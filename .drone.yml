@@ -15,6 +15,12 @@ trigger:
     - qa
 
 steps:
+  - name: compress
+    image: alpine:3
+    commands:
+      - apk update && apk add jpegoptim optipng
+      - find . -type f \( -iname \*.jpg -o -iname \*.jpeg -o -iname \*.png \) -exec jpegoptim --strip-all {} \; -exec optipng -o7 {} \;
+
   - name: build-and-push
     image: plugins/docker
     settings:
