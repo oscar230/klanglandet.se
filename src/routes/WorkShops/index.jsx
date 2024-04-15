@@ -59,9 +59,9 @@ function getWorkShops() {
 
     const workShops = [
         {
-            name: 'Oskar Andersson',
+            name: 'Workshop One',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            // imgUrl: 'oscar-andersson.png'
         },
         {
             name: 'Lorem Ipsum',
@@ -106,7 +106,7 @@ function getWorkShops() {
         {
             name: 'DJ Netus',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            // imgUrl: 'oscar-andersson.png'
         },
         {
             name: 'Fermewntum',
