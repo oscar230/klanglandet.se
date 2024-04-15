@@ -21,6 +21,7 @@ FROM nginx:alpine as production
 
 # Copy the build output to replace the default nginx contents.
 COPY --from=build /app/dist /usr/share/nginx/html
+COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 # Expose port 80 to the Docker host, so we can access it
 # from the outside.
