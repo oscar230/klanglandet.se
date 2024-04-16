@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Curve from "../../components/Curve";
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import Header from "../../components/Header";
@@ -6,10 +6,14 @@ import './Lineup.css';
 import Modal from "../../components/Modal";
 import BuyButton from "../../components/BuyButton";
 import { Link } from "react-router-dom";
+import Slideshow from "../../components/Slideshow";
 
 function Lineup() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
+    // const carousel = useRef()
     const artists = getArtists();
+    const artistsInSlideshow = artists.slice(0,6);
+    console.log(artistsInSlideshow);
 
     function handleOnClick(id) {
         setActiveCardIndex(id);
@@ -22,8 +26,9 @@ function Lineup() {
                 <FadeInAnimationWrapper>
                     <h1>Lineup</h1>
                     <div className="lineup-page__slideshow">
-                        <BuyButton>Köp biljett</BuyButton>
+                        <Slideshow artistsInSlideshow={artistsInSlideshow} />
                     </div>
+                    <BuyButton>Köp biljett</BuyButton>
                     <div className="lineup-page__artists-section">
                         <h2>Alla artister</h2>
                         <div className="lineup-page__artists">
@@ -42,8 +47,8 @@ function Lineup() {
                         </div>
                     </div>
                     <div className="lineup__volunteer">
-                            <p>Vill du vara med och bidra? Bli funktionär!</p>
-                            <Link className="button-lookalike" to={'/funktionar'}>Läs mer</Link>
+                        <p>Vill du vara med och bidra? Bli funktionär!</p>
+                        <Link className="button-lookalike" to={'/funktionar'}>Läs mer</Link>
                     </div>
                 </FadeInAnimationWrapper>
                 <Curve color={'blue'} />
