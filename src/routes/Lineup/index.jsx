@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import Curve from "../../components/Curve";
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import Header from "../../components/Header";
@@ -10,9 +10,8 @@ import Slideshow from "../../components/Slideshow";
 
 function Lineup() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
-    // const carousel = useRef()
     const artists = getArtists();
-    const artistsInSlideshow = artists.slice(0,6);
+    const artistsInSlideshow = artists.slice(0, 6);
     console.log(artistsInSlideshow);
 
     function handleOnClick(id) {
@@ -26,9 +25,15 @@ function Lineup() {
                 <FadeInAnimationWrapper>
                     <h1>Lineup</h1>
                     <div className="lineup-page__slideshow">
-                        <Slideshow artistsInSlideshow={artistsInSlideshow} />
+                        <Slideshow 
+                            artistsInSlideshow={artistsInSlideshow} 
+                            setActiveCardIndex={setActiveCardIndex} 
+                            activeCardIndex={activeCardIndex}
+                        />
                     </div>
-                    <BuyButton>Köp biljett</BuyButton>
+                    <div className="lineup-page__buy-btn-container">
+                        <BuyButton>Köp biljett</BuyButton>
+                    </div>
                     <div className="lineup-page__artists-section">
                         <h2>Alla artister</h2>
                         <div className="lineup-page__artists">

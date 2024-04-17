@@ -26,6 +26,7 @@
     padding: 2rem 0;
 }
 
+.lineup-page__buy-btn-container,
 .lineup-page__slideshow {
     display: flex;
     justify-content: center;
