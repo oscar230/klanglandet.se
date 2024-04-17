@@ -96,42 +96,42 @@ function getArtists() {
         {
             name: 'Adipiscing Elit',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: '/lineup/oscar.png'
         },
         {
             name: 'Sed Vitae',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: '/lineup/oscar.png'
         },
         {
             name: 'Justo Eu Libero',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: '/lineup/oscar.png'
         },
         {
             name: 'Habitan Tris',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: '/lineup/oscar.png'
         },
         {
             name: 'Malesuada',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: '/lineup/oscar.png'
         },
         {
             name: 'DJ Netus',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: '/lineup/oscar.png'
         },
         {
             name: 'Fermewntum',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: '/lineup/oscar.png'
         },
         {
             name: 'Fusce Morbi',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: '/lineup/oscar.png'
         },
     ];
 
