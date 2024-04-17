@@ -74,24 +74,24 @@ function getArtists() {
 
     const artists = [
         {
-            name: 'Oskar Andersson',
+            name: 'Oscar',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: 'lineup/oscar.png'
         },
         {
-            name: 'Lorem Ipsum',
+            name: 'DJ Diskmachine',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: 'lineup/diskmachine.jpg'
         },
         {
-            name: 'Dolor Set',
+            name: 'Folo',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: 'lineup/olof.PNG'
         },
         {
-            name: 'Consectur',
+            name: 'Seb',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
+            imgUrl: 'lineup/seb.jpg'
         },
         {
             name: 'Adipiscing Elit',
