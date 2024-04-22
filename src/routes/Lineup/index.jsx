@@ -12,7 +12,7 @@ function Lineup() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
     const artists = getArtists();
     const artistsInSlideshow = artists.slice(0, 6);
-    console.log(artistsInSlideshow);
+    // console.log(artistsInSlideshow);
 
     function handleOnClick(id) {
         setActiveCardIndex(id);
@@ -38,7 +38,7 @@ function Lineup() {
                         <h2>Alla artister</h2>
                         <div className="lineup-page__artists">
                             {artists && artists.map(artist => {
-                                console.log('reloads')
+                                // console.log('reloads')
                                 return (
                                     <article
                                         className={`lineup__artist ${activeCardIndex === artist.id ? 'is-active' : ''}`}
@@ -51,9 +51,9 @@ function Lineup() {
                             })}
                         </div>
                     </div>
-                    <div className="lineup__volunteer">
-                        <p>Vill du vara med och bidra? Bli funktionär!</p>
-                        <Link className="button-lookalike" to={'/funktionar'}>Läs mer</Link>
+                    <div className="lineup__workshops">
+                        <p>Sugen på mer än dans? Kolla in våra workshops!</p>
+                        <Link className="button-lookalike" to={'/workshops'}>Workshops</Link>
                     </div>
                 </FadeInAnimationWrapper>
                 <Curve color={'blue'} />

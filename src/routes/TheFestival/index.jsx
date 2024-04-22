@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import BuyButton from "../../components/BuyButton";
 import Curve from "../../components/Curve";
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
@@ -32,6 +33,24 @@ function TheFestival() {
                         </p>
                     </div>
                     <BuyButton>Köp biljetter</BuyButton>
+                    <div>
+                        <h2>Lineup</h2>
+                        <p>
+                            Upptäck DJs som kommer att hålla dig dansande genom festivalen. Vi släpper kontinuerligt nya namn, så håll ögonen öppna för den senaste lineupen!
+                        </p>
+                        <div className="the-festival-page__btn-container">
+                            <Link to={'/lineup'} className="button-lookalike">Gå till lineup</Link>
+                        </div>
+                    </div>
+                    <div>
+                        <h2>Workshops</h2>
+                        <p>
+                            Utöver DJs och dans erbjuder Klanglandet olika workshops. Det finns något för alla att njuta av och lära sig av under festivalen!
+                        </p>
+                        <div className="the-festival-page__btn-container">
+                            <Link to={'/workshops'} className="button-lookalike">Gå till workshops</Link>
+                        </div>
+                    </div>
                     <div>
                         <h2>Platsen</h2>
                         <p>

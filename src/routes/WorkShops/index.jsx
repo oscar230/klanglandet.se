@@ -5,6 +5,7 @@ import Header from "../../components/Header";
 import './WorkShops.css';
 import Modal from "../../components/Modal";
 import BuyButton from "../../components/BuyButton";
+import { Link } from "react-router-dom";
 
 function WorkShops() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
@@ -22,8 +23,7 @@ function WorkShops() {
                     <h1>Workshops</h1>
 
                     <div className="work-shops-page__work-shops">
-                        {workShops && workShops.map(workShop => {
-
+                        {/* {workShops && workShops.map(workShop => {
                             return (
                                 <article
                                     className={`work-shops__work-shop ${activeCardIndex === workShop.id ? 'is-active' : ''}`}
@@ -33,11 +33,14 @@ function WorkShops() {
                                     <h3>{workShop.name}</h3>
                                 </article>
                             );
-                        })}
+                        })} */}
+                        <p>Kommer inom kort...</p>
 
                     </div>
+
                     <div className="work-shops-page__button">
-                        <BuyButton>Köp biljett</BuyButton>
+                        <p>Vill du vara med och bidra? Bli funktionär!</p>
+                        <Link className="button-lookalike" to={'/funktionar'}>Läs mer</Link>
                     </div>
 
                 </FadeInAnimationWrapper>
