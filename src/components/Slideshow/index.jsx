@@ -56,9 +56,9 @@ function Slideshow({ artistsInSlideshow, setActiveCardIndex, activeCardIndex }) 
     }
 
     function handleDrag(event, info) {
-        if (info.point.x < 0 && currentSlideIndex < numberOfSlides - 1) {
+        if (info.offset.x < 0 && currentSlideIndex < numberOfSlides - 1) {
             handleToggle(currentSlideIndex + 1);
-        } else if (info.point.x > 0 && currentSlideIndex > 0) {
+        } else if (info.offset.x > 0 && currentSlideIndex > 0) {
             handleToggle(currentSlideIndex - 1);
         }
     }
