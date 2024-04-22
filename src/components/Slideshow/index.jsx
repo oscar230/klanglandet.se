@@ -1,14 +1,15 @@
 import './Slideshow.css';
 import { useEffect, useState } from "react";
 import anime from 'animejs/lib/anime.es.js';
+import { motion } from 'framer-motion';
 
 function Slideshow({ artistsInSlideshow, setActiveCardIndex, activeCardIndex }) {
     const [isDesktop, setIsDesktop] = useState(window.innerWidth > 1024);
     const [currentSlideIndex, setCurrentSlideIndex] = useState(0);
-    // const [isAnimationPaused, setIsAnimationPaused] = useState(false);
+    const [isAnimationActive, setIsAnimationActive] = useState(true);
 
     const determineNumberOfArtistsPerSlide = () => {
-        return isDesktop ? 3 : 1; // If desktop, show three artists per slide, otherwise, one artist per slide
+        return isDesktop ? 3 : 1;
     };
 
     const numberOfArtistsPerSlide = determineNumberOfArtistsPerSlide();
@@ -22,9 +23,14 @@ function Slideshow({ artistsInSlideshow, setActiveCardIndex, activeCardIndex }) 
 
     // Start automatic slide transition when component mounts
     useEffect(() => {
-        const intervalId = setInterval(() => handleAutoSlide(), 5000);
+        const intervalId = setInterval(() => {
+            if (activeCardIndex === null && isAnimationActive) {
+                console.log('running auto slide')
+                handleAutoSlide();
+            }
+        }, 5000);
         return () => clearInterval(intervalId);
-    }, [currentSlideIndex]);
+    }, [currentSlideIndex, isAnimationActive]);
 
     // Function to handle automatic slide transition
     function handleAutoSlide() {
@@ -49,43 +55,42 @@ function Slideshow({ artistsInSlideshow, setActiveCardIndex, activeCardIndex }) 
         setCurrentSlideIndex(nextSlideIndex);
     }
 
-    function handleArtistClick(id) {
-        console.log(id);
-        setActiveCardIndex(id);
+    function handleDrag(event, info) {
+        if (info.point.x < 0 && currentSlideIndex < numberOfSlides - 1) {
+            handleToggle(currentSlideIndex + 1);
+        } else if (info.point.x > 0 && currentSlideIndex > 0) {
+            handleToggle(currentSlideIndex - 1);
+        }
     }
-
-    // // Function to pause animation when hovering over a slide
-    // function handleSlideHover() {
-    //     console.log('pause')
-    //     setIsAnimationPaused(true);
-    // }
-
-    // // Function to resume animation when mouse leaves a slide
-    // function handleSlideLeave() {
-    //     setIsAnimationPaused(false);
-    // }
 
     return (
         <>
             <div className="slide__container">
-                <div className="slides">
+                <div
+                    className="slides"
+                    onMouseEnter={() => setIsAnimationActive(false)}
+                    onMouseLeave={() => setIsAnimationActive(true)}
+                >
                     {slides.map((slideContent, index) => (
-                        <div
+                        <motion.div
+                            drag="x"
+                            onDragEnd={handleDrag}
+                            dragConstraints={{ left: -50, right: 50 }}
+                            dragSnapToOrigin={true}
+                            dragMomentum={false}
                             className={`slide ${index === currentSlideIndex ? 'active' : ''}`}
                             key={index}
-                            // onMouseEnter={handleSlideHover}
-                            // onMouseLeave={handleSlideLeave}
                         >
                             {slideContent.map((artist, artistIndex) => (
                                 <div
                                     className="slide__artist"
                                     key={artistIndex}
-                                    onClick={() => handleArtistClick(artist.id)}
+                                    onClick={() => setActiveCardIndex(artist.id)}
                                 >
                                     <img src={artist.imgUrl} />
                                 </div>
                             ))}
-                        </div>
+                        </motion.div>
                     ))}
                 </div>
                 <div className="slide__navigation">
