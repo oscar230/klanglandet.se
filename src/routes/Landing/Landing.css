@@ -103,9 +103,6 @@
 
     .landing-page__nav .buy-button {
         margin-top: 1.5rem;
-        min-width: 70%;
-        padding-top: 1rem;
-        padding-bottom: 1rem;
         font-size: 1.3rem;
         background-color: var(--bg-black);
     }
