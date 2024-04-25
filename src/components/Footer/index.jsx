@@ -2,6 +2,7 @@ import { Link, useLocation } from "react-router-dom";
 import BuyButton from "../BuyButton";
 import './Footer.css';
 import { useEffect } from "react";
+import SocialMedia from "../SocialMedia";
 
 function Footer() {
     // Use useLocation hook to get current location
@@ -21,6 +22,7 @@ function Footer() {
                     <h2>Klanglandet</h2>
                     <time dateTime="2024-07-19 12:00">19-21 JULI 2024</time>
                     <p>ÖSTANÅS, Värmland</p>
+                    <SocialMedia />
                 </section>
 
                 {/* Uppdatera efter behov - kanske ta bort Om oss på första sidan för att ge plats åt line up? */}
