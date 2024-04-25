@@ -25,7 +25,7 @@ function Slideshow({ artistsInSlideshow, setActiveCardIndex, activeCardIndex }) 
     useEffect(() => {
         const intervalId = setInterval(() => {
             if (activeCardIndex === null && isAnimationActive) {
-                console.log('running auto slide')
+                // console.log('running auto slide')
                 handleAutoSlide();
             }
         }, 5000);

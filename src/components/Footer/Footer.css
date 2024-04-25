@@ -1,6 +1,6 @@
 .footer {
     display: flex;
-    padding: 3rem 4rem;
+    padding: 6rem 2rem 4rem 2rem;
     justify-content: space-around;
     align-items: center;
     gap: 2rem;
@@ -45,5 +45,8 @@
     .footer__nav {
         max-height: none;
         align-items: center;
+    }
+    .social-media {
+        justify-content: center;
     }
 }

@@ -12,7 +12,7 @@ function Lineup() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
     const artists = getArtists();
     console.log(artists);
-    const artistsInSlideshow = artists.slice(0, 6);
+    const artistsInSlideshow = artists.slice(0, 9);
     // console.log(artistsInSlideshow);
 
     function handleOnClick(id) {
@@ -25,17 +25,22 @@ function Lineup() {
                 <Header />
                 <FadeInAnimationWrapper>
                     <h1>Lineup</h1>
-                    <p className="subtitle">Senaste släppen</p>
-                    <div className="lineup-page__slideshow">
-                        <Slideshow
-                            artistsInSlideshow={artistsInSlideshow}
-                            setActiveCardIndex={setActiveCardIndex}
-                            activeCardIndex={activeCardIndex}
-                        />
-                    </div>
-                    <div className="lineup-page__buy-btn-container">
-                        <BuyButton>Köp biljett</BuyButton>
-                    </div>
+                    {
+                        artistsInSlideshow.length >= 3 &&
+                        <>
+                            <p className="subtitle">Senaste släppen</p>
+                            <div className="lineup-page__slideshow">
+                                <Slideshow
+                                    artistsInSlideshow={artistsInSlideshow}
+                                    setActiveCardIndex={setActiveCardIndex}
+                                    activeCardIndex={activeCardIndex}
+                                />
+                            </div>
+                            <div className="lineup-page__buy-btn-container">
+                                <BuyButton>Köp biljett</BuyButton>
+                            </div>
+                        </>
+                    }
                     <div className="lineup-page__artists-section">
                         <h2>Alla artister</h2>
                         <div className="lineup-page__artists">
@@ -52,7 +57,9 @@ function Lineup() {
                                 );
                             })}
                         </div>
-                        Mer TBA...
+                        <p>
+                            Mer TBA...
+                        </p>
                     </div>
                     <div className="lineup__links">
                         <div>
@@ -63,6 +70,12 @@ function Lineup() {
                             <p>Eller vill du kanske vara med att bidra?</p>
                             <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
                         </div>
+                        {
+                            artistsInSlideshow.length < 3 &&
+                            <div className="lineup-page__buy-btn-container">
+                                <BuyButton>Köp biljett</BuyButton>
+                            </div>
+                        }
                     </div>
                 </FadeInAnimationWrapper>
                 <Curve color={'blue'} />

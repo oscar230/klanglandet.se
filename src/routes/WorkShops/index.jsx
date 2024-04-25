@@ -23,18 +23,22 @@ function WorkShops() {
                     <h1>Workshops</h1>
 
                     <div className="work-shops-page__work-shops">
-                        {workShops && workShops.map(workShop => {
-                            return (
-                                <article
-                                    className={`work-shops__work-shop ${activeCardIndex === workShop.id ? 'is-active' : ''}`}
-                                    key={workShop.id}
-                                    onClick={() => handleOnClick(workShop.id)}
-                                >
-                                    <h3 className="link">{workShop.name}</h3>
-                                </article>
-                            );
-                        })}
-                        {/* <p>Kommer inom kort...</p> */}
+                        {
+                            workShops.length > 0 ?
+                                workShops && workShops.map(workShop => {
+                                    return (
+                                        <article
+                                            className={`work-shops__work-shop ${activeCardIndex === workShop.id ? 'is-active' : ''}`}
+                                            key={workShop.id}
+                                            onClick={() => handleOnClick(workShop.id)}
+                                        >
+                                            <h3 className="link">{workShop.name}</h3>
+                                        </article>
+                                    );
+                                })
+                                :
+                                <p>Kommer inom kort...</p>
+                        }
 
                     </div>
 
@@ -58,69 +62,19 @@ function WorkShops() {
 
 // Lägg till workshops här
 // Lägg till bilden i /public mappen och lägg till bildens namn.fil i imgUrl
+// Om inge bild finns, lägg inte till imgUrl (se första objektet)
 function getWorkShops() {
 
     const workShops = [
-        {
-            name: 'Workshop One',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            // imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'Lorem Ipsum',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'Dolor Set',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'Consectur',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'Adipiscing Elit',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'Sed Vitae',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'Justo Eu Libero',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'Habitan Tris',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'Malesuada',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'DJ Netus',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            // imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'Fermewntum',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
-        },
-        {
-            name: 'Fusce Morbi',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'oscar-andersson.png'
-        },
+        // {
+        //     name: 'Workshop One',
+        //     desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
+        // },
+        // {
+        //     name: 'Lorem Ipsum',
+        //     desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
+        //     imgUrl: 'oscar-andersson.png'
+        // }
     ];
 
     // Add id based on index and return
