@@ -23,24 +23,24 @@ function WorkShops() {
                     <h1>Workshops</h1>
 
                     <div className="work-shops-page__work-shops">
-                        {/* {workShops && workShops.map(workShop => {
+                        {workShops && workShops.map(workShop => {
                             return (
                                 <article
                                     className={`work-shops__work-shop ${activeCardIndex === workShop.id ? 'is-active' : ''}`}
                                     key={workShop.id}
                                     onClick={() => handleOnClick(workShop.id)}
                                 >
-                                    <h3>{workShop.name}</h3>
+                                    <h3 className="link">{workShop.name}</h3>
                                 </article>
                             );
-                        })} */}
-                        <p>Kommer inom kort...</p>
+                        })}
+                        {/* <p>Kommer inom kort...</p> */}
 
                     </div>
 
                     <div className="work-shops-page__button">
-                        <p>Vill du vara med och bidra? Bli funktionär!</p>
-                        <Link className="button-lookalike" to={'/funktionar'}>Läs mer</Link>
+                        <p>Vill du vara med och bidra?</p>
+                        <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
                     </div>
 
                 </FadeInAnimationWrapper>

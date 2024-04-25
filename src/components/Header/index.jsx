@@ -1,11 +1,11 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import BuyButton from "../BuyButton";
 import './Header.css'
 import { useState } from "react";
 import MobileNav from "../MobileNav";
 
 function Header() {
-    const [isDesktop, setIsDesktop] = useState(window.innerWidth > 768);
+    const [isDesktop, setIsDesktop] = useState(window.innerWidth > 1024);
     const [isOpen, setIsOpen] = useState(false);
 
     function toggleMenu() {
@@ -29,10 +29,10 @@ function Header() {
                     {
                         isDesktop && (
                             <nav className="header__nav">
-                                {/* <Link to={'/lineup'}>Lineup</Link> */}
-                                <Link to={'/festivalen'}>Festivalen</Link>
-                                <Link to={'/om-oss'}>Om oss</Link>
-                                <Link to={'/funktionar'}>Bli funktionär</Link>
+                                {/* <NavLink to={'/lineup'}>Lineup</NavLink> */}
+                                <NavLink to={'/festivalen'}>Festivalen</NavLink>
+                                <NavLink to={'/om-oss'}>Om oss</NavLink>
+                                <NavLink to={'/funktionar'}>Bli funktionär</NavLink>
                             </nav>
                         )
                     }
@@ -40,7 +40,7 @@ function Header() {
                 {
                     isDesktop ? (
                         <div>
-                            <BuyButton>Biljetter &gt;&gt;</BuyButton>
+                            <BuyButton>Köp biljetter</BuyButton>
                         </div>
                     ) : (
                         <div id="header__hamburger" onClick={toggleMenu} className={`${isOpen ? 'open' : ''}`}>

@@ -4,11 +4,13 @@
 .the-festival-page h1 {
     text-align: center;
 }
-.the-festival-page__time-and-place {
+/* .the-festival-page__time-and-place {
     margin: 0;
     font-size: 1rem;
-    color: var(--pink)
-}
+    color: var(--pink);
+    text-align: center;
+    padding-bottom: 2rem;
+} */
 
 .the-festival-page__content {
     display: flex;
@@ -17,6 +19,14 @@
     gap: 2rem;
     padding-bottom: 16rem;
     margin-top: 4rem;
+}
+
+.the-festival-page__content nav{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
 }
 
 .the-festival-page__content h2 {
@@ -69,7 +79,6 @@
     }
 
     .buy-button {
-        min-width: 70%;
         font-size: 1.3rem;
         background-color: var(--bg-black);
         margin-bottom: 2rem;

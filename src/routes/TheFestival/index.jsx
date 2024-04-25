@@ -13,7 +13,16 @@ function TheFestival() {
                 <section className="the-festival-page__content" >
                     <div>
                         <h1>Festivalen</h1>
-                        <p className="the-festival-page__time-and-place">19-21 juli 2024 | Östanås, Värmland</p>
+                        <p className="subtitle">19-21 juli 2024 | Östanås, Värmland</p>
+                        <nav>
+                            <Link className="link" to={'/om-oss'}>Om oss</Link>
+                            <Link className="link" to={'/lineup'}>Lineup</Link>
+                            <Link className="link" to={'/workshops'}>Workshops</Link>
+                            <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
+                            <Link className="link" to={'/kontakt'}>Kontakt</Link>
+                            {/* Lägg till mer länkar om ni vill :) */}
+                            {/* <Link className="link" to={'/bli-funktionar'}>Bli funktionär</Link> */}
+                        </nav>
                     </div>
 
                     <div>
@@ -38,18 +47,18 @@ function TheFestival() {
                         <p>
                             Upptäck DJs som kommer att hålla dig dansande genom festivalen. Vi släpper kontinuerligt nya namn, så håll ögonen öppna för den senaste lineupen!
                         </p>
-                        <div className="the-festival-page__btn-container">
-                            <Link to={'/lineup'} className="button-lookalike">Gå till lineup</Link>
-                        </div>
+                        <p>
+                            <Link to={'/lineup'} className="link" >Gå till lineup</Link>
+                        </p>
                     </div>
                     <div>
                         <h2>Workshops</h2>
                         <p>
                             Utöver DJs och dans erbjuder Klanglandet olika workshops. Det finns något för alla att njuta av och lära sig av under festivalen!
                         </p>
-                        <div className="the-festival-page__btn-container">
-                            <Link to={'/workshops'} className="button-lookalike">Gå till workshops</Link>
-                        </div>
+                        <p>
+                            <Link to={'/workshops'} className="link">Läs mer här</Link>
+                        </p>
                     </div>
                     <div>
                         <h2>Platsen</h2>

@@ -25,17 +25,17 @@ function Footer() {
 
                 {/* Uppdatera efter behov - kanske ta bort Om oss på första sidan för att ge plats åt line up? */}
                 <nav className="footer__nav">
-                    <Link to={'/festivalen'}>Festivalen</Link>
-                    <Link to={'/om-oss'}>Om oss</Link>
-                    <Link to={'/funktionar'}>Bli funktionär</Link>
-                    <Link to={'/kontakt'}>Kontakt</Link>
-                    <Link to={'/lineup'}>Lineup</Link>
-                    <Link to={'/workshops'}>Workshops</Link>
+                    <Link className="link" to={'/festivalen'}>Festivalen</Link>
+                    <Link className="link" to={'/om-oss'}>Om oss</Link>
+                    <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
+                    <Link className="link" to={'/kontakt'}>Kontakt</Link>
+                    <Link className="link" to={'/lineup'}>Lineup</Link>
+                    <Link className="link" to={'/workshops'}>Workshops</Link>
                 </nav>
 
-                <BuyButton>Biljetter &gt;&gt;</BuyButton>
+                <BuyButton>Köp biljetter</BuyButton>
             </footer>
-            <div className="watermark"><a href="https://cecilialjungquist.github.io/min-portfolio/" target="_blank">cecilialjungquist {currentYear}</a></div>
+            <div className="watermark"><a href="https://cecilialjungquist.github.io/min-portfolio/" target="_blank">producerad av cecilia ljungquist {currentYear}</a></div>
         </>
     );
 }

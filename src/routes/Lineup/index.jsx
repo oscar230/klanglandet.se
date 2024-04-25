@@ -11,6 +11,7 @@ import Slideshow from "../../components/Slideshow";
 function Lineup() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
     const artists = getArtists();
+    console.log(artists);
     const artistsInSlideshow = artists.slice(0, 6);
     // console.log(artistsInSlideshow);
 
@@ -24,10 +25,11 @@ function Lineup() {
                 <Header />
                 <FadeInAnimationWrapper>
                     <h1>Lineup</h1>
+                    <p className="subtitle">Senaste släppen</p>
                     <div className="lineup-page__slideshow">
-                        <Slideshow 
-                            artistsInSlideshow={artistsInSlideshow} 
-                            setActiveCardIndex={setActiveCardIndex} 
+                        <Slideshow
+                            artistsInSlideshow={artistsInSlideshow}
+                            setActiveCardIndex={setActiveCardIndex}
                             activeCardIndex={activeCardIndex}
                         />
                     </div>
@@ -45,15 +47,22 @@ function Lineup() {
                                         key={artist.id}
                                         onClick={() => handleOnClick(artist.id)}
                                     >
-                                        <h3>{artist.name}</h3>
+                                        <h3 className="link">{artist.name}</h3>
                                     </article>
                                 );
                             })}
                         </div>
+                        Mer TBA...
                     </div>
-                    <div className="lineup__workshops">
-                        <p>Sugen på mer än dans? Kolla in våra workshops!</p>
-                        <Link className="button-lookalike" to={'/workshops'}>Workshops</Link>
+                    <div className="lineup__links">
+                        <div>
+                            <p>Sugen på mer än dans?</p>
+                            <Link className="link" to={'/workshops'}>Kolla in våra workshops</Link>
+                        </div>
+                        <div>
+                            <p>Eller vill du kanske vara med att bidra?</p>
+                            <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
+                        </div>
                     </div>
                 </FadeInAnimationWrapper>
                 <Curve color={'blue'} />
@@ -76,70 +85,86 @@ function getArtists() {
         {
             name: 'Oscar',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'lineup/oscar.png'
+            imgUrl: 'lineup/oscar.png',
+            publishedAt: new Date('2024-04-23')
         },
         {
             name: 'DJ Diskmachine',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'lineup/diskmachine.jpg'
+            imgUrl: 'lineup/diskmachine.jpg',
+            publishedAt: new Date('2024-04-23')
         },
         {
             name: 'Folo',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'lineup/olof.PNG'
+            imgUrl: 'lineup/olof.PNG',
+            publishedAt: new Date('2024-04-25')
         },
         {
             name: 'Seb',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'lineup/seb.jpg'
+            imgUrl: 'lineup/seb.jpg',
+            publishedAt: new Date('2024-05-03')
         },
         {
             name: 'Adipiscing Elit',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png'
+            imgUrl: '/lineup/oscar.png',
+            publishedAt: new Date('2024-05-03')
         },
         {
             name: 'Sed Vitae',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png'
+            imgUrl: '/lineup/oscar.png',
+            publishedAt: new Date('2024-05-03')
         },
         {
             name: 'Justo Eu Libero',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png'
+            imgUrl: '/lineup/oscar.png',
+            publishedAt: new Date('2024-05-10')
         },
         {
             name: 'Habitan Tris',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png'
+            imgUrl: '/lineup/oscar.png',
+            publishedAt: new Date('2024-05-10')
         },
         {
             name: 'Malesuada',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png'
+            imgUrl: '/lineup/oscar.png',
+            publishedAt: new Date('2024-05-10')
         },
         {
             name: 'DJ Netus',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png'
+            imgUrl: '/lineup/oscar.png',
+            publishedAt: new Date('2024-05-17')
         },
         {
             name: 'Fermewntum',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png'
+            imgUrl: '/lineup/oscar.png',
+            publishedAt: new Date('2024-05-17')
         },
         {
             name: 'Fusce Morbi',
             desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png'
+            imgUrl: '/lineup/oscar.png',
+            publishedAt: new Date('2024-05-17')
         },
     ];
 
     // Add id based on index and return
-    return artists.map((artist, index) => ({
+    const artistsWithIds = artists.map((artist, index) => ({
         id: index + 1,
         ...artist
     }));
+
+    const today = new Date();
+
+    return artistsWithIds.filter(artist => artist.publishedAt <= today);
 }
 
 export default Lineup;

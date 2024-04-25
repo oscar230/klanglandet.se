@@ -63,7 +63,6 @@
     }
 
     .about-page .buy-button, .about-page button {
-        min-width: 70%;
         font-size: 1.3rem;
         background-color: var(--bg-black);
     }

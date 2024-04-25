@@ -23,6 +23,18 @@
     max-width: 50%;
     padding: 2rem 0;
 }
+.work-shops__work-shop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+}
+.divider {
+    height: .5rem;
+    width: .5rem;
+    background-color: pink;
+    border-radius: 50%;
+}
 
 
 .work-shops-page__button {
@@ -40,15 +52,15 @@
 }
 .work-shops__work-shop h3 {
     font-weight: 400;
-    transition: color .3s;
+    /* transition: color .3s; */
 }
 .work-shops__work-shop.is-active h3 {
     color: var(--pink);
 }
-.work-shops__work-shop h3:hover {
+/* .work-shops__work-shop h3:hover {
     cursor: pointer;
     color: var(--yellow)
-}
+} */
 
 .work-shops-page .curve {
     position: absolute;
@@ -85,8 +97,8 @@
         max-width: 100%;
         justify-content: center;
     }
-    .button-lookalike {
+    /* .button-lookalike {
         min-width: 70%;
         font-size: 1.3rem !important;
-    }
+    } */
 }
