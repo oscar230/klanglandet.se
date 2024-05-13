@@ -137,7 +137,8 @@ function getArtists() {
             name: 'Jim'
         },
         {
-            name: 'Dj Diskmachine'
+            name: 'Dj Diskmachine',
+            imgUrl: 'lineup/dj-diskmachine.png',
         },
         {
             name: 'Nayan',
@@ -187,7 +188,6 @@ function getArtists() {
         },
         {
             name: 'Schvlle',
-            desc: '',
             imgUrl: 'lineup/schvlle.png'
         },
         {
