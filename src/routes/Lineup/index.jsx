@@ -13,7 +13,7 @@ function Lineup() {
     const artists = getArtists();
     console.log(artists);
     const artistsInSlideshow = artists.slice(0, 9);
-    // console.log(artistsInSlideshow);
+    console.log(artistsInSlideshow);
 
     function handleOnClick(id) {
         setActiveCardIndex(id);
@@ -57,9 +57,6 @@ function Lineup() {
                                 );
                             })}
                         </div>
-                        <p>
-                            Mer TBA...
-                        </p>
                     </div>
                     <div className="lineup__links">
                         <div>
@@ -93,7 +90,6 @@ function Lineup() {
 // Lägg till artister här
 // Lägg till bilden i /public mappen och lägg till bildens namn.fil i imgUrl
 function getArtists() {
-
     const artists = [
         {
             name: 'Samir Yosufi',
@@ -101,7 +97,9 @@ function getArtists() {
             imgUrl: 'lineup/samir-yosufi.png',
         },
         {
-            name: 'Fred White'
+            name: 'Fred White',
+            desc: 'I have been a DJ since the early 90-ties. I have seen a lot and experienced powerful things through the years. Styles, cultures and music come and goes, but the feeling and passion for music remains. I still feel the need to control and give people a special journey and experience with timeless music. The feeling is constant and will never fade away because of the love to music.\nI also produce own music. Slow dark cinematic techno with pushing rhythms. I release most of the tracks on my own label Drevkollektivet since 2009.\nThe search for the perfect party and dance floor is still on!',
+            imgUrl: 'lineup/fred-white.png',
         },
         {
             name: 'Stockholm Steppers',
@@ -109,32 +107,9 @@ function getArtists() {
             imgUrl: 'lineup/stockholm-steppers-logo.png',
         },
         {
-            name: 'LoA',
-            desc: 'LoA är en mångfacetterad konstnär som ständigt söker nya sätt att uttrycka sig med. 2007 började hennes dj resa och har sedan dess spelat runt om i Sverige, Europa och Sydamerika. Hennes signum är att balansera olika rytmer och ljudlandskap där hon väver samman Forest och Dark psytrance.',
-            imgUrl: 'lineup/loa.png',
-        },
-        {
             name: 'HeLa',
             desc: 'Med många års erfarenhet av att spela psykedelisk musik, ger sig HeLa ut på en ny spännande musikalisk resa. Sedan 2018 har hon fördjupat sig i technons hypnotiska sfär.\nI sina musiksets skapar HeLa ett ljudlandskap som är lika förtrollande som kraftfullt. Hon väver ihop lager av pulserande baser, eteriska syntar och rytmer, vilket skapar en hypnotisk atmosfär som fångar lyssnaren och förför dem till dans.',
             imgUrl: 'lineup/hela.png',
-        },
-        {
-            name: 'Dj Kugg'
-        },
-        {
-            name: 'Samira'
-        },
-        {
-            name: 'Elvira'
-        },
-        {
-            name: 'Jim'
-        },
-        {
-            name: 'Weste'
-        },
-        {
-            name: 'Jim'
         },
         {
             name: 'Dj Diskmachine',
@@ -144,6 +119,11 @@ function getArtists() {
             name: 'Nayan',
             desc: 'Om ni missat honom förr vill ni inte göra det igen, här har vi honom: Nayan!\nHan har varit aktiv inom scenen och spelat sen 2013 i England, USA och Sverige. Men för honom är erfarenheten inte lika viktig som att skapa unika stunder tillsammans med sin publik.\nNayan älskar processen av att gräva efter musik, och vrida och vända på en lista som sedan blir ett set.\nInför Klanglandet har han inspirerats av sin mor, hennes riktigt goda curry, vin, en sydindisk gubbe som dansar på en strand, bokeh Candide av Voltaire och en hemlig italiensk elektronisk legend som föddes i Florence 1968.\nDet kommer spelas en del proto-house, acid, Detroit techno, trance och progressiv house. Musik är för bra för att bara spela eller lyssna på ett par genrer.',
             imgUrl: 'lineup/nayan.png',
+        },
+        {
+            name: 'LoA',
+            desc: 'LoA är en mångfacetterad konstnär som ständigt söker nya sätt att uttrycka sig med. 2007 började hennes dj resa och har sedan dess spelat runt om i Sverige, Europa och Sydamerika. Hennes signum är att balansera olika rytmer och ljudlandskap där hon väver samman Forest och Dark psytrance.',
+            imgUrl: 'lineup/loa.png',
         },
         {
             name: 'Stream',
@@ -198,7 +178,25 @@ function getArtists() {
         },
         {
             name: 'Kirill'
-        }
+        },
+        {
+            name: 'Dj Kugg'
+        },
+        {
+            name: 'Samira'
+        },
+        {
+            name: 'Elvira'
+        },
+        {
+            name: 'Jim'
+        },
+        {
+            name: 'Weste'
+        },
+        {
+            name: 'Jim'
+        },
     ];
 
     // Add id based on index and return
@@ -207,9 +205,9 @@ function getArtists() {
         ...artist
     }));
 
-    const today = new Date();
-
-    return artistsWithIds.filter(artist => artist.publishedAt <= today);
+    return artistsWithIds;
+    // const today = new Date();
+    // return artistsWithIds.filter(artist => artist.publishedAt <= today);
 }
 
 export default Lineup;
