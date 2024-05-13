@@ -96,77 +96,109 @@ function getArtists() {
 
     const artists = [
         {
+            name: 'Samir Yosufi',
+            desc: 'Samir Yosufi är DJ, radioproducent och programledare baserad i Stockholm som bevakar dansmusik för Sveriges Radio sedan 2012.\nDu har kunnat höra honom i "P3 Klubbmix", "Kalejdoskop i P2" och "P3 med Samir Yosufi" där han agerar folkbildare och inkörsport till underjordisk klubbkultur.\nFrån festivaler som Way Out West till Kune och Gagnef, via hans hemmabas Under Bron till undergroundklubbar som Block8 och Kameleont har Samir genom åren dykt upp i dansmusikens alla kanter och vrår. Utöver att arrangera sina egna fester "Get Lifted" och "Kul å se" har han även värmt upp för världsartister som Aphex Twin, Amelie Lens, LTJ Bukem och Sonja Moonear. Just nu är han särskilt aktuell med jungleklubben "Mörkrets fasor övervunna" som han arrangerar tillsammans med Erik Friman.\nKänd för sin breda palett och ständiga nyfikenhet befinner sig Samir på konstant upptäcktsfärd i musiken. En slags genre-kameleont, vilket gör varje spelning både oväntad och unik. Det finns inga regler, bara en vibb.\nTill Klanglandet har han lovat att plocka fram sin bästa techno och house, med tonvikt på progressive och kanske lite trance. Den som lever får se!',
+            imgUrl: 'lineup/samir-yosufi.png',
+        },
+        {
+            name: 'Fred White'
+        },
+        {
+            name: 'Stockholm Steppers',
+            desc: 'De hämtar majoriteten av sin inspiration från den brittiska undergroundscenen och bjuder på en bred selection av UK Garage, Dubstep, Jungle och det mesta däremellan.\nCrewet är nystartat, men grabbarna är långt ifrån nybörjare.\nDe som följer Söön Radio lär känna igen namnen då de har gästat showen individuellt ett antal gånger under åren, men detta blir första chansen för Värmland att uppleva dem live & direct!\nPå Klanglandet kommer de ta oss på en svängig resa genom det brittiska basmusikslandskapet.\nSnöra på er era bästa dansdojjor, packa pistolfingrarna och hoppa ombord!',
+            imgUrl: 'lineup/stockholm-steppers-logo.png',
+        },
+        {
+            name: 'LoA',
+            desc: 'LoA är en mångfacetterad konstnär som ständigt söker nya sätt att uttrycka sig med. 2007 började hennes dj resa och har sedan dess spelat runt om i Sverige, Europa och Sydamerika. Hennes signum är att balansera olika rytmer och ljudlandskap där hon väver samman Forest och Dark psytrance.',
+            imgUrl: 'lineup/loa.png',
+        },
+        {
+            name: 'HeLa',
+            desc: 'Med många års erfarenhet av att spela psykedelisk musik, ger sig HeLa ut på en ny spännande musikalisk resa. Sedan 2018 har hon fördjupat sig i technons hypnotiska sfär.\nI sina musiksets skapar HeLa ett ljudlandskap som är lika förtrollande som kraftfullt. Hon väver ihop lager av pulserande baser, eteriska syntar och rytmer, vilket skapar en hypnotisk atmosfär som fångar lyssnaren och förför dem till dans.',
+            imgUrl: 'lineup/hela.png',
+        },
+        {
+            name: 'Dj Kugg'
+        },
+        {
+            name: 'Samira'
+        },
+        {
+            name: 'Elvira'
+        },
+        {
+            name: 'Jim'
+        },
+        {
+            name: 'Weste'
+        },
+        {
+            name: 'Jim'
+        },
+        {
+            name: 'Dj Diskmachine'
+        },
+        {
+            name: 'Nayan',
+            desc: 'Om ni missat honom förr vill ni inte göra det igen, här har vi honom: Nayan!\nHan har varit aktiv inom scenen och spelat sen 2013 i England, USA och Sverige. Men för honom är erfarenheten inte lika viktig som att skapa unika stunder tillsammans med sin publik.\nNayan älskar processen av att gräva efter musik, och vrida och vända på en lista som sedan blir ett set.\nInför Klanglandet har han inspirerats av sin mor, hennes riktigt goda curry, vin, en sydindisk gubbe som dansar på en strand, bokeh Candide av Voltaire och en hemlig italiensk elektronisk legend som föddes i Florence 1968.\nDet kommer spelas en del proto-house, acid, Detroit techno, trance och progressiv house. Musik är för bra för att bara spela eller lyssna på ett par genrer.',
+            imgUrl: 'lineup/nayan.png',
+        },
+        {
+            name: 'Stream',
+            desc: 'I över 16 år har Stream kurerat dansgolv både i Sverige och utomlands.\nEfter några år i Kanada, så kom han hem, och tillsammans med ett gäng andra dansmusiksentusiaster, bestämde dom sig för att ändra på det monotona utbudet av dansgolv som Karlstad hade att erbjuda. Det tog inte lång tid innan Grupp 054 hade etablerat sig som ett starkt alternativ i den värmländska undergroundscenen.\nI början av 2020 startade han skivbolaget Deepwood Records, som ett sätt att bidra till expensionen av dansmusiken i värmland, och för promota lokala talanger inom scenen.\nStream har varit med. Han vet hur man får er att dansa, och han kommer göra det även i sommar.',
+            imgUrl: 'lineup/stream.png',
+        },
+        {
+            name: 'Evvs',
+            desc: 'Vad mer kan man önska sig en solig dag än ett uppiggande Nu Disco set med: Evvs!\nDet kommer bli en modern twist på 70- och 80- talets glada disco toner för en festlig och energifylld dansstund. Ni kan förvänta er en mix av nostalgiska vibbar och contemporary sound med fokus på att hålla funkiga basgångar och glittrande synthar.',
+            imgUrl: 'lineup/evvs.png',
+        },
+        {
             name: 'Oscar',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
+            desc: 'Ni kanske har hört Oscars DJ-set på dunkla scener runtom i Karlstad, ni kanske har hört hans brutala techno i Söön Radio. På Klanglandet får ni höra Oscars acid techno och se solens strålar övergå till månens ljus iscensatt på ett pumpande dansgolv!',
             imgUrl: 'lineup/oscar.png',
-            publishedAt: new Date('2024-04-23')
         },
         {
-            name: 'DJ Diskmachine',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'lineup/diskmachine.jpg',
-            publishedAt: new Date('2024-04-23')
+            name: 'Lymmelaktig',
+            desc: 'Lymmelaktig, Dj Airbag eller the Original Rudeboy - kärt barn har många namn, och den här killen har några stycken för dom som vet. Aktiv inom undergroundkulturen sedan 2008 i olika former, men framförallt som graffitimålare med avtryck över hela världen.\nAtt leva som en graffitimålare är inte bara färgglatt och vackert. Du befinner dig ofta på mörka skitiga platser, sällan omtyckt och ofta jagad. Men där mitt i allt skiner stunder av lycka igenom, känslan av absolut frihet och att befinna sig i nuet.\nI sitt mixande hämtar han mycket inspiration från just detta. Allt från rå techno till stenhård garage och flytande dub. Det som för tankarna till rinnande vattendroppar längs en rostig tågvagn. Musik som kapslar in och omfamnar ett mörker, tillsammans med känslor av frihet och glädjen till livet.',
+            imgUrl: 'lineup/lymmelaktig.png',
         },
         {
-            name: 'Folo',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'lineup/olof.PNG',
-            publishedAt: new Date('2024-04-25')
+            name: 'Oscar',
+            desc: 'Ni kanske har hört Oscars DJ-set på dunkla scener runtom i Karlstad, ni kanske har hört hans brutala techno i Söön Radio. På Klanglandet får ni höra Oscars acid techno och se solens strålar övergå till månens ljus iscensatt på ett pumpande dansgolv!',
+            imgUrl: 'lineup/oscar.png',
         },
         {
-            name: 'Seb',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: 'lineup/seb.jpg',
-            publishedAt: new Date('2024-05-03')
+            name: 'Re-Lo',
+            desc: 'Följ med på en omvälvande upplevelse när Re-Lo levererar sina snabba basgångar. Förtrollas, förvirras och förvandlas av psytrance denna magiska kväll. Re-Lo är en bekant gestalt som har skakat löven av trädkronorna med hårda beats runtom i Värmland, nu gör han det igen och den här gången med ännu snabbare takt och knepigare melodier!',
+            imgUrl: 'lineup/re-lo.png',
         },
         {
-            name: 'Adipiscing Elit',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png',
-            publishedAt: new Date('2024-05-03')
+            name: 'Tinkerbell',
+            desc: 'Gör dig redo för en magisk upplevelse, för här kommer en scen av ren förtrollning att målas upp av ingen annan än Tinkerbell!\nMed solen som guld och gräset som en mjuk matta, sanden under dina fötter och vattnet som en spegel, tillsammans med högtalarens pulserande bas, vad mer kan behövas för att skapa ren magi?\nTinkerbell kommer att leverera en rytmisk och förförisk mix som kommer att svepa dig bort. Under hennes guidning, tillsammans med Anastra och Sanna från DAGRA Collective, kommer du att dras in i dansens oas där varje BPM kommer att kännas som ett pulsslag i din kropp.\n',
+            imgUrl: 'lineup/tinkerbell.png',
         },
         {
-            name: 'Sed Vitae',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png',
-            publishedAt: new Date('2024-05-03')
+            name: 'Joel'
         },
         {
-            name: 'Justo Eu Libero',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png',
-            publishedAt: new Date('2024-05-10')
+            name: 'Erik'
         },
         {
-            name: 'Habitan Tris',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png',
-            publishedAt: new Date('2024-05-10')
+            name: 'Schvlle',
+            desc: '',
+            imgUrl: 'lineup/schvlle.png'
         },
         {
-            name: 'Malesuada',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png',
-            publishedAt: new Date('2024-05-10')
+            name: 'Victor'
         },
         {
-            name: 'DJ Netus',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png',
-            publishedAt: new Date('2024-05-17')
+            name: 'Sjögren'
         },
         {
-            name: 'Fermewntum',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png',
-            publishedAt: new Date('2024-05-17')
-        },
-        {
-            name: 'Fusce Morbi',
-            desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-            imgUrl: '/lineup/oscar.png',
-            publishedAt: new Date('2024-05-17')
-        },
+            name: 'Kirill'
+        }
     ];
 
     // Add id based on index and return
