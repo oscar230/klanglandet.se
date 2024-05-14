@@ -161,7 +161,7 @@ function getArtists() {
             imgUrl: 'lineup/tinkerbell.png',
         },
         {
-            name: 'J.Nordstöm'
+            name: 'J.Nordström B2B Phatcap'
         },
         {
             name: 'Erik'
