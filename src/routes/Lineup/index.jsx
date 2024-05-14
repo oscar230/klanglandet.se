@@ -99,12 +99,10 @@ function getArtists() {
         {
             name: 'Fred White',
             desc: 'I have been a DJ since the early 90-ties. I have seen a lot and experienced powerful things through the years. Styles, cultures and music come and goes, but the feeling and passion for music remains. I still feel the need to control and give people a special journey and experience with timeless music. The feeling is constant and will never fade away because of the love to music.\nI also produce own music. Slow dark cinematic techno with pushing rhythms. I release most of the tracks on my own label Drevkollektivet since 2009.\nThe search for the perfect party and dance floor is still on!',
-            imgUrl: 'lineup/fred-white.png',
         },
         {
             name: 'Stockholm Steppers',
             desc: 'De hämtar majoriteten av sin inspiration från den brittiska undergroundscenen och bjuder på en bred selection av UK Garage, Dubstep, Jungle och det mesta däremellan.\nCrewet är nystartat, men grabbarna är långt ifrån nybörjare.\nDe som följer Söön Radio lär känna igen namnen då de har gästat showen individuellt ett antal gånger under åren, men detta blir första chansen för Värmland att uppleva dem live & direct!\nPå Klanglandet kommer de ta oss på en svängig resa genom det brittiska basmusikslandskapet.\nSnöra på er era bästa dansdojjor, packa pistolfingrarna och hoppa ombord!',
-            imgUrl: 'lineup/stockholm-steppers-logo.png',
         },
         {
             name: 'HeLa',
