@@ -161,7 +161,7 @@ function getArtists() {
             imgUrl: 'lineup/tinkerbell.png',
         },
         {
-            name: 'Joel'
+            name: 'J.Nordstöm'
         },
         {
             name: 'Erik'
