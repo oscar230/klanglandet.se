@@ -36,7 +36,7 @@ steps:
       purge: true
 
   - name: deploy
-    image: alpine:latest
+    image: alpine:3
     environment:
       WATCHTOWER_HOST:
         from_secret: watchtower-host
