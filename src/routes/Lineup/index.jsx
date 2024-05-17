@@ -93,20 +93,20 @@ function getArtists() {
     const artists = [
         {
             name: 'Samir Yosufi',
-            desc: 'Samir Yosufi, en framstående DJ, radioproducent och programledare från Stockholm, har varit en ikon inom svensk dansmusik sedan 2012 genom sitt arbete på Sveriges Radio. Han har lett program som "P3 Klubbmix", "Kalejdoskop i P2" och "P3 med Samir Yosufi", och fungerat som en viktig röst för att lyfta fram nya talanger och utforska olika genrer. Just nu är han aktuell med jungleklubben "Mörkrets fasor övervunna" tillsammans med Erik Friman. På Klanglandet kommer Samir att leverera det bästa av techno och house, kanske med en touch av trance. Missa inte detta elektroniska äventyr!',
+            desc: 'Inte bara en framstående DJ utan också en radioproducent och programledare från Stockholm, har sedan 2012 varit en ikon inom den svenska dansmusikscenen genom sitt arbete på Sveriges Radio. Från hans välkända program som "P3 Klubbmix" till det kultförklarade "Kalejdoskop i P2" och den populära "P3 med Samir Yosufi", har han fungerat som en folkbildare och inkörsport till den underjordiska klubbkulturen för lyssnare över hela landet. Med sina radioprogram har han delat med sig av sin passion för dansmusik, utan också varit en viktig röst för att lyfta fram nya talanger och utforska olika genrer. Hans breda erfarenhet och konstanta nyfikenhet gör varje spelning till en oväntad och unik upplevelse.Just nu är han särskilt aktuell med jungleklubben "Mörkrets fasor övervunna" som han arrangerar tillsammans med Erik Friman. På Klanglandet kommer Samir att leverera det bästa av techno och house, kanske med en touch av trance. Missa inte detta elektroniska äventyr!',
             imgUrl: '/lineup/samir-yosufi.png',
         },
         {
             name: 'Fred White',
-            desc: 'I have been a DJ since the early 90-ties. I have seen a lot and experienced powerful things through the years. Styles, cultures and music come and goes, but the feeling and passion for music remains. I still feel the need to control and give people a special journey and experience with timeless music. The feeling is constant and will never fade away because of the love to music. I also produce own music. Slow dark cinematic techno with pushing rhythms. I release most of the tracks on my own label Drevkollektivet since 2009. The search for the perfect party and dance floor is still on!',
+            desc: 'I have been a DJ since the early 90-ties. I have seen a lot and experienced powerful things through the years. Styles, cultures and music come and goes, but the feeling and passion for music remains. I still feel the need to control and give people a special journey and experience with timeless music. The feeling is constant and will never fade away because of the love to music.\nI also produce own music. Slow dark cinematic techno with pushing rhythms. I release most of the tracks on my own label Drevkollektivet since 2009.\nThe search for the perfect party and dance floor is still on!',
         },
         {
             name: 'Stockholm Steppers',
-            desc: 'De hämtar majoriteten av sin inspiration från den brittiska undergroundscenen och bjuder på en bred selection av UK Garage, Dubstep, Jungle och det mesta däremellan. Crewet är nystartat, men grabbarna är långt ifrån nybörjare. De som följer Söön Radio lär känna igen namnen då de har gästat showen individuellt ett antal gånger under åren, men detta blir första chansen för Värmland att uppleva dem live & direct! På Klanglandet kommer de ta oss på en svängig resa genom det brittiska basmusikslandskapet. Snöra på er era bästa dansdojjor, packa pistolfingrarna och hoppa ombord!',
+            desc: 'De hämtar majoriteten av sin inspiration från den brittiska undergroundscenen och bjuder på en bred selection av UK Garage, Dubstep, Jungle och det mesta däremellan.\nCrewet är nystartat, men grabbarna är långt ifrån nybörjare.\nDe som följer Söön Radio lär känna igen namnen då de har gästat showen individuellt ett antal gånger under åren, men detta blir första chansen för Värmland att uppleva dem live & direct!\nPå Klanglandet kommer de ta oss på en svängig resa genom det brittiska basmusikslandskapet.\nSnöra på er era bästa dansdojjor, packa pistolfingrarna och hoppa ombord!',
         },
         {
             name: 'HeLa',
-            desc: 'Med många års erfarenhet av att spela psykedelisk musik, ger sig HeLa ut på en ny spännande musikalisk resa. Sedan 2018 har hon fördjupat sig i technons hypnotiska sfär. I sina musiksets skapar HeLa ett ljudlandskap som är lika förtrollande som kraftfullt. Hon väver ihop lager av pulserande baser, eteriska syntar och rytmer, vilket skapar en hypnotisk atmosfär som fångar lyssnaren och förför dem till dans.',
+            desc: 'Med många års erfarenhet av att spela psykedelisk musik, ger sig HeLa ut på en ny spännande musikalisk resa. Sedan 2018 har hon fördjupat sig i technons hypnotiska sfär.\nI sina musiksets skapar HeLa ett ljudlandskap som är lika förtrollande som kraftfullt. Hon väver ihop lager av pulserande baser, eteriska syntar och rytmer, vilket skapar en hypnotisk atmosfär som fångar lyssnaren och förför dem till dans.',
             imgUrl: '/lineup/hela.png',
         },
         {
@@ -115,12 +115,12 @@ function getArtists() {
         },
         {
             name: 'Stream - Seb',
-            desc: 'I över 16 år har Stream kurerat dansgolv både i Sverige och utomlands. Efter några år i Kanada, så kom han hem, och tillsammans med ett gäng andra dansmusiksentusiaster, bestämde dom sig för att ändra på det monotona utbudet av dansgolv som Karlstad hade att erbjuda. Det tog inte lång tid innan Grupp 054 hade etablerat sig som ett starkt alternativ i den värmländska undergroundscenen. I början av 2020 startade han skivbolaget Deepwood Records, som ett sätt att bidra till expensionen av dansmusiken i värmland. Han vet hur man får er att dansa, och han kommer göra det även i sommar.',
+            desc: 'I över 16 år har Stream kurerat dansgolv både i Sverige och utomlands.\nEfter några år i Kanada, så kom han hem, och tillsammans med ett gäng andra dansmusiksentusiaster, bestämde dom sig för att ändra på det monotona utbudet av dansgolv som Karlstad hade att erbjuda. Det tog inte lång tid innan Grupp 054 hade etablerat sig som ett starkt alternativ i den värmländska undergroundscenen.\nI början av 2020 startade han skivbolaget Deepwood Records, som ett sätt att bidra till expensionen av dansmusiken i värmland, och för promota lokala talanger inom scenen.\nStream har varit med. Han vet hur man får er att dansa, och han kommer göra det även i sommar.',
             imgUrl: '/lineup/stream.png',
         },
         {
             name: 'Nayan',
-            desc: 'Om ni missat honom förr, missa inte Nayan! Aktiv sedan 2013 i England, USA och Sverige, skapar han unika stunder med sin publik. Nayan älskar att gräva efter musik och skapa setlistor. Inför Klanglandet inspireras han av sin mor, hennes goda curry, vin, en sydindisk man som dansar på en strand, boken "Candide" av Voltaire och en hemlig italiensk elektronisk legend. Förvänta er proto-house, acid, Detroit techno, trance och progressiv house. Musik är för bra för att begränsas till bara ett par genrer.',
+            desc: 'Om ni missat honom förr vill ni inte göra det igen, här har vi honom: Nayan!\nHan har varit aktiv inom scenen och spelat sen 2013 i England, USA och Sverige. Men för honom är erfarenheten inte lika viktig som att skapa unika stunder tillsammans med sin publik.\nNayan älskar processen av att gräva efter musik, och vrida och vända på en lista som sedan blir ett set.\nInför Klanglandet har han inspirerats av sin mor, hennes riktigt goda curry, vin, en sydindisk gubbe som dansar på en strand, bokeh Candide av Voltaire och en hemlig italiensk elektronisk legend som föddes i Florence 1968.\nDet kommer spelas en del proto-house, acid, Detroit techno, trance och progressiv house. Musik är för bra för att bara spela eller lyssna på ett par genrer.',
             imgUrl: '/lineup/nayan.png',
         },
         {
@@ -130,7 +130,7 @@ function getArtists() {
         },
         {
             name: 'Evvs',
-            desc: 'Vad mer kan man önska sig en solig dag än ett uppiggande Nu Disco set med: Evvs! Det kommer bli en modern twist på 70- och 80- talets glada disco toner för en festlig och energifylld dansstund. Ni kan förvänta er en mix av nostalgiska vibbar och contemporary sound med fokus på att hålla funkiga basgångar och glittrande synthar.',
+            desc: 'Vad mer kan man önska sig en solig dag än ett uppiggande Nu Disco set med: Evvs!\nDet kommer bli en modern twist på 70- och 80- talets glada disco toner för en festlig och energifylld dansstund. Ni kan förvänta er en mix av nostalgiska vibbar och contemporary sound med fokus på att hålla funkiga basgångar och glittrande synthar.',
             imgUrl: '/lineup/evvs.png',
         },
         {
@@ -140,7 +140,7 @@ function getArtists() {
         },
         {
             name: 'Lymmelaktig',
-            desc: 'Lymmelaktig, DJ Airbag eller the Original Rudeboy - kärt barn har många namn. Aktiv inom undergroundkulturen sedan 2008, främst som graffitimålare med avtryck över hela världen. Livet som graffitimålare innebär ofta att vara på mörka, skitiga platser, sällan omtyckt och ofta jagad. Men mitt i allt finns stunder av lycka, känslan av absolut frihet och att vara i nuet. I sitt mixande inspireras han av detta, med allt från rå techno till stenhård garage och flytande dub. Musik som kapslar in mörker och frihet, tillsammans med livsglädje.',
+            desc: 'Lymmelaktig, Dj Airbag eller the Original Rudeboy - kärt barn har många namn, och den här killen har några stycken för dom som vet. Aktiv inom undergroundkulturen sedan 2008 i olika former, men framförallt som graffitimålare med avtryck över hela världen.\nAtt leva som en graffitimålare är inte bara färgglatt och vackert. Du befinner dig ofta på mörka skitiga platser, sällan omtyckt och ofta jagad. Men där mitt i allt skiner stunder av lycka igenom, känslan av absolut frihet och att befinna sig i nuet.\nI sitt mixande hämtar han mycket inspiration från just detta. Allt från rå techno till stenhård garage och flytande dub. Det som för tankarna till rinnande vattendroppar längs en rostig tågvagn. Musik som kapslar in och omfamnar ett mörker, tillsammans med känslor av frihet och glädjen till livet.',
             imgUrl: '/lineup/lymmelaktig.png',
         },
         {
@@ -155,7 +155,7 @@ function getArtists() {
         },
         {
             name: 'Tinkerbell',
-            desc: 'Gör dig redo för en magisk upplevelse, för här kommer en scen av ren förtrollning att målas upp av ingen annan än Tinkerbell! Med solen som guld och gräset som en mjuk matta, sanden under dina fötter och vattnet som en spegel, tillsammans med högtalarens pulserande bas, vad mer kan behövas för att skapa ren magi? Tinkerbell kommer att leverera en rytmisk och förförisk mix som kommer att svepa dig bort. Under hennes guidning, tillsammans med Anastra och Sanna från DAGRA Collective, kommer du att dras in i dansens oas där varje BPM kommer att kännas som ett pulsslag i din kropp. ',
+            desc: 'Gör dig redo för en magisk upplevelse, för här kommer en scen av ren förtrollning att målas upp av ingen annan än Tinkerbell!\nMed solen som guld och gräset som en mjuk matta, sanden under dina fötter och vattnet som en spegel, tillsammans med högtalarens pulserande bas, vad mer kan behövas för att skapa ren magi?\nTinkerbell kommer att leverera en rytmisk och förförisk mix som kommer att svepa dig bort. Under hennes guidning, tillsammans med Anastra och Sanna från DAGRA Collective, kommer du att dras in i dansens oas där varje BPM kommer att kännas som ett pulsslag i din kropp.\n',
             imgUrl: '/lineup/tinkerbell.png',
         },
         {
