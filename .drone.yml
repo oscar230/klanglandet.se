@@ -19,7 +19,7 @@ steps:
     image: node:21-alpine
     commands:
       - apk update && apk add build-base
-      - npm install --global imagemin-cli imagemin-gifsicle
+      - npm install --global imagemin-cli imagemin-gifsicle imagemin-optipng
       - find . -type f \( -iname \*.jpg -o -iname \*.jpeg -o -iname \*.png -o -iname \*.gif \) -exec sh -c 'echo "Processing {}"; du -sh "{}"; imagemin {} > {} && du -sh "{}"' \;
 
   - name: remove-exif
