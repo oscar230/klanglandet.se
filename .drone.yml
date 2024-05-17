@@ -25,7 +25,7 @@ steps:
     image: alpine:3
     commands:
       - apk update && apk add exiftool
-      - find . -type f \( -iname \*.jpg -o -iname \*.jpeg -o -iname \*.png -o -iname \*.gif \) -exec sh -c 'echo "Processing {}"; exiftool {}; exiftool -all= {}; exiftool {} \;
+      - exiftool -all:all= -r ./ -overwrite_original
 
   - name: build-and-push
     image: plugins/docker
