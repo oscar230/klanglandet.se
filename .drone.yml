@@ -21,6 +21,12 @@ steps:
       - npm install --global imagemin-cli imagemin-gifsicle
       - find . -type f \( -iname \*.jpg -o -iname \*.jpeg -o -iname \*.png -o -iname \*.gif \) -exec sh -c 'echo "Processing {}"; du -sh "{}"; imagemin {} > {} && du -sh "{}"' \;
 
+  - name: remove-exif
+    image: alpine:3
+    commands:
+      - apk update && apk add exiftool
+      - find . -type f \( -iname \*.jpg -o -iname \*.jpeg -o -iname \*.png -o -iname \*.gif \) -exec sh -c 'echo "Processing {}"; exiftool {}; exiftool -all= {}; exiftool {} \;
+
   - name: build-and-push
     image: plugins/docker
     settings:
