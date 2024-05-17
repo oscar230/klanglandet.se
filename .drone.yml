@@ -16,10 +16,10 @@ trigger:
 
 steps:
   - name: compress-images
-    image: alpine:3
+    image: node:21-alpine
     commands:
-      - apk update && apk add jpegoptim optipng
-      - find . -type f \( -iname \*.jpg -o -iname \*.jpeg -o -iname \*.png \) -exec jpegoptim --strip-all {} \; -exec optipng -o7 {} \;
+      - npm install --global imagemin-cli
+      - find . -type f \( -iname \*.jpg -o -iname \*.jpeg -o -iname \*.png \) -exec imagemin {} \; > {} \;
 
   - name: build-and-push
     image: plugins/docker
