@@ -12,7 +12,7 @@ function Lineup() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
     const artists = getArtists();
     console.log(artists);
-    const artistsInSlideshow = artists.slice(0, 9);
+    const artistsInSlideshow = artists.filter(artist => artist.imgUrl != null).slice(0, 9);
     console.log(artistsInSlideshow);
 
     function handleOnClick(id) {
@@ -93,7 +93,7 @@ function getArtists() {
     const artists = [
         {
             name: 'Samir Yosufi',
-            desc: 'Samir Yosufi är DJ, radioproducent och programledare baserad i Stockholm som bevakar dansmusik för Sveriges Radio sedan 2012.\nDu har kunnat höra honom i "P3 Klubbmix", "Kalejdoskop i P2" och "P3 med Samir Yosufi" där han agerar folkbildare och inkörsport till underjordisk klubbkultur.\nFrån festivaler som Way Out West till Kune och Gagnef, via hans hemmabas Under Bron till undergroundklubbar som Block8 och Kameleont har Samir genom åren dykt upp i dansmusikens alla kanter och vrår. Utöver att arrangera sina egna fester "Get Lifted" och "Kul å se" har han även värmt upp för världsartister som Aphex Twin, Amelie Lens, LTJ Bukem och Sonja Moonear. Just nu är han särskilt aktuell med jungleklubben "Mörkrets fasor övervunna" som han arrangerar tillsammans med Erik Friman.\nKänd för sin breda palett och ständiga nyfikenhet befinner sig Samir på konstant upptäcktsfärd i musiken. En slags genre-kameleont, vilket gör varje spelning både oväntad och unik. Det finns inga regler, bara en vibb.\nTill Klanglandet har han lovat att plocka fram sin bästa techno och house, med tonvikt på progressive och kanske lite trance. Den som lever får se!',
+            desc: 'Inte bara en framstående DJ utan också en radioproducent och programledare från Stockholm, har sedan 2012 varit en ikon inom den svenska dansmusikscenen genom sitt arbete på Sveriges Radio. Från hans välkända program som "P3 Klubbmix" till det kultförklarade "Kalejdoskop i P2" och den populära "P3 med Samir Yosufi", har han fungerat som en folkbildare och inkörsport till den underjordiska klubbkulturen för lyssnare över hela landet. Med sina radioprogram har han delat med sig av sin passion för dansmusik, utan också varit en viktig röst för att lyfta fram nya talanger och utforska olika genrer. Hans breda erfarenhet och konstanta nyfikenhet gör varje spelning till en oväntad och unik upplevelse.Just nu är han särskilt aktuell med jungleklubben "Mörkrets fasor övervunna" som han arrangerar tillsammans med Erik Friman. På Klanglandet kommer Samir att leverera det bästa av techno och house, kanske med en touch av trance. Missa inte detta elektroniska äventyr!',
             imgUrl: 'lineup/samir-yosufi.png',
         },
         {
@@ -114,6 +114,11 @@ function getArtists() {
             imgUrl: 'lineup/dj-diskmachine.png',
         },
         {
+            name: 'Stream - Seb',
+            desc: 'I över 16 år har Stream kurerat dansgolv både i Sverige och utomlands.\nEfter några år i Kanada, så kom han hem, och tillsammans med ett gäng andra dansmusiksentusiaster, bestämde dom sig för att ändra på det monotona utbudet av dansgolv som Karlstad hade att erbjuda. Det tog inte lång tid innan Grupp 054 hade etablerat sig som ett starkt alternativ i den värmländska undergroundscenen.\nI början av 2020 startade han skivbolaget Deepwood Records, som ett sätt att bidra till expensionen av dansmusiken i värmland, och för promota lokala talanger inom scenen.\nStream har varit med. Han vet hur man får er att dansa, och han kommer göra det även i sommar.',
+            imgUrl: 'lineup/stream.png',
+        },
+        {
             name: 'Nayan',
             desc: 'Om ni missat honom förr vill ni inte göra det igen, här har vi honom: Nayan!\nHan har varit aktiv inom scenen och spelat sen 2013 i England, USA och Sverige. Men för honom är erfarenheten inte lika viktig som att skapa unika stunder tillsammans med sin publik.\nNayan älskar processen av att gräva efter musik, och vrida och vända på en lista som sedan blir ett set.\nInför Klanglandet har han inspirerats av sin mor, hennes riktigt goda curry, vin, en sydindisk gubbe som dansar på en strand, bokeh Candide av Voltaire och en hemlig italiensk elektronisk legend som föddes i Florence 1968.\nDet kommer spelas en del proto-house, acid, Detroit techno, trance och progressiv house. Musik är för bra för att bara spela eller lyssna på ett par genrer.',
             imgUrl: 'lineup/nayan.png',
@@ -122,11 +127,6 @@ function getArtists() {
             name: 'LoA',
             desc: 'LoA är en mångfacetterad konstnär som ständigt söker nya sätt att uttrycka sig med. 2007 började hennes dj resa och har sedan dess spelat runt om i Sverige, Europa och Sydamerika. Hennes signum är att balansera olika rytmer och ljudlandskap där hon väver samman Forest och Dark psytrance.',
             imgUrl: 'lineup/loa.png',
-        },
-        {
-            name: 'Stream',
-            desc: 'I över 16 år har Stream kurerat dansgolv både i Sverige och utomlands.\nEfter några år i Kanada, så kom han hem, och tillsammans med ett gäng andra dansmusiksentusiaster, bestämde dom sig för att ändra på det monotona utbudet av dansgolv som Karlstad hade att erbjuda. Det tog inte lång tid innan Grupp 054 hade etablerat sig som ett starkt alternativ i den värmländska undergroundscenen.\nI början av 2020 startade han skivbolaget Deepwood Records, som ett sätt att bidra till expensionen av dansmusiken i värmland, och för promota lokala talanger inom scenen.\nStream har varit med. Han vet hur man får er att dansa, och han kommer göra det även i sommar.',
-            imgUrl: 'lineup/stream.png',
         },
         {
             name: 'Evvs',
@@ -159,41 +159,45 @@ function getArtists() {
             imgUrl: 'lineup/tinkerbell.png',
         },
         {
-            name: 'J.Nordström B2B Phatcap'
-        },
-        {
-            name: 'Erik'
+            name: 'J.Nordström B2B Phatcap',
+            desc: 'Musik som blir kul.'
         },
         {
             name: 'Schvlle',
+            desc: 'Han är en dynamisk house/techno DJ som kännetecknas av sitt melodiska fokus. Genom sina set skapar han en atmosfär som tar lyssnaren på en resa genom lager av hypnotiska rytmer och emotionella melodier. Hans unika förmåga att balansera energi och känsla gör honom till en uppskattad artist inom den elektroniska musikscenen.',
             imgUrl: 'lineup/schvlle.png'
         },
         {
-            name: 'Victor'
+            name: 'Pinpi Airlines',
+            desc: 'Pinpi Airlines kommer bjuda på en blandning av dub, house techno disco you name it.',
+            imgUrl: 'lineup/pinpi-airlines.png',
         },
         {
-            name: 'Sjögren'
+            name: 'Dj Kugg',
+            desc: 'Kugg har snackat ihop sig med Samira och kommer fortsätta spela toner avsedda för stranden. Att dansa på stranden kräver: handtrummor, fågelljud, aukustisk-gitar-plock och svävande synthar. Dessa element utgör basfödan för livsnjutare. Med skivbacken välfylld väljer kugg plattor som får kroppen att kräva svalka. Ta med handduken ner till plajan!'
         },
         {
-            name: 'Kirill'
+            name: 'Samira Ari',
+            desc: 'Samira samlar och spelar alltifrån italodisko och electrofunk till äldre och modern house. Musiken styr och leder oftast in på avkrokar! Till klanglandet har hon med sig strandens musikaliska mästare Balearic och bjuder besökarna och Östanås magnifika natur till både vila och lite vajande strandhäng.'
         },
         {
-            name: 'Dj Kugg'
+            name: 'DJ Sunk',
+            imgUrl: 'lineup/dj-sunk.png',
         },
         {
-            name: 'Samira'
+            name: 'Sinnesslö'
         },
         {
             name: 'Elvira'
         },
         {
-            name: 'Jim'
+            name: 'Marcus Sjögren'
         },
         {
-            name: 'Weste'
+            name: 'Victor'
         },
         {
-            name: 'Jim'
+            name: 'Kirill'
         },
     ];
 
