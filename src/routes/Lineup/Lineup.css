@@ -1,5 +1,6 @@
 .lineup-page {
     min-height: 100vh;
+    position: relative;
 }
 
 .lineup-page h1, 
@@ -8,6 +9,58 @@
     width: 100%;
     max-width: 100%;
 }
+.lineup-page h1 {
+    margin-bottom: 2rem;
+    margin-top: 4rem;
+}
+.lineup-page__artists-section {
+    max-width: 64rem;
+    margin: auto;
+}
+
+.lineup-page__artists {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    max-width: 50%;
+    padding: 2rem 0;
+}
+
+.lineup-page__buy-btn-container,
+.lineup-page__slideshow {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+.lineup__links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 0 5rem;
+    margin: 3rem 1rem;
+    gap: 2rem;
+}
+.lineup__links div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+}
+
+.lineup__artist {
+    padding-right: .5rem;
+}
+.lineup__artist h3 {
+    font-weight: 400;
+    /* transition: color .3s; */
+}
+.lineup__artist.is-active h3 {
+    color: var(--pink);
+}
+/* .lineup__artist h3:hover {
+    cursor: pointer;
+    color: var(--yellow)
+} */
 
 .lineup-page .curve {
     position: absolute;
@@ -21,13 +74,31 @@
     right: -1rem;
     max-width: 40%;
 }
+.lineup-page .curve--pink {
+    transform: rotateY(180deg);
+    left: -1rem;
+    bottom: -1rem;
+    max-width: 40%;
+}
 
 @media screen and (max-width: 768px) {
-    .contact-page {
+    .lineup-page {
         text-align: center;
     }
 
-    .contact-page .curve--blue {
+    .lineup-page .curve--blue {
         max-width: 65%;
     }
+    .lineup-page .curve--pink {
+        max-width: 65%;
+    }
+
+    .lineup-page__artists {
+        max-width: 100%;
+        justify-content: center;
+    }
+    /* .button-lookalike {
+        min-width: 70%;
+        font-size: 1.3rem !important;
+    } */
 }

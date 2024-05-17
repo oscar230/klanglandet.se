@@ -15,6 +15,25 @@ trigger:
     - qa
 
 steps:
+  - name: compress-images
+    image: python:3-alpine
+    commands:
+      - pip3 install pillow optimize-images
+      - optimize-images ./ -jobs 16
+      - optimize-images ./public/lineup -jobs 16 -mw 500
+
+  - name: remove-exif
+    image: alpine:3
+    commands:
+      - apk update && apk add exiftool
+      - exiftool -all:all= -r ./ -overwrite_original
+
+  - name: print-files
+    image: alpine:3
+    commands:
+      - apk update && apk add tree
+      - tree ./
+
   - name: build-and-push
     image: plugins/docker
     settings:
@@ -30,7 +49,7 @@ steps:
       purge: true
 
   - name: deploy
-    image: alpine:latest
+    image: alpine:3
     environment:
       WATCHTOWER_HOST:
         from_secret: watchtower-host

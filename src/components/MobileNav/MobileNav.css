@@ -28,13 +28,10 @@
     font-size: 2.4rem;
 }
 .mobile-nav .active {
-    color: var(--yellow)
+    color: var(--pink)
 }
 
 .mobile-nav__container .buy-button {
-    min-width: 70%;
-    padding-top: 1rem;
-    padding-bottom: 1rem;
     font-size: 1.3rem;
     background-color: var(--bg-black);
     margin-bottom: 30%;

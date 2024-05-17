@@ -14,7 +14,7 @@ function Landing() {
             {
                 isDesktop && (
                     <header className="landing-page__header">
-                        <BuyButton>Biljetter &gt;&gt;</BuyButton>
+                        <BuyButton>Köp biljetter</BuyButton>
                     </header>
                 )
             }

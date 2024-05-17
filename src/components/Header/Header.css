@@ -28,6 +28,10 @@
     font-size: 1.2rem;
 }
 
+.header__nav a.active {
+  color: var(--pink);
+}
+
 /* Hamburger and animation for hamburger icon */
 #header__hamburger {
     width: 60px;

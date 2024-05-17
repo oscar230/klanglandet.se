@@ -12,7 +12,7 @@ function Volunteer() {
                 <div className="volunteer-page__content">
                     <p>Vill du vara funktionär på Klanglandet festival? Maila oss här:</p>
 
-                    <a href="mailto:klanglandet@proton.me" className="button-lookalike">
+                    <a href="mailto:klanglandet@proton.me" className="link">
                         klanglandet@proton.me
                     </a>
 

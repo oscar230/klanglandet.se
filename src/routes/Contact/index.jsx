@@ -11,9 +11,11 @@ function Contact() {
             <FadeInAnimationWrapper>
                 <h1>Kontakt</h1>
                 <div className="contact-page__content">
-                    <p>Undrar du över något? Tveka inte att kontakta oss!</p>
+                    <p>Undrar du över något?
+                        <br/>
+                        Tveka inte att kontakta oss!</p>
 
-                    <a href="mailto:klanglandet@proton.me" className="button-lookalike">
+                    <a href="mailto:klanglandet@proton.me" className="link">
                         klanglandet@proton.me
                     </a>
                 </div>
