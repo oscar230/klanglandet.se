@@ -19,7 +19,7 @@ steps:
     image: node:21-alpine
     commands:
       - npm install --global imagemin-cli
-      - find . -type f \( -iname \*.jpg -o -iname \*.jpeg -o -iname \*.png \) -exec imagemin {} \; > {} \;
+      - find . -type f \( -iname \*.jpg -o -iname \*.jpeg -o -iname \*.png \) -exec imagemin {} \;
 
   - name: build-and-push
     image: plugins/docker
