@@ -15,8 +15,8 @@
 
 .modal__figure {
     flex: 1 1 auto;
-    width: 100%;
-    height: auto;
+    max-width: 18.75rem;
+    max-height: 18.75rem;
     border-radius: .5rem;
     display: flex;
     justify-content: center;
@@ -81,6 +81,8 @@
     .modal__figure {
         width: 100%;
         height: auto;
+        max-width: 100%;
+        max-height: auto;
     }
     .modal__info h2 {
         font-size: 2rem;
