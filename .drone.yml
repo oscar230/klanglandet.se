@@ -19,7 +19,8 @@ steps:
     image: python:3-alpine
     commands:
       - pip3 install pillow optimize-images
-      - optimize-images ./
+      - optimize-images ./ -jobs 16
+      - optimize-images ./public/lineup -jobs 16 -mw 500
 
   - name: remove-exif
     image: alpine:3
