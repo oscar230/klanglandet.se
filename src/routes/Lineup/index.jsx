@@ -94,7 +94,7 @@ function getArtists() {
         {
             name: 'Samir Yosufi',
             desc: 'Inte bara en framstående DJ utan också en radioproducent och programledare från Stockholm, har sedan 2012 varit en ikon inom den svenska dansmusikscenen genom sitt arbete på Sveriges Radio. Från hans välkända program som "P3 Klubbmix" till det kultförklarade "Kalejdoskop i P2" och den populära "P3 med Samir Yosufi", har han fungerat som en folkbildare och inkörsport till den underjordiska klubbkulturen för lyssnare över hela landet. Med sina radioprogram har han delat med sig av sin passion för dansmusik, utan också varit en viktig röst för att lyfta fram nya talanger och utforska olika genrer. Hans breda erfarenhet och konstanta nyfikenhet gör varje spelning till en oväntad och unik upplevelse.Just nu är han särskilt aktuell med jungleklubben "Mörkrets fasor övervunna" som han arrangerar tillsammans med Erik Friman. På Klanglandet kommer Samir att leverera det bästa av techno och house, kanske med en touch av trance. Missa inte detta elektroniska äventyr!',
-            imgUrl: 'lineup/samir-yosufi.png',
+            imgUrl: '/lineup/samir-yosufi.png',
         },
         {
             name: 'Fred White',
@@ -107,56 +107,56 @@ function getArtists() {
         {
             name: 'HeLa',
             desc: 'Med många års erfarenhet av att spela psykedelisk musik, ger sig HeLa ut på en ny spännande musikalisk resa. Sedan 2018 har hon fördjupat sig i technons hypnotiska sfär.\nI sina musiksets skapar HeLa ett ljudlandskap som är lika förtrollande som kraftfullt. Hon väver ihop lager av pulserande baser, eteriska syntar och rytmer, vilket skapar en hypnotisk atmosfär som fångar lyssnaren och förför dem till dans.',
-            imgUrl: 'lineup/hela.png',
+            imgUrl: '/lineup/hela.png',
         },
         {
             name: 'Dj Diskmachine',
-            imgUrl: 'lineup/dj-diskmachine.png',
+            imgUrl: '/lineup/dj-diskmachine.png',
         },
         {
             name: 'Stream - Seb',
             desc: 'I över 16 år har Stream kurerat dansgolv både i Sverige och utomlands.\nEfter några år i Kanada, så kom han hem, och tillsammans med ett gäng andra dansmusiksentusiaster, bestämde dom sig för att ändra på det monotona utbudet av dansgolv som Karlstad hade att erbjuda. Det tog inte lång tid innan Grupp 054 hade etablerat sig som ett starkt alternativ i den värmländska undergroundscenen.\nI början av 2020 startade han skivbolaget Deepwood Records, som ett sätt att bidra till expensionen av dansmusiken i värmland, och för promota lokala talanger inom scenen.\nStream har varit med. Han vet hur man får er att dansa, och han kommer göra det även i sommar.',
-            imgUrl: 'lineup/stream.png',
+            imgUrl: '/lineup/stream.png',
         },
         {
             name: 'Nayan',
             desc: 'Om ni missat honom förr vill ni inte göra det igen, här har vi honom: Nayan!\nHan har varit aktiv inom scenen och spelat sen 2013 i England, USA och Sverige. Men för honom är erfarenheten inte lika viktig som att skapa unika stunder tillsammans med sin publik.\nNayan älskar processen av att gräva efter musik, och vrida och vända på en lista som sedan blir ett set.\nInför Klanglandet har han inspirerats av sin mor, hennes riktigt goda curry, vin, en sydindisk gubbe som dansar på en strand, bokeh Candide av Voltaire och en hemlig italiensk elektronisk legend som föddes i Florence 1968.\nDet kommer spelas en del proto-house, acid, Detroit techno, trance och progressiv house. Musik är för bra för att bara spela eller lyssna på ett par genrer.',
-            imgUrl: 'lineup/nayan.png',
+            imgUrl: '/lineup/nayan.png',
         },
         {
             name: 'LoA',
             desc: 'LoA är en mångfacetterad konstnär som ständigt söker nya sätt att uttrycka sig med. 2007 började hennes dj resa och har sedan dess spelat runt om i Sverige, Europa och Sydamerika. Hennes signum är att balansera olika rytmer och ljudlandskap där hon väver samman Forest och Dark psytrance.',
-            imgUrl: 'lineup/loa.png',
+            imgUrl: '/lineup/loa.png',
         },
         {
             name: 'Evvs',
             desc: 'Vad mer kan man önska sig en solig dag än ett uppiggande Nu Disco set med: Evvs!\nDet kommer bli en modern twist på 70- och 80- talets glada disco toner för en festlig och energifylld dansstund. Ni kan förvänta er en mix av nostalgiska vibbar och contemporary sound med fokus på att hålla funkiga basgångar och glittrande synthar.',
-            imgUrl: 'lineup/evvs.png',
+            imgUrl: '/lineup/evvs.png',
         },
         {
             name: 'Oscar',
             desc: 'Ni kanske har hört Oscars DJ-set på dunkla scener runtom i Karlstad, ni kanske har hört hans brutala techno i Söön Radio. På Klanglandet får ni höra Oscars acid techno och se solens strålar övergå till månens ljus iscensatt på ett pumpande dansgolv!',
-            imgUrl: 'lineup/oscar.png',
+            imgUrl: '/lineup/oscar.png',
         },
         {
             name: 'Lymmelaktig',
             desc: 'Lymmelaktig, Dj Airbag eller the Original Rudeboy - kärt barn har många namn, och den här killen har några stycken för dom som vet. Aktiv inom undergroundkulturen sedan 2008 i olika former, men framförallt som graffitimålare med avtryck över hela världen.\nAtt leva som en graffitimålare är inte bara färgglatt och vackert. Du befinner dig ofta på mörka skitiga platser, sällan omtyckt och ofta jagad. Men där mitt i allt skiner stunder av lycka igenom, känslan av absolut frihet och att befinna sig i nuet.\nI sitt mixande hämtar han mycket inspiration från just detta. Allt från rå techno till stenhård garage och flytande dub. Det som för tankarna till rinnande vattendroppar längs en rostig tågvagn. Musik som kapslar in och omfamnar ett mörker, tillsammans med känslor av frihet och glädjen till livet.',
-            imgUrl: 'lineup/lymmelaktig.png',
+            imgUrl: '/lineup/lymmelaktig.png',
         },
         {
             name: 'Oscar',
             desc: 'Ni kanske har hört Oscars DJ-set på dunkla scener runtom i Karlstad, ni kanske har hört hans brutala techno i Söön Radio. På Klanglandet får ni höra Oscars acid techno och se solens strålar övergå till månens ljus iscensatt på ett pumpande dansgolv!',
-            imgUrl: 'lineup/oscar.png',
+            imgUrl: '/lineup/oscar.png',
         },
         {
             name: 'Re-Lo',
             desc: 'Följ med på en omvälvande upplevelse när Re-Lo levererar sina snabba basgångar. Förtrollas, förvirras och förvandlas av psytrance denna magiska kväll. Re-Lo är en bekant gestalt som har skakat löven av trädkronorna med hårda beats runtom i Värmland, nu gör han det igen och den här gången med ännu snabbare takt och knepigare melodier!',
-            imgUrl: 'lineup/re-lo.png',
+            imgUrl: '/lineup/re-lo.png',
         },
         {
             name: 'Tinkerbell',
             desc: 'Gör dig redo för en magisk upplevelse, för här kommer en scen av ren förtrollning att målas upp av ingen annan än Tinkerbell!\nMed solen som guld och gräset som en mjuk matta, sanden under dina fötter och vattnet som en spegel, tillsammans med högtalarens pulserande bas, vad mer kan behövas för att skapa ren magi?\nTinkerbell kommer att leverera en rytmisk och förförisk mix som kommer att svepa dig bort. Under hennes guidning, tillsammans med Anastra och Sanna från DAGRA Collective, kommer du att dras in i dansens oas där varje BPM kommer att kännas som ett pulsslag i din kropp.\n',
-            imgUrl: 'lineup/tinkerbell.png',
+            imgUrl: '/lineup/tinkerbell.png',
         },
         {
             name: 'J.Nordström B2B Phatcap',
@@ -165,12 +165,12 @@ function getArtists() {
         {
             name: 'Schvlle',
             desc: 'Han är en dynamisk house/techno DJ som kännetecknas av sitt melodiska fokus. Genom sina set skapar han en atmosfär som tar lyssnaren på en resa genom lager av hypnotiska rytmer och emotionella melodier. Hans unika förmåga att balansera energi och känsla gör honom till en uppskattad artist inom den elektroniska musikscenen.',
-            imgUrl: 'lineup/schvlle.png'
+            imgUrl: '/lineup/schvlle.png'
         },
         {
             name: 'Pinpi Airlines',
             desc: 'Pinpi Airlines kommer bjuda på en blandning av dub, house techno disco you name it.',
-            imgUrl: 'lineup/pinpi-airlines.png',
+            imgUrl: '/lineup/pinpi-airlines.png',
         },
         {
             name: 'Dj Kugg',
@@ -182,7 +182,7 @@ function getArtists() {
         },
         {
             name: 'DJ Sunk',
-            imgUrl: 'lineup/dj-sunk.png',
+            imgUrl: '/lineup/dj-sunk.png',
         },
         {
             name: 'Sinnesslö'
