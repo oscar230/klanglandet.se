@@ -18,6 +18,7 @@ steps:
   - name: compress-images
     image: node:21-alpine
     commands:
+      - apk update && apk add autoconf
       - npm install --global imagemin-cli imagemin-gifsicle
       - find . -type f \( -iname \*.jpg -o -iname \*.jpeg -o -iname \*.png -o -iname \*.gif \) -exec sh -c 'echo "Processing {}"; du -sh "{}"; imagemin {} > {} && du -sh "{}"' \;
 
