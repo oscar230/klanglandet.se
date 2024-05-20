@@ -5,6 +5,7 @@ COPY package*.json ./
 RUN npm install
 COPY . .
 RUN npm run build
+RUN ls -l /app/dist
 
 # Serve 
 FROM ghcr.io/static-web-server/static-web-server:2 as server
