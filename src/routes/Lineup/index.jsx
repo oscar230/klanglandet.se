@@ -159,8 +159,7 @@ function getArtists() {
             imgUrl: '/lineup/tinkerbell.png',
         },
         {
-            name: 'J.Nordström B2B Phatcap',
-            desc: 'Musik som blir kul.'
+            name: 'J.Nordström B2B Phatcap'
         },
         {
             name: 'Schvlle',
