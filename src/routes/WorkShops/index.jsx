@@ -20,8 +20,16 @@ function WorkShops() {
             <div className="work-shops-page">
                 <Header />
                 <FadeInAnimationWrapper>
-                    <h1>Workshops</h1>
-
+                    <div>
+                        <h1>Workshops</h1>
+                        <p>Välkomna till vår öpnna workshop den 20 juli mellan 11:00-15:00 i Östanås!</p>
+                        <p>Alla, både medlemmar i föreningen och utomstående besökare, är välkomna att delta helt utan kostnad. Deltagarna kommer att erbjudas en mängd olika konstnärliga material att arbeta med, inklusive målarfärger, penslar, papper, lera och mycket mer. Det kommer även finnas olika typer av underlag att måla på, såsom trä, målardukar och papper, vilket möjliggör olika skapandeuttryck.</p>
+                        <p>Våra erfarna workshopledare kommer att finnas på plats för att erbjuda vägledning och inspiration. De kommer att stötta och uppmuntra er att utforska platsen för att hämta inspiration innan ni sätter er ned för att skapa era verk.</p>
+                        <p>Som en extra höjdpunkt inkluderar vår workshop även en spännande DJ-workshop. Deltagarna får chansen att inte bara lyssna på livemusik utan också lära sig konsten att mixa musik själva. Detta ger en interaktiv och lärorik upplevelse där ni kan utforska olika aspekter av kreativitet, både visuellt och auditivt.</p>
+                        <p>Under DJ-workshopen kommer erfarna DJs att vara på plats för att visa och lära ut grundläggande tekniker för att mixa musik. Ni får prova på att använda mixningsutrustning och utforska hur man skapar sömlösa övergångar mellan låtar. Detta är en fantastisk möjlighet för alla som är intresserade av musikproduktion eller bara vill ha kul med musikens magi.</p>
+                        <p>För de som känner sig hungriga under dagen kommer det att finnas möjlighet att köpa pizza från Kirill, en pizzabagare från Ukraina. Intäkterna från försäljningen kommer att gå till återuppbyggnad och hjälpinsatser i Ukraina.</p>
+                        <p>Vi ser fram emot att se er alla där och dela denna kreativa och inspirerande dag med er!</p>
+                    </div>
                     <div className="work-shops-page__work-shops">
                         {
                             workShops.length > 0 ?
@@ -37,15 +45,7 @@ function WorkShops() {
                                     );
                                 })
                                 :
-                                <div>
-                                    <p>Välkomna till vår öpnna workshop den 20 juli mellan 11:00-15:00 i Östanås!</p>
-                                    <p>Alla, både medlemmar i föreningen och utomstående besökare, är välkomna att delta helt utan kostnad. Deltagarna kommer att erbjudas en mängd olika konstnärliga material att arbeta med, inklusive målarfärger, penslar, papper, lera och mycket mer. Det kommer även finnas olika typer av underlag att måla på, såsom trä, målardukar och papper, vilket möjliggör olika skapandeuttryck.</p>
-                                    <p>Våra erfarna workshopledare kommer att finnas på plats för att erbjuda vägledning och inspiration. De kommer att stötta och uppmuntra er att utforska platsen för att hämta inspiration innan ni sätter er ned för att skapa era verk.</p>
-                                    <p>Som en extra höjdpunkt inkluderar vår workshop även en spännande DJ-workshop. Deltagarna får chansen att inte bara lyssna på livemusik utan också lära sig konsten att mixa musik själva. Detta ger en interaktiv och lärorik upplevelse där ni kan utforska olika aspekter av kreativitet, både visuellt och auditivt.</p>
-                                    <p>Under DJ-workshopen kommer erfarna DJs att vara på plats för att visa och lära ut grundläggande tekniker för att mixa musik. Ni får prova på att använda mixningsutrustning och utforska hur man skapar sömlösa övergångar mellan låtar. Detta är en fantastisk möjlighet för alla som är intresserade av musikproduktion eller bara vill ha kul med musikens magi.</p>
-                                    <p>För de som känner sig hungriga under dagen kommer det att finnas möjlighet att köpa pizza från Kirill, en pizzabagare från Ukraina. Intäkterna från försäljningen kommer att gå till återuppbyggnad och hjälpinsatser i Ukraina.</p>
-                                    <p>Vi ser fram emot att se er alla där och dela denna kreativa och inspirerande dag med er!</p>
-                                </div>
+                                <p></p>
                         }
 
                     </div>
@@ -74,15 +74,16 @@ function WorkShops() {
 function getWorkShops() {
 
     const workShops = [
-        // {
-        //     name: 'Workshop One',
-        //     desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-        // },
-        // {
-        //     name: 'Lorem Ipsum',
-        //     desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae justo eu libero fermentum malesuada. Fusce consectetur orci id eros pulvinar, sed sollicitudin nisi varius. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi.',
-        //     imgUrl: 'oscar-andersson.png'
-        // }
+        {
+            name: 'Guidad skogsmeditation',
+            desc: 'I allt tjo och tjim kan det behövas en lugn stund för att återhämta sig varför inte en guidad skogsmeditation med Elise. Här låter vi kroppen och sinnet smälta ner i jorden och får tid till att bara andas en stund.',
+            imgUrl: '/workshops/guidad-meditation.png',
+        },
+        {
+            name: 'Rörelse och dans med DAGRA Collective',
+            desc: 'Anastra & Sanna - DAGRA Collective. Kommer bjuda in till rörelseworkshop på Lördag 20/7 12.00 tillsammans med DJ Tinkerbell. Dansworkshopen fokuserar på improvisationsverktyg, inspiration från DJn och att skapa rörelsevärldar tillsammans. Alla är välkomna och inga som helst förkunskaper krävs. Sätt på dig nåt du kan svettas och röra dig i. Ana Strandberg & Sanna Norbäck Welin. Danskonstnärer och frilansare med fötterna i streetdancescenens bredd och gränser. Både är del av konst- och kulturkollektivet DAGRA Collective och verkar som dansare, koreografer, pedagoger och projektledare. Baserade i Stockholm (Ana) & Karlstad (Sanna) med dansfokus i riktningen Hip Hop, Housedance, Popping, Improvisation & samtida dans. Ana & Sanna har under senare år skapat egna verk som ”SLÄPP”, ”Charader x Riktigheten”, ”BUBBLES” och ”Speak Silent Loud”. De är även projektledare för Karlstads nya kulturplats ”Duvdungen” - ett ålderslöst space med fokus på subkultur och sociala möten, och snart aktuella med sommar & höst-pop-upen ”DAGRA x Kvarteret Almen”. Kom med på en pumpig närvaroresa i det fysiska, audiella och drömmiga så går vi och badar sen! ',
+            imgUrl: '/workshops/dance.png',
+        }
     ];
 
     // Add id based on index and return
