@@ -5,11 +5,11 @@
 
 .work-shops-page h1, 
 .work-shops-page p {
-    text-align: center;
     width: 100%;
     max-width: 100%;
 }
 .work-shops-page h1 {
+    text-align: center;
     margin-bottom: 2rem;
     margin-top: 4rem;
 }
