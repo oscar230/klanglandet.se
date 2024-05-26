@@ -5,8 +5,8 @@
 
 .work-shops-page h1, 
 .work-shops-page p {
-    width: 100%;
-    max-width: 100%;
+    width: 90vw;
+    margin: auto;
 }
 .work-shops-page h1 {
     text-align: center;
