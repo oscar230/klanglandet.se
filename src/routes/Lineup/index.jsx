@@ -94,15 +94,17 @@ function getArtists() {
         {
             name: 'Samir Yosufi',
             desc: 'Inte bara en framstående DJ utan också en radioproducent och programledare från Stockholm, har sedan 2012 varit en ikon inom den svenska dansmusikscenen genom sitt arbete på Sveriges Radio. Från hans välkända program som "P3 Klubbmix" till det kultförklarade "Kalejdoskop i P2" och den populära "P3 med Samir Yosufi", har han fungerat som en folkbildare och inkörsport till den underjordiska klubbkulturen för lyssnare över hela landet. Med sina radioprogram har han delat med sig av sin passion för dansmusik, utan också varit en viktig röst för att lyfta fram nya talanger och utforska olika genrer. Hans breda erfarenhet och konstanta nyfikenhet gör varje spelning till en oväntad och unik upplevelse.Just nu är han särskilt aktuell med jungleklubben "Mörkrets fasor övervunna" som han arrangerar tillsammans med Erik Friman. På Klanglandet kommer Samir att leverera det bästa av techno och house, kanske med en touch av trance. Missa inte detta elektroniska äventyr!',
-            imgUrl: '/lineup/samir-yosufi.png',
+            imgUrl: '/lineup/samir-yosufi.png'
         },
         {
             name: 'Fred White',
             desc: 'I have been a DJ since the early 90-ties. I have seen a lot and experienced powerful things through the years. Styles, cultures and music come and goes, but the feeling and passion for music remains. I still feel the need to control and give people a special journey and experience with timeless music. The feeling is constant and will never fade away because of the love to music. I also produce own music. Slow dark cinematic techno with pushing rhythms. I release most of the tracks on my own label Drevkollektivet since 2009. The search for the perfect party and dance floor is still on!',
+            imgUrl: '/lineup/fred-white.png'
         },
         {
             name: 'Stockholm Steppers',
             desc: 'De hämtar majoriteten av sin inspiration från den brittiska undergroundscenen och bjuder på en bred selection av UK Garage, Dubstep, Jungle och det mesta däremellan. Crewet är nystartat, men grabbarna är långt ifrån nybörjare. De som följer Söön Radio lär känna igen namnen då de har gästat showen individuellt ett antal gånger under åren, men detta blir första chansen för Värmland att uppleva dem live & direct! På Klanglandet kommer de ta oss på en svängig resa genom det brittiska basmusikslandskapet. Snöra på er era bästa dansdojjor, packa pistolfingrarna och hoppa ombord!',
+            imgUrl: '/lineup/stockholm-steppers.png'
         },
         {
             name: 'HeLa',
@@ -111,6 +113,7 @@ function getArtists() {
         },
         {
             name: 'Dj Diskmachine',
+            desc: 'DJ Diskmachine från Karlstad är en av medgrundarna till musikkollektivet Grupp 054 och en dynamisk figur inom chiptune och den elektroniska musikscenen. Hans musikaliska uttryck är en blandning av retrospel-inspirerade ljud och moderna elektroniska beats och han strävar alltid efter att hitta nya influenser för kreativa clasher. Du hittar honom på sol-scenen på fredagen, förvänta dig brutna takter och basgångar som får byxorna att fladdra!',
             imgUrl: '/lineup/dj-diskmachine.png',
         },
         {
@@ -173,21 +176,24 @@ function getArtists() {
         },
         {
             name: 'Dj Kugg',
-            desc: 'Kugg har snackat ihop sig med Samira och kommer fortsätta spela toner avsedda för stranden. Att dansa på stranden kräver: handtrummor, fågelljud, aukustisk-gitar-plock och svävande synthar. Dessa element utgör basfödan för livsnjutare. Med skivbacken välfylld väljer kugg plattor som får kroppen att kräva svalka. Ta med handduken ner till plajan!'
+            desc: 'Kugg har snackat ihop sig med Samira och kommer fortsätta spela toner avsedda för stranden. Att dansa på stranden kräver: handtrummor, fågelljud, aukustisk-gitar-plock och svävande synthar. Dessa element utgör basfödan för livsnjutare. Med skivbacken välfylld väljer kugg plattor som får kroppen att kräva svalka. Ta med handduken ner till plajan!',
+            imgUrl: '/lineup/dj-kugg.png'
         },
         {
             name: 'Samira Ari',
-            desc: 'Samira samlar och spelar alltifrån italodisko och electrofunk till äldre och modern house. Musiken styr och leder oftast in på avkrokar! Till klanglandet har hon med sig strandens musikaliska mästare Balearic och bjuder besökarna och Östanås magnifika natur till både vila och lite vajande strandhäng.'
+            desc: 'Samira samlar och spelar alltifrån italodisko och electrofunk till äldre och modern house. Musiken styr och leder oftast in på avkrokar! Till klanglandet har hon med sig strandens musikaliska mästare Balearic och bjuder besökarna och Östanås magnifika natur till både vila och lite vajande strandhäng.',
+            imgUrl: '/lineup/samira-ari.png'
         },
         {
             name: 'DJ Sunk',
-            imgUrl: '/lineup/dj-sunk.png',
+            imgUrl: '/lineup/dj-sunk.png'
         },
         {
             name: 'Sinnesslö'
         },
         {
-            name: 'Elvira'
+            name: 'Elvira',
+            imgUrl: '/lineup/elvira.png'
         },
         {
             name: 'Marcus Sjögren'
