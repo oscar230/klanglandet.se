@@ -84,6 +84,11 @@ function getWorkShops() {
             name: 'Rörelse och dans med DAGRA Collective',
             desc: 'Anastra & Sanna - DAGRA Collective. Kommer bjuda in till rörelseworkshop på Lördag 20/7 12.00 tillsammans med DJ Tinkerbell. Dansworkshopen fokuserar på improvisationsverktyg, inspiration från DJn och att skapa rörelsevärldar tillsammans. Alla är välkomna och inga som helst förkunskaper krävs. Sätt på dig nåt du kan svettas och röra dig i. Ana Strandberg & Sanna Norbäck Welin. Danskonstnärer och frilansare med fötterna i streetdancescenens bredd och gränser. Både är del av konst- och kulturkollektivet DAGRA Collective och verkar som dansare, koreografer, pedagoger och projektledare. Baserade i Stockholm (Ana) & Karlstad (Sanna) med dansfokus i riktningen Hip Hop, Housedance, Popping, Improvisation & samtida dans. Ana & Sanna har under senare år skapat egna verk som ”SLÄPP”, ”Charader x Riktigheten”, ”BUBBLES” och ”Speak Silent Loud”. De är även projektledare för Karlstads nya kulturplats ”Duvdungen” - ett ålderslöst space med fokus på subkultur och sociala möten, och snart aktuella med sommar & höst-pop-upen ”DAGRA x Kvarteret Almen”. Kom med på en pumpig närvaroresa i det fysiska, audiella och drömmiga så går vi och badar sen! ',
             imgUrl: '/workshops/dance.png',
+        },
+        {
+            name: 'Morgonyoga',
+            desc: 'Börja dagen på bästa sätt med Morgonyoga med Karolina! Vi låter vårt medvetande vara stilla och tankar och sinnets växlingar upphöra. Vi blir ett med alla delar av oss själva och samtidigt ett med vår omgivning. Välkomna solen och låt energin från vår jord fånga dig med yogans rörelser.',
+            imgUrl: '/workshops/morgonyoga.png'
         }
     ];
 
