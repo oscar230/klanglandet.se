@@ -12,7 +12,7 @@ function Lineup() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
     const artists = getArtists();
     console.log(artists);
-    const artistsInSlideshow = artists.filter(artist => artist.imgUrl != null).slice(0, 9);
+    const artistsInSlideshow = artists.filter(artist => artist.imgUrl != null);//.slice(0, 9);
     console.log(artistsInSlideshow);
 
     function handleOnClick(id) {
@@ -132,42 +132,32 @@ function getArtists() {
             imgUrl: '/lineup/loa.png',
         },
         {
+            name: 'Oscar',
+            desc: 'Ni kanske har hört Oscars DJ-set på dunkla scener runtom i Karlstad, ni kanske har hört hans brutala techno i Söön Radio. På Klanglandet får ni höra Oscars acid techno och se solens strålar övergå till månens ljus iscensatt på ett pumpande dansgolv!',
+            imgUrl: '/lineup/oscar.png',
+        },
+        {
             name: 'Evvs',
             desc: 'Vad mer kan man önska sig en solig dag än ett uppiggande Nu Disco set med: Evvs! Det kommer bli en modern twist på 70- och 80- talets glada disco toner för en festlig och energifylld dansstund. Ni kan förvänta er en mix av nostalgiska vibbar och contemporary sound med fokus på att hålla funkiga basgångar och glittrande synthar.',
             imgUrl: '/lineup/evvs.png',
         },
         {
-            name: 'Oscar',
-            desc: 'Ni kanske har hört Oscars DJ-set på dunkla scener runtom i Karlstad, ni kanske har hört hans brutala techno i Söön Radio. På Klanglandet får ni höra Oscars acid techno och se solens strålar övergå till månens ljus iscensatt på ett pumpande dansgolv!',
-            imgUrl: '/lineup/oscar.png',
-        },
-        {
-            name: 'Lymmelaktig',
-            desc: 'Lymmelaktig, Dj Airbag eller the Original Rudeboy - kärt barn har många namn, och den här killen har några stycken för dom som vet. Aktiv inom undergroundkulturen sedan 2008 i olika former, men framförallt som graffitimålare med avtryck över hela världen. Att leva som en graffitimålare är inte bara färgglatt och vackert. Du befinner dig ofta på mörka skitiga platser, sällan omtyckt och ofta jagad. Men där mitt i allt skiner stunder av lycka igenom, känslan av absolut frihet och att befinna sig i nuet. I sitt mixande hämtar han mycket inspiration från just detta. Allt från rå techno till stenhård garage och flytande dub. Det som för tankarna till rinnande vattendroppar längs en rostig tågvagn. Musik som kapslar in och omfamnar ett mörker, tillsammans med känslor av frihet och glädjen till livet.',
-            imgUrl: '/lineup/lymmelaktig.png',
-        },
-        {
-            name: 'Oscar',
-            desc: 'Ni kanske har hört Oscars DJ-set på dunkla scener runtom i Karlstad, ni kanske har hört hans brutala techno i Söön Radio. På Klanglandet får ni höra Oscars acid techno och se solens strålar övergå till månens ljus iscensatt på ett pumpande dansgolv!',
-            imgUrl: '/lineup/oscar.png',
-        },
-        {
-            name: 'Re-Lo',
-            desc: 'Följ med på en omvälvande upplevelse när Re-Lo levererar sina snabba basgångar. Förtrollas, förvirras och förvandlas av psytrance denna magiska kväll. Re-Lo är en bekant gestalt som har skakat löven av trädkronorna med hårda beats runtom i Värmland, nu gör han det igen och den här gången med ännu snabbare takt och knepigare melodier!',
-            imgUrl: '/lineup/re-lo.png',
-        },
-        {
-            name: 'Tinkerbell',
-            desc: 'Gör dig redo för en magisk upplevelse, för här kommer en scen av ren förtrollning att målas upp av ingen annan än Tinkerbell! Med solen som guld och gräset som en mjuk matta, sanden under dina fötter och vattnet som en spegel, tillsammans med högtalarens pulserande bas, vad mer kan behövas för att skapa ren magi? Tinkerbell kommer att leverera en rytmisk och förförisk mix som kommer att svepa dig bort. Under hennes guidning, tillsammans med Anastra och Sanna från DAGRA Collective, kommer du att dras in i dansens oas där varje BPM kommer att kännas som ett pulsslag i din kropp. ',
-            imgUrl: '/lineup/tinkerbell.png',
-        },
-        {
             name: 'J.Nordström B2B Phatcap'
+        },
+        {
+            name: 'Oscar',
+            desc: 'Ni kanske har hört Oscars DJ-set på dunkla scener runtom i Karlstad, ni kanske har hört hans brutala techno i Söön Radio. På Klanglandet får ni höra Oscars acid techno och se solens strålar övergå till månens ljus iscensatt på ett pumpande dansgolv!',
+            imgUrl: '/lineup/oscar.png',
         },
         {
             name: 'Schvlle',
             desc: 'Han är en dynamisk house/techno DJ som kännetecknas av sitt melodiska fokus. Genom sina set skapar han en atmosfär som tar lyssnaren på en resa genom lager av hypnotiska rytmer och emotionella melodier. Hans unika förmåga att balansera energi och känsla gör honom till en uppskattad artist inom den elektroniska musikscenen.',
             imgUrl: '/lineup/schvlle.png'
+        },
+        {
+            name: 'Lymmelaktig',
+            desc: 'Lymmelaktig, Dj Airbag eller the Original Rudeboy - kärt barn har många namn, och den här killen har några stycken för dom som vet. Aktiv inom undergroundkulturen sedan 2008 i olika former, men framförallt som graffitimålare med avtryck över hela världen. Att leva som en graffitimålare är inte bara färgglatt och vackert. Du befinner dig ofta på mörka skitiga platser, sällan omtyckt och ofta jagad. Men där mitt i allt skiner stunder av lycka igenom, känslan av absolut frihet och att befinna sig i nuet. I sitt mixande hämtar han mycket inspiration från just detta. Allt från rå techno till stenhård garage och flytande dub. Det som för tankarna till rinnande vattendroppar längs en rostig tågvagn. Musik som kapslar in och omfamnar ett mörker, tillsammans med känslor av frihet och glädjen till livet.',
+            imgUrl: '/lineup/lymmelaktig.png',
         },
         {
             name: 'Pinpi Airlines',
@@ -183,6 +173,16 @@ function getArtists() {
             name: 'Samira Ari',
             desc: 'Samira samlar och spelar alltifrån italodisko och electrofunk till äldre och modern house. Musiken styr och leder oftast in på avkrokar! Till klanglandet har hon med sig strandens musikaliska mästare Balearic och bjuder besökarna och Östanås magnifika natur till både vila och lite vajande strandhäng.',
             imgUrl: '/lineup/samira-ari.png'
+        },
+        {
+            name: 'Re-Lo',
+            desc: 'Följ med på en omvälvande upplevelse när Re-Lo levererar sina snabba basgångar. Förtrollas, förvirras och förvandlas av psytrance denna magiska kväll. Re-Lo är en bekant gestalt som har skakat löven av trädkronorna med hårda beats runtom i Värmland, nu gör han det igen och den här gången med ännu snabbare takt och knepigare melodier!',
+            imgUrl: '/lineup/re-lo.png',
+        },
+        {
+            name: 'Tinkerbell',
+            desc: 'Gör dig redo för en magisk upplevelse, för här kommer en scen av ren förtrollning att målas upp av ingen annan än Tinkerbell! Med solen som guld och gräset som en mjuk matta, sanden under dina fötter och vattnet som en spegel, tillsammans med högtalarens pulserande bas, vad mer kan behövas för att skapa ren magi? Tinkerbell kommer att leverera en rytmisk och förförisk mix som kommer att svepa dig bort. Under hennes guidning, tillsammans med Anastra och Sanna från DAGRA Collective, kommer du att dras in i dansens oas där varje BPM kommer att kännas som ett pulsslag i din kropp. ',
+            imgUrl: '/lineup/tinkerbell.png',
         },
         {
             name: 'DJ Sunk',
