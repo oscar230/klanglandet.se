@@ -137,22 +137,17 @@ function getArtists() {
             imgUrl: '/lineup/oscar.png',
         },
         {
-            name: 'Evvs',
-            desc: 'Vad mer kan man önska sig en solig dag än ett uppiggande Nu Disco set med: Evvs! Det kommer bli en modern twist på 70- och 80- talets glada disco toner för en festlig och energifylld dansstund. Ni kan förvänta er en mix av nostalgiska vibbar och contemporary sound med fokus på att hålla funkiga basgångar och glittrande synthar.',
-            imgUrl: '/lineup/evvs.png',
-        },
-        {
             name: 'J.Nordström B2B Phatcap'
-        },
-        {
-            name: 'Oscar',
-            desc: 'Ni kanske har hört Oscars DJ-set på dunkla scener runtom i Karlstad, ni kanske har hört hans brutala techno i Söön Radio. På Klanglandet får ni höra Oscars acid techno och se solens strålar övergå till månens ljus iscensatt på ett pumpande dansgolv!',
-            imgUrl: '/lineup/oscar.png',
         },
         {
             name: 'Schvlle',
             desc: 'Han är en dynamisk house/techno DJ som kännetecknas av sitt melodiska fokus. Genom sina set skapar han en atmosfär som tar lyssnaren på en resa genom lager av hypnotiska rytmer och emotionella melodier. Hans unika förmåga att balansera energi och känsla gör honom till en uppskattad artist inom den elektroniska musikscenen.',
             imgUrl: '/lineup/schvlle.png'
+        },
+        {
+            name: 'Evvs',
+            desc: 'Vad mer kan man önska sig en solig dag än ett uppiggande Nu Disco set med: Evvs! Det kommer bli en modern twist på 70- och 80- talets glada disco toner för en festlig och energifylld dansstund. Ni kan förvänta er en mix av nostalgiska vibbar och contemporary sound med fokus på att hålla funkiga basgångar och glittrande synthar.',
+            imgUrl: '/lineup/evvs.png',
         },
         {
             name: 'Lymmelaktig',
