@@ -11,13 +11,7 @@ function Contact() {
             <FadeInAnimationWrapper>
                 <h1>Kontakt</h1>
                 <div className="contact-page__content">
-                    <p>Undrar du över något?
-                        <br/>
-                        Tveka inte att kontakta oss!</p>
-
-                    <a href="mailto:klanglandet@proton.me" className="link">
-                        klanglandet@proton.me
-                    </a>
+                    <p>Undrar du över något? Tveka inte med att kontakta oss.<br />Maila till oss här: <a href="mailto:klanglandet@proton.me" className="link">klanglandet@proton.me</a></p>
                 </div>
             </FadeInAnimationWrapper>
             <Curve color={'blue'} />
