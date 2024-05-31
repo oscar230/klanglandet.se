@@ -32,7 +32,7 @@ function Header() {
                                 {/* <NavLink to={'/lineup'}>Lineup</NavLink> */}
                                 <NavLink to={'/festivalen'}>Festivalen</NavLink>
                                 <NavLink to={'/om-oss'}>Om oss</NavLink>
-                                <NavLink to={'/funktionar'}>Bli funktionär</NavLink>
+                                {/* <NavLink to={'/funktionar'}>Bli funktionär</NavLink> */}
                             </nav>
                         )
                     }
