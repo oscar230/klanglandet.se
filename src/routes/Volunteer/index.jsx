@@ -11,7 +11,7 @@ function Volunteer() {
                 <h1>Bli funktionär</h1>
                 <div className="volunteer-page__content">
                     <p>Vill du vara funktionär på Klanglandet festival? Beskriv dig själv och varför du vill engagera dig. Vi ser fram emot att höra från dig!</p>
-                    <p>Maila oss här: <a href="mailto:klanglandet@proton.me" className="link">klanglandet@proton.me</a></p>
+                    <p>Maila oss här: <a href="mailto:klanglandet@proton.me" className="linkInline">klanglandet@proton.me</a></p>
                 </div>
             </FadeInAnimationWrapper>
             <Curve color={'blue'} />
