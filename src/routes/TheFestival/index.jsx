@@ -20,8 +20,6 @@ function TheFestival() {
                             <Link className="link" to={'/workshops'}>Workshops</Link>
                             <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
                             <Link className="link" to={'/kontakt'}>Kontakt</Link>
-                            {/* Lägg till mer länkar om ni vill :) */}
-                            {/* <Link className="link" to={'/bli-funktionar'}>Bli funktionär</Link> */}
                         </nav>
                     </div>
 

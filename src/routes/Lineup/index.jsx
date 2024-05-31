@@ -87,8 +87,6 @@ function Lineup() {
     );
 }
 
-// Lägg till artister här
-// Lägg till bilden i /public mappen och lägg till bildens namn.fil i imgUrl
 function getArtists() {
     const artists = [
         {

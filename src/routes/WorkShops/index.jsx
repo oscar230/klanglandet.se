@@ -73,9 +73,6 @@ function WorkShops() {
     );
 }
 
-// Lägg till workshops här
-// Lägg till bilden i /public mappen och lägg till bildens namn.fil i imgUrl
-// Om inge bild finns, lägg inte till imgUrl (se första objektet)
 function getWorkShops() {
 
     const workShops = [
