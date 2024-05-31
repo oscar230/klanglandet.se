@@ -53,7 +53,8 @@ function WorkShops() {
                         <p>Den öppna workshoppen finansieras med kulturbidrag från <a href="https://karlstad.se">Karlstads Kommun</a>.</p> */}
                     </div>
                     <div className="work-shops-page__button">
-                        <p>Vill du vara med och bidra?</p>
+                        <h1>Vill du vara med och bidra?</h1>
+                        <p>Som funktionär hjälper du oss i crew att göra festivalen till en fantasisk plats, kreativa ideer formar Klanglandet och om du kan bidra så är du varmt välkommen.</p>
                         <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
                     </div>
 
