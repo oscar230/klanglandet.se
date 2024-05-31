@@ -1,8 +1,8 @@
 import './SocialMedia.css';
 
 function SocialMedia() {
-    const instagramLink = 'lägg till länk här';
-    const facebookLink = 'Lägg till länk här';
+    const instagramLink = 'https://www.instagram.com/klanglandet/';
+    const facebookLink = 'https://www.facebook.com/events/1884807041989562/';
 
     return (
         <div className="social-media">
