@@ -39,7 +39,7 @@ function WorkShops() {
                                 <p></p>
                         }
                     </div>
-                    <div>
+                    <div className="work-shops-page__work-shops">
                         <h1>Öppen workshop för allmänheten</h1>
                         <p>Välkomna till vår öpnna workshop den 20 juli mellan 11:00-15:00 i Östanås!</p>
                         <p>Alla, både medlemmar i föreningen och utomstående besökare, är välkomna att delta helt utan kostnad. Deltagarna kommer att erbjudas en mängd olika konstnärliga material att arbeta med, inklusive målarfärger, penslar, papper, lera och mycket mer. Det kommer även finnas olika typer av underlag att måla på, såsom trä, målardukar och papper, vilket möjliggör olika skapandeuttryck.</p>
@@ -52,10 +52,12 @@ function WorkShops() {
                         {/* <br />
                         <p>Den öppna workshoppen finansieras med kulturbidrag från <a href="https://karlstad.se">Karlstads Kommun</a>.</p> */}
                     </div>
-                    <div className="work-shops-page__button">
+                    <div className="work-shops-page__work-shops">
                         <h1>Vill du vara med och bidra?</h1>
                         <p>Som funktionär hjälper du oss i crew att göra festivalen till en fantasisk plats, kreativa ideer formar Klanglandet och om du kan bidra så är du varmt välkommen.</p>
-                        <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
+                        <div className="work-shops-page__button">
+                            <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
+                        </div>
                     </div>
 
                 </FadeInAnimationWrapper>
