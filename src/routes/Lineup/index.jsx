@@ -12,7 +12,7 @@ function Lineup() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
     const artists = getArtists();
     console.log(artists);
-    const artistsInSlideshow = artists.filter(artist => artist.imgUrl != null);//.slice(0, 9);
+    const artistsInSlideshow = artists.filter(artist => artist.imgUrl != null).slice(0, 9);
     console.log(artistsInSlideshow);
 
     function handleOnClick(id) {
@@ -120,14 +120,8 @@ function getArtists() {
             imgUrl: '/lineup/stream.png',
         },
         {
-            name: 'Nayan',
-            desc: 'Om ni missat honom förr vill ni inte göra det igen, här har vi honom: Nayan! Han har varit aktiv inom scenen och spelat sen 2013 i England, USA och Sverige. Men för honom är erfarenheten inte lika viktig som att skapa unika stunder tillsammans med sin publik. Nayan älskar processen av att gräva efter musik, och vrida och vända på en lista som sedan blir ett set. Inför Klanglandet har han inspirerats av sin mor, hennes riktigt goda curry, vin, en sydindisk gubbe som dansar på en strand, bokeh Candide av Voltaire och en hemlig italiensk elektronisk legend som föddes i Florence 1968. Det kommer spelas en del proto-house, acid, Detroit techno, trance och progressiv house. Musik är för bra för att bara spela eller lyssna på ett par genrer.',
-            imgUrl: '/lineup/nayan.png',
-        },
-        {
-            name: 'LoA',
-            desc: 'LoA är en mångfacetterad konstnär som ständigt söker nya sätt att uttrycka sig med. 2007 började hennes dj resa och har sedan dess spelat runt om i Sverige, Europa och Sydamerika. Hennes signum är att balansera olika rytmer och ljudlandskap där hon väver samman Forest och Dark psytrance.',
-            imgUrl: '/lineup/loa.png',
+            name: 'J.Nordström B2B Phatcap',
+            imgUrl: '/lineup/j-nordstrom-b2b-phatcap.png'
         },
         {
             name: 'Oscar',
@@ -135,8 +129,19 @@ function getArtists() {
             imgUrl: '/lineup/oscar.png',
         },
         {
-            name: 'J.Nordström B2B Phatcap',
-            imgUrl: '/lineup/j-nordstrom-b2b-phatcap.png'
+            name: 'Nayan',
+            desc: 'Om ni missat honom förr vill ni inte göra det igen, här har vi honom: Nayan! Han har varit aktiv inom scenen och spelat sen 2013 i England, USA och Sverige. Men för honom är erfarenheten inte lika viktig som att skapa unika stunder tillsammans med sin publik. Nayan älskar processen av att gräva efter musik, och vrida och vända på en lista som sedan blir ett set. Inför Klanglandet har han inspirerats av sin mor, hennes riktigt goda curry, vin, en sydindisk gubbe som dansar på en strand, bokeh Candide av Voltaire och en hemlig italiensk elektronisk legend som föddes i Florence 1968. Det kommer spelas en del proto-house, acid, Detroit techno, trance och progressiv house. Musik är för bra för att bara spela eller lyssna på ett par genrer.',
+            imgUrl: '/lineup/nayan.png',
+        },
+        {
+            name: 'Pinpi Airlines',
+            desc: 'Pinpi Airlines kommer bjuda på en blandning av dub, house techno disco you name it.',
+            imgUrl: '/lineup/pinpi-airlines.png',
+        },
+        {
+            name: 'LoA',
+            desc: 'LoA är en mångfacetterad konstnär som ständigt söker nya sätt att uttrycka sig med. 2007 började hennes dj resa och har sedan dess spelat runt om i Sverige, Europa och Sydamerika. Hennes signum är att balansera olika rytmer och ljudlandskap där hon väver samman Forest och Dark psytrance.',
+            imgUrl: '/lineup/loa.png',
         },
         {
             name: 'Schvlle',
@@ -152,11 +157,6 @@ function getArtists() {
             name: 'Lymmelaktig',
             desc: 'Lymmelaktig, Dj Airbag eller the Original Rudeboy - kärt barn har många namn, och den här killen har några stycken för dom som vet. Aktiv inom undergroundkulturen sedan 2008 i olika former, men framförallt som graffitimålare med avtryck över hela världen. Att leva som en graffitimålare är inte bara färgglatt och vackert. Du befinner dig ofta på mörka skitiga platser, sällan omtyckt och ofta jagad. Men där mitt i allt skiner stunder av lycka igenom, känslan av absolut frihet och att befinna sig i nuet. I sitt mixande hämtar han mycket inspiration från just detta. Allt från rå techno till stenhård garage och flytande dub. Det som för tankarna till rinnande vattendroppar längs en rostig tågvagn. Musik som kapslar in och omfamnar ett mörker, tillsammans med känslor av frihet och glädjen till livet.',
             imgUrl: '/lineup/lymmelaktig.png',
-        },
-        {
-            name: 'Pinpi Airlines',
-            desc: 'Pinpi Airlines kommer bjuda på en blandning av dub, house techno disco you name it.',
-            imgUrl: '/lineup/pinpi-airlines.png',
         },
         {
             name: 'Dj Kugg',
