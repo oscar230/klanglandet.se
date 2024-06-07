@@ -135,7 +135,8 @@ function getArtists() {
             imgUrl: '/lineup/oscar.png',
         },
         {
-            name: 'J.Nordström B2B Phatcap'
+            name: 'J.Nordström B2B Phatcap',
+            imgUrl: '/lineup/j-nordstrom-b2b-phatcap.png'
         },
         {
             name: 'Schvlle',
@@ -182,7 +183,8 @@ function getArtists() {
             imgUrl: '/lineup/dj-sunk.png'
         },
         {
-            name: 'Sinnesslö'
+            name: 'Jim 3.5',
+            imgUrl: 'lineup/jim-35.png'
         },
         {
             name: 'Elvira',
