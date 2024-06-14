@@ -49,8 +49,10 @@ function WorkShops() {
                         <br />
                         <p>För de som känner sig hungriga under dagen kommer det att finnas möjlighet att köpa pizza från Kirill, en pizzabagare från Ukraina. Intäkterna från försäljningen kommer att gå till återuppbyggnad och hjälpinsatser i Ukraina.</p>
                         <p>Vi ser fram emot att se er alla där och dela denna kreativa och inspirerande dag med er!</p>
-                        {/* <br />
-                        <p>Den öppna workshoppen finansieras med kulturbidrag från <a href="https://karlstad.se">Karlstads Kommun</a>.</p> */}
+                        <br />
+                        <p>Den öppna workshoppen finansieras med kulturbidrag från <a href="https://karlstad.se">Karlstads Kommun</a>.</p>
+                        <br />
+                        <img src="/workshops/karlstad2.png" alt="Karlstads Kommuns logotyp" className="ksd-logo" />
                     </div>
                     <div className="work-shops-page__work-shops">
                         <h1>Vill du vara med och bidra?</h1>
