@@ -3,6 +3,10 @@ This is the website [klanglandet.se](https://klanglandet.se/) for the festival K
 
 # Develop
 Feel free to push a PR with changes if you have any suggestions.
+```bash
+$ npm install
+$ npm run dev
+```
 
 ## React + Vite template
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
