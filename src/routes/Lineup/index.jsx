@@ -7,7 +7,6 @@ import Modal from "../../components/Modal";
 import BuyButton from "../../components/BuyButton";
 import { Link } from "react-router-dom";
 import Slideshow from "../../components/Slideshow";
-import ReactPlayer from 'react-player'
 
 function Lineup() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
@@ -61,6 +60,10 @@ function Lineup() {
                     </div>
                     <div className="lineup__links">
                         <div>
+                            <p>Vill du tjuvlyssna?</p>
+                            <Link className="link" to={'/listen'}>Lyssna på artisternas musik</Link>
+                        </div>
+                        <div>
                             <p>Sugen på mer än dans?</p>
                             <Link className="link" to={'/workshops'}>Kolla in våra workshops</Link>
                         </div>
@@ -74,18 +77,6 @@ function Lineup() {
                                 <BuyButton>Köp biljett</BuyButton>
                             </div>
                         }
-                    </div>
-                    <div className="lineup-page__artists-section">
-                        <div>
-                            <p>Lyssna på våra artister</p>
-                        </div>
-                        <div className="lineup-page__players">
-                            {artists && artists.filter(artist => artist.plyUrl != null).map(artist => {
-                                return (
-                                    <ReactPlayer className="player" url={artist.plyUrl} playing="false" height="200px" />
-                                );
-                            })}
-                        </div>
                     </div>
                 </FadeInAnimationWrapper>
                 <Curve color={'blue'} />

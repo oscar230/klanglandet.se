@@ -26,10 +26,6 @@
     padding: 2rem 0;
 }
 
-.lineup-page__players > .player {
-    margin: 1rem auto;
-}
-
 .lineup-page__buy-btn-container,
 .lineup-page__slideshow {
     display: flex;
