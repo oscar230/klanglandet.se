@@ -15,10 +15,7 @@ function Listen() {
         const fetchArtists = async () => {
             try {
                 const response = await axios.get('/artists.json');
-                if (Array.isArray(response.data)) {
-                    setArtists(response.data);
-                } else if (response.data && Array.isArray(response.data.artists)) {
-                    // Adjust according to the structure of your JSON data
+                if (Array.isArray(response.data.artists)) {
                     setArtists(response.data.artists);
                 } else {
                     console.error('Unexpected data format:', response.data);
