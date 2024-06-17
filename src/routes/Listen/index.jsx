@@ -23,26 +23,19 @@ function Listen() {
                         <div className="lineup-page__players">
                             {artists && artists.filter(artist => artist.plyUrl != null).map(artist => {
                                 return (
-                                    <ReactPlayer className="player" url={artist.plyUrl} playing="false" height="200px" />
+                                    <ReactPlayer className="player" url={artist.plyUrl} height="200px" />
                                 );
                             })}
                         </div>
                     </div>
                     <div className="lineup__links">
                         <div>
-                            <p>Sugen på mer än dans?</p>
-                            <Link className="link" to={'/workshops'}>Kolla in våra workshops</Link>
+                            <p>Gå tillbaka?</p>
+                            <Link className="link" to={'/lineup'}>Se alla artister</Link>
                         </div>
-                        <div>
-                            <p>Eller vill du kanske vara med att bidra?</p>
-                            <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
+                        <div className="lineup-page__buy-btn-container">
+                            <BuyButton>Köp biljett</BuyButton>
                         </div>
-                        {
-                            artistsInSlideshow.length < 3 &&
-                            <div className="lineup-page__buy-btn-container">
-                                <BuyButton>Köp biljett</BuyButton>
-                            </div>
-                        }
                     </div>
                 </FadeInAnimationWrapper>
                 <Curve color={'blue'} />
