@@ -97,7 +97,7 @@ function getArtists() {
         {
             name: 'Fred White',
             desc: 'I have been a DJ since the early 90-ties. I have seen a lot and experienced powerful things through the years. Styles, cultures and music come and goes, but the feeling and passion for music remains. I still feel the need to control and give people a special journey and experience with timeless music. The feeling is constant and will never fade away because of the love to music. I also produce own music. Slow dark cinematic techno with pushing rhythms. I release most of the tracks on my own label Drevkollektivet since 2009. The search for the perfect party and dance floor is still on!',
-            imgUrl: '/lineup/fred-white.png'
+            imgUrl: '/lineup/fred-white.png',
         },
         {
             name: 'Stockholm Steppers',
@@ -113,6 +113,7 @@ function getArtists() {
             name: 'Dj Diskmachine',
             desc: 'DJ Diskmachine från Karlstad är en av medgrundarna till musikkollektivet Grupp 054 och en dynamisk figur inom chiptune och den elektroniska musikscenen. Hans musikaliska uttryck är en blandning av retrospel-inspirerade ljud och moderna elektroniska beats och han strävar alltid efter att hitta nya influenser för kreativa clasher. Du hittar honom på sol-scenen på fredagen, förvänta dig brutna takter och basgångar som får byxorna att fladdra!',
             imgUrl: '/lineup/dj-diskmachine.png',
+            plyUrl: 'https://soundcloud.com/grupp054/soon-radio-djdiskmachine?si=d94d713633fe44a4b34aeada4024fa1d&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing',
         },
         {
             name: 'Stream - Seb',
