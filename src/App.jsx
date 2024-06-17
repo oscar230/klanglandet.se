@@ -24,6 +24,7 @@ function App() {
         <Route path="/workshops" element={<WorkShops />} />
         <Route path="/festivalen" element={<TheFestival />} />
         <Route path="/funktionar" element={<Volunteer />} />
+        <Route path="/listen" element={<Listen />} />
         <Route path="*" element={<NoMatch />} />
       </Routes>
       <Footer />

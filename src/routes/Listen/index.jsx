@@ -6,7 +6,7 @@ import BuyButton from "../../components/BuyButton";
 import { Link } from "react-router-dom";
 import ReactPlayer from 'react-player'
 
-function Lineup() {
+function Listen() {
     const artists = getArtists();
     console.log(artists);
 
@@ -191,4 +191,4 @@ function getArtists() {
     // return artistsWithIds.filter(artist => artist.publishedAt <= today);
 }
 
-export default Lineup;
+export default Listen;
