@@ -2,7 +2,7 @@ import FadeInAnimationWrapper from '../FadeInAnimationWrapper';
 import './Modal.css';
 
 function Modal({ details, setActiveCardIndex }) {
-    const { name, desc, imgUrl, plyUrl } = details;
+    const { name, desc, imgUrl } = details;
     return (
         <div className="modal__backdrop">
             <FadeInAnimationWrapper>
@@ -23,13 +23,6 @@ function Modal({ details, setActiveCardIndex }) {
                         <div>
                             <h2 className='modal__h2'>{name}</h2>
                             <p>{desc}</p>
-                            {
-                                plyUrl &&
-                                <>
-                                    <br/>
-                                    <a href={plyUrl} style={{color: 'blue'}}>Hear the sounds</a>
-                                </>
-                            }
                         </div>
                     </div>
                 </article>
