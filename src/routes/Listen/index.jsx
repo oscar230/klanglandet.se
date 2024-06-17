@@ -15,7 +15,14 @@ function Listen() {
         const fetchArtists = async () => {
             try {
                 const response = await axios.get('/artists.json');
-                setArtists(response.data);
+                if (Array.isArray(response.data)) {
+                    setArtists(response.data);
+                } else if (response.data && Array.isArray(response.data.artists)) {
+                    // Adjust according to the structure of your JSON data
+                    setArtists(response.data.artists);
+                } else {
+                    console.error('Unexpected data format:', response.data);
+                }
             } catch (error) {
                 console.error('Error fetching artists data:', error);
             }
@@ -34,7 +41,7 @@ function Listen() {
                         <p>Lyssna på våra artister</p>
                     </div>
                     <div className="lineup-page__players">
-                        {artists && artists.filter(artist => artist.plyUrl).map(artist => (
+                        {artists.filter(artist => artist.plyUrl).map(artist => (
                             <ReactPlayer
                                 key={artist.id}
                                 className="player"
