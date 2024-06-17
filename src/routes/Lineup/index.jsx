@@ -7,6 +7,7 @@ import Modal from "../../components/Modal";
 import BuyButton from "../../components/BuyButton";
 import { Link } from "react-router-dom";
 import Slideshow from "../../components/Slideshow";
+import ReactPlayer from 'react-player'
 
 function Lineup() {
     const [activeCardIndex, setActiveCardIndex] = useState(null);
@@ -74,6 +75,18 @@ function Lineup() {
                             </div>
                         }
                     </div>
+                    <div className="lineup-page__artists-section">
+                        <div>
+                            <p>Lyssna på våra artister</p>
+                        </div>
+                        <div className="lineup-page__players">
+                            {artists && artists.filter(artist => artist.plyUrl != null).map(artist => {
+                                return (
+                                    <ReactPlayer className="player" url={artist.plyUrl} playing="false" height="200px" />
+                                );
+                            })}
+                        </div>
+                    </div>
                 </FadeInAnimationWrapper>
                 <Curve color={'blue'} />
                 <Curve color={'pink'} />
@@ -113,7 +126,7 @@ function getArtists() {
             name: 'Dj Diskmachine',
             desc: 'DJ Diskmachine från Karlstad är en av medgrundarna till musikkollektivet Grupp 054 och en dynamisk figur inom chiptune och den elektroniska musikscenen. Hans musikaliska uttryck är en blandning av retrospel-inspirerade ljud och moderna elektroniska beats och han strävar alltid efter att hitta nya influenser för kreativa clasher. Du hittar honom på sol-scenen på fredagen, förvänta dig brutna takter och basgångar som får byxorna att fladdra!',
             imgUrl: '/lineup/dj-diskmachine.png',
-            plyUrl: 'https://soundcloud.com/grupp054/soon-radio-djdiskmachine?si=d94d713633fe44a4b34aeada4024fa1d&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing',
+            plyUrl: 'https://soundcloud.com/grupp054/soon-radio-djdiskmachine',
         },
         {
             name: 'Stream - Seb',
@@ -122,7 +135,8 @@ function getArtists() {
         },
         {
             name: 'J.Nordström B2B Phatcap',
-            imgUrl: '/lineup/j-nordstrom-b2b-phatcap.png'
+            imgUrl: '/lineup/j-nordstrom-b2b-phatcap.png',
+            plyUrl: 'https://soundcloud.com/grupp054/soon-radio-phatcap-j-nordstrom'
         },
         {
             name: 'Oscar',
