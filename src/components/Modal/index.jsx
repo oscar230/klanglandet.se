@@ -2,7 +2,7 @@ import FadeInAnimationWrapper from '../FadeInAnimationWrapper';
 import './Modal.css';
 
 function Modal({ details, setActiveCardIndex }) {
-    const { name, desc, imgUrl } = details;
+    const { name, desc, imgUrl, plyUrl } = details;
     return (
         <div className="modal__backdrop">
             <FadeInAnimationWrapper>
@@ -23,6 +23,13 @@ function Modal({ details, setActiveCardIndex }) {
                         <div>
                             <h2 className='modal__h2'>{name}</h2>
                             <p>{desc}</p>
+                            {
+                                plyUrl &&
+                                <>
+                                    <br/>
+                                    <a href={plyUrl} className='link'>Lyssna här!</a>
+                                </>
+                            }
                         </div>
                     </div>
                 </article>
