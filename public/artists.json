@@ -78,7 +78,7 @@
         },
         {
             "name": "Lymmelaktig",
-            "desc": "Lymmelaktig, Dj Airbag eller the Original Rudeboy - kärt barn har många namn, och den här killen har några stycken för dom som vet. Aktiv inom undergroundkulturen sedan 2008 i olika former, men framförallt som graffitimålare med avtryck över hela världen. Att leva som en graffitimålare är inte bara färgglatt och vackert. Du befinner dig ofta på mörka skitiga platser, sällan omtyckt och ofta jagad. Men där mitt i allt skiner stunder av lycka igenom, känslan av absolut frihet och att befinna sig i nuet. I sitt mixande hämtar han mycket inspiration från just detta. Allt från rå techno till stenhård garage och flytande dub. Det som för tankarna till rinnande vattendroppar längs en rostig tågvagn. Musik som kapslar in och omfamnar ett mörker, tillsammans med känslor av frihet och glädjen till livet.",
+            "desc": "Lymmelaktig, Dj Airbag eller the Original Rudeboy - kärt barn har många namn, och den här killen har några stycken för dom som vet. Aktiv inom undergroundkulturen sedan 2008 i olika former, men framförallt som graffitimålare med avtryck över hela världen. I sitt mixande hämtar han mycket inspiration från musik som kapslar in och omfamnar ett varmt mörker tillsammans med känslor av frihet och glädjen till livet. Allt från rå techno till stenhård garage och flytande dub.",
             "imgUrl": "/lineup/lymmelaktig.png",
             "playUrl": "https://soundcloud.com/grupp054/soon-radio-lymmelaktig"
         },
@@ -123,7 +123,9 @@
             "name": "Victor"
         },
         {
-            "name": "Kirill"
+            "name": "Kirill Nilsson",
+            "desc": ""
+"
         }
     ]
 }
