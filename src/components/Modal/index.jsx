@@ -21,9 +21,9 @@ function Modal({ details, setActiveCardIndex }) {
                     }
                     <div className='modal__info'>
                         <div>
-                            <h2 className='modal__h2'>{name}</h2>
+                            { name && <h2 className='modal__h2'>{name}</h2> }
                             { plyUrl && <span><p><a className="link" href={plyUrl} target="_blank">Lyssna på {name}</a></p><br /></span> }
-                            <p>{desc}</p>
+                            { desc && <p>{desc}</p>}
                         </div>
                     </div>
                 </article>
