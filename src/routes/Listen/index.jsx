@@ -43,11 +43,11 @@ function Listen() {
                     </div>
                     {error && <p className="error-message">{error}</p>}
                     <div className="lineup-page__players">
-                        {artists.filter(artist => artist.plyUrl).map(artist => (
+                        {artists.filter(artist => artist.playUrl).map(artist => (
                             <ReactPlayer
                                 key={artist.id}
                                 className="player"
-                                url={artist.plyUrl}
+                                url={artist.playUrl}
                                 height="200px"
                             />
                         ))}
