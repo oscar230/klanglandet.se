@@ -90,7 +90,7 @@ function getWorkShops() {
         },
         {
             name: 'DJ-skola',
-            desc: 'Under DJ-skolan kommer erfarna DJs att vara på plats för att visa och lära ut grundläggande tekniker för att mixa musik. Läs mer längre ner på workshopsidan.',
+            desc: 'Är du intresserad av att bli DJ och skapa dina egna mixar? Då är Nayans workshop perfekt för dig! Här får deltagarna chansen att förverkliga sina DJ-drömmar i en inspirerande och energifylld miljö. I workshopen kommer deltagarna att lära sig grunderna i DJ-teknik och uppleva glädjen i att mixa musik i sommarsolen. Workshopen är inte bara lärorik utan också en rolig och social upplevelse där deltagarna kan veva med armarna och dansa loss tillsammans. Oavsett om du är nybörjare eller har viss erfarenhet, kommer Nayans workshop att hjälpa dig att ta ditt DJ-kunnande till nästa nivå. Missa inte chansen att bli en del av detta spännande äventyr och vi ses där!',
             imgUrl: '/workshops/dj.png'
         },
         {
