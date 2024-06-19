@@ -24,6 +24,13 @@ function Modal({ details, setActiveCardIndex }) {
                             <h2 className='modal__h2'>{name}</h2>
                             { plyUrl && <span><p><a className="link" href={plyUrl} target="_blank">Lyssna på {name}</a></p><br /></span> }
                             <p>{desc}</p>
+                            {
+                                plyUrl &&
+                                <>
+                                    <br/>
+                                    <a href={plyUrl} className='link'>Lyssna här!</a>
+                                </>
+                            }
                         </div>
                     </div>
                 </article>
