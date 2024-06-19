@@ -10,18 +10,22 @@ import ReactPlayer from 'react-player';
 
 function Listen() {
     const [artists, setArtists] = useState([]);
+    const [error, setError] = useState(null);
 
     useEffect(() => {
         const fetchArtists = async () => {
             try {
                 const response = await axios.get('/artists.json');
-                if (Array.isArray(response.data.artists)) {
-                    setArtists(response.data.artists);
+                const artistsData = response.data?.artists;
+                if (Array.isArray(artistsData)) {
+                    setArtists(artistsData);
                 } else {
                     console.error('Unexpected data format:', response.data);
+                    setError('Unexpected data format.');
                 }
             } catch (error) {
                 console.error('Error fetching artists data:', error);
+                setError('Error fetching artists data.');
             }
         };
 
@@ -37,6 +41,7 @@ function Listen() {
                     <div>
                         <p>Lyssna på våra artister</p>
                     </div>
+                    {error && <p className="error-message">{error}</p>}
                     <div className="lineup-page__players">
                         {artists.filter(artist => artist.plyUrl).map(artist => (
                             <ReactPlayer
