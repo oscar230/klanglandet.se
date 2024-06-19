@@ -15,7 +15,8 @@
         {
             "name": "Stockholm Steppers",
             "desc": "De hämtar majoriteten av sin inspiration från den brittiska undergroundscenen och bjuder på en bred selection av UK Garage, Dubstep, Jungle och det mesta däremellan. Crewet är nystartat, men grabbarna är långt ifrån nybörjare. De som följer Söön Radio lär känna igen namnen då de har gästat showen individuellt ett antal gånger under åren, men detta blir första chansen för Värmland att uppleva dem live & direct! På Klanglandet kommer de ta oss på en svängig resa genom det brittiska basmusikslandskapet. Snöra på er era bästa dansdojjor, packa pistolfingrarna och hoppa ombord!",
-            "imgUrl": "/lineup/stockholm-steppers.png"
+            "imgUrl": "/lineup/stockholm-steppers.png",
+            "plyUrl": "https://soundcloud.com/sthlm-steppers/itsok-x-protokol-subsektor-skeleton-dance"
         },
         {
             "name": "HeLa",
@@ -54,7 +55,8 @@
         {
             "name": "Pinpi Airlines",
             "desc": "Pinpi Airlines kommer bjuda på en blandning av dub, house techno disco you name it.",
-            "imgUrl": "/lineup/pinpi-airlines.png"
+            "imgUrl": "/lineup/pinpi-airlines.png",
+            "plyUrl": "https://soundcloud.com/grupp054/soon-radio-pinpi-airlines-2"
         },
         {
             "name": "LoA",
@@ -89,7 +91,8 @@
         {
             "name": "Samira Ari",
             "desc": "Samira samlar och spelar alltifrån italodisko och electrofunk till äldre och modern house. Musiken styr och leder oftast in på avkrokar! Till klanglandet har hon med sig strandens musikaliska mästare Balearic och bjuder besökarna och Östanås magnifika natur till både vila och lite vajande strandhäng.",
-            "imgUrl": "/lineup/samira-ari.png"
+            "imgUrl": "/lineup/samira-ari.png",
+            "plyUrl": "https://soundcloud.com/samira-ariadad/balearic-mixtape"
         },
         {
             "name": "Re-Lo",
