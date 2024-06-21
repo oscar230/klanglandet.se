@@ -117,7 +117,8 @@
             "imgUrl": "/lineup/elvira.png"
         },
         {
-            "name": "Marcus Sjögren"
+            "name": "Marcus Sjögren",
+            "playUrl": "https://soundcloud.com/marcussjogren/demo-2-klanglandetwav"
         },
         {
             "name": "Victor"
