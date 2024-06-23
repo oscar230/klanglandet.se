@@ -82,16 +82,16 @@
             "playUrl": "https://soundcloud.com/grupp054/soon-radio-lymmelaktig"
         },
         {
-            "name": "Dj Kugg",
-            "desc": "Kugg har snackat ihop sig med Samira och kommer fortsätta spela toner avsedda för stranden. Att dansa på stranden kräver: handtrummor, fågelljud, aukustisk-gitar-plock och svävande synthar. Dessa element utgör basfödan för livsnjutare. Med skivbacken välfylld väljer kugg plattor som får kroppen att kräva svalka. Ta med handduken ner till plajan!",
-            "imgUrl": "/lineup/dj-kugg.png",
-            "playUrl": "https://m.soundcloud.com/hue-saturation-144985216/hue-saturation-mix-028-sun-citadel-club"
-        },
-        {
             "name": "Samira Ari",
             "desc": "Samira samlar och spelar alltifrån italodisko och electrofunk till äldre och modern house. Musiken styr och leder oftast in på avkrokar! Till klanglandet har hon med sig strandens musikaliska mästare Balearic och bjuder besökarna och Östanås magnifika natur till både vila och lite vajande strandhäng.",
             "imgUrl": "/lineup/samira-ari.png",
-            "playUrl": "https://soundcloud.com/samira-ariadad/balearic-mixtape"
+            "playUrl": "https://soundcloud.com/nitty-gritty-store-hours/nitty-gritty-store-hours-samira-ariadad"
+        },
+        {
+            "name": "Dj Kugg",
+            "desc": "Kugg har snackat ihop sig med Samira och kommer fortsätta spela toner avsedda för stranden. Att dansa på stranden kräver: handtrummor, fågelljud, aukustisk-gitar-plock och svävande synthar. Dessa element utgör basfödan för livsnjutare. Med skivbacken välfylld väljer kugg plattor som får kroppen att kräva svalka. Ta med handduken ner till plajan!",
+            "imgUrl": "/lineup/dj-kugg.png",
+            "playUrl": "https://soundcloud.com/bigup2dance/bathtub"
         },
         {
             "name": "Re-Lo",
