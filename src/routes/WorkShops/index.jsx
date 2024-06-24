@@ -80,7 +80,7 @@ function getWorkShops() {
     const workShops = [
         {
             name: 'Guidad skogsmeditation',
-            desc: 'I allt tjo och tjim kan det behövas en lugn stund för att återhämta sig varför inte en guidad skogsmeditation med Elise. Här låter vi kroppen och sinnet smälta ner i jorden och får tid till att bara andas en stund.',
+            desc: 'I allt tjo och tjim kan det behövas en lugn stund för att återhämta sig. Elise tar med er i en guidad skogsmeditation med närvarade beröring. Här låter vi kroppen och sinnet smälta ner i jorden och får tid till att bara andas en stund.',
             imgUrl: '/workshops/guidad-meditation.png',
         },
         {
