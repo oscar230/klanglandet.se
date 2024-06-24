@@ -37,6 +37,7 @@
         },
         {
             "name": "J.Nordström B2B Phatcap",
+            "desc": "Både Joel Nordström och Phatcap har sina rötter i 90-talets hip hop och smutsiga basgångar. Med en känsla genomsyrad av drivande mörker i kombination med det kontrastfyllda 90-tals euforiska souliga soundet, blandar de lekfullt med UKG och 2-step för att bygga broar tillsammans! De som hört deras B2B mixar live på Grupp 054 fester eller i Söön Radio vet atmosfären de skapar!",
             "imgUrl": "/lineup/j-nordstrom-b2b-phatcap.png",
             "playUrl": "https://soundcloud.com/grupp054/soon-radio-jnordstrom-b2b-phatcap"
         },
@@ -67,7 +68,7 @@
             "name": "Schvlle",
             "desc": "Han är en dynamisk house/techno DJ som kännetecknas av sitt melodiska fokus. Genom sina set skapar han en atmosfär som tar lyssnaren på en resa genom lager av hypnotiska rytmer och emotionella melodier. Hans unika förmåga att balansera energi och känsla gör honom till en uppskattad artist inom den elektroniska musikscenen.",
             "imgUrl": "/lineup/schvlle.png",
-            "playUrl": "https://soundcloud.com/grupp054/soon-radio-schulle"
+            "playUrl": "https://soundcloud.com/trustedtracks/trusted-tracks-078-schulle"
         },
         {
             "name": "Evvs",
@@ -105,10 +106,12 @@
         },
         {
             "name": "DJ Sunk",
+            "desc": "Han är en kreativ själ som både spelar och producerar musik, fotograferar och filmar. Han hämtar inspirationen från sin omgivning och i människorna han möter. På Klanglandet kommer han bjuda på en soft blandning av groovig tech-house och deep-house med drömmiga samples & tighta trummor.",
             "imgUrl": "/lineup/dj-sunk.png"
         },
         {
             "name": "Jim 3.5",
+            "desc": "Efter att utforskat musik, främst hiphop - i alla dess olika former, språk och lyriska berättelser hittade Jim till slut det tunga, långsamma soundet i hiphopens subgenre Chopped & Screwed, en nischad musikform med ursprung i södra USA. Under årens gång har nichen vuxit och idag är det nästan en oskriven regel att hiphopartister släpper en chopped & screwed version av sina släpp. Med hjälp av neddraget tempo får låten en helt ny innebörd - Beatsen, de förvrängda rösterna, ofta kombinerade med klassisk DJ-scratching, kan totalt förändra låten från originalet. Budskapet i texterna får en betydligt tyngre och tydligare effekt, samtidigt som det ger upphov till den kreativa utmaningen av att planera låtar, välja rätt tillfälle för beat-skipping, scratching och rätt tempo beroende på vilken låt och vad som vill framhävas. Detta begränsas såklart inte bara till enbart hiphop utan kan användas med vilken musikgenre som helst där bara fantasin sätter gränserna.",
             "imgUrl": "lineup/jim-35.png",
             "playUrl": "https://soundcloud.com/grupp054/soon-radio-jim35-1"
         },
@@ -119,9 +122,6 @@
         },
         {
             "name": "Marcus Sjögren"
-        },
-        {
-            "name": "Victor"
         },
         {
             "name": "Kirill Nilsson",
