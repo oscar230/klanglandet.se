@@ -30,8 +30,8 @@ function TheFestival() {
                             </a>
                         </div>
                         <div className="the-festival-page__content__poster">
-                            <a href="/poster-lineup.png" target="_blank">
-                                <img src="/poster-workshops.png" alt="Poster of artist lineup" />
+                            <a href="/poster-workshops.png" target="_blank">
+                                <img src="/poster-workshops.png" alt="Poster of workshop lineup" />
                             </a>
                         </div>
                     </div>
