@@ -23,6 +23,19 @@ function TheFestival() {
                         </nav>
                     </div>
 
+                    <div className="the-festival-page__content__posters">
+                        <div className="the-festival-page__content__poster">
+                            <a href="/poster-lineup.png" target="_blank">
+                                <img src="/poster-lineup.png" alt="Poster of artist lineup" />
+                            </a>
+                        </div>
+                        <div className="the-festival-page__content__poster">
+                            <a href="/poster-lineup.png" target="_blank">
+                                <img src="/poster-workshops.png" alt="Poster of artist lineup" />
+                            </a>
+                        </div>
+                    </div>
+
                     <div>
                         <p>
                             Välkommen till Klanglandet – en elektronisk musikfestival där ljud och rytm förenas i en unik upplevelse. Här, där den fantastiska naturen samspelar med pulserande fest i industrilokaler, utforskar vi elektroniska toner och melodier. Låt dig svepas med av kraften i musiken och upplev en värld där varje ljud bär på sin egen unika känsla.
