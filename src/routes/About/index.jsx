@@ -16,7 +16,11 @@ function About() {
                     <p>
                         Klanglandet är mycket mer än bara en ideell förening. Vi är en passionerad grupp individer som brinner för att skapa och dela unika musik- och konstupplevelser, och vi tror starkt på att kultur ska vara tillgänglig för alla, oavsett var de befinner sig. Genom vårt engagemang som ideell förening strävar vi efter att inte bara underhålla utan också utmana och inspirera vår publik att utforska nya dimensioner av konst och kreativitet.
                     </p>
-                    <Link to={'/kontakt'} className="link">Kontakta oss</Link>
+                    <nav>
+                        <Link to={'/kontakt'} className="link">Kontakta oss</Link>
+                        <Link to={'/stadgar'} className="link">Stadgar</Link>
+                        <Link to={'https://forms.gle/FkNqjdNsPZzEyXnQ8'} className="link">Bli medlem</Link>
+                    </nav>
                     <p>
                         Vårt hjärta och själ ligger i att skapa och främja audiovisuella uttryck genom musik och konst. Vi ser konst och musik som kraftfulla verktyg för att förmedla känslor, tankar och erfarenheter som kan förena människor och överbygga kulturella och geografiska klyftor. Genom att vara en plattform för experimenterande och gränsöverskridande samarbeten mellan kreatörer från olika bakgrunder och discipliner strävar vi efter att skapa en levande och inkluderande kulturscen.
                     </p>
