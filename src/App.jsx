@@ -11,6 +11,7 @@ import Lineup from './routes/Lineup';
 import Listen from './routes/Listen';
 import WorkShops from './routes/WorkShops';
 import ByLaws from './routes/ByLaws';
+import Member from './routes/Member';
 
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
         <Route path="/funktionar" element={<Volunteer />} />
         <Route path="/listen" element={<Listen />} />
         <Route path="/stadgar" element={<ByLaws />} />
+        <Route path="/medlem" element={<Member />} />
         <Route path="*" element={<NoMatch />} />
       </Routes>
       <Footer />
