@@ -10,6 +10,6 @@
     transition: fill .3s;
 }
 
-.social-media > div:hover path {
+.social-media>div:hover path {
     fill: var(--pink);
 }

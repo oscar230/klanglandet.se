@@ -84,7 +84,8 @@ a:hover {
   color: var(--yellow);
 }
 
-.link,.link-inline {
+.link,
+.link-inline {
   color: var(--yellow);
   /* text-decoration: underline; */
   transition: border 0.3s, color 0.3s;
@@ -93,12 +94,15 @@ a:hover {
   border-right: 1px solid var(--blue);
   padding: 0 .5rem;
 }
+
 .link-inline {
   text-decoration: underline;
   border: none;
   transition: none;
 }
-.link:hover,.link-inline:hover {
+
+.link:hover,
+.link-inline:hover {
   color: var(--pink);
   /* text-decoration: none; */
   border-left: 1px solid transparent;

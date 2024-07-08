@@ -8,16 +8,18 @@
     position: relative;
 }
 
-.work-shops-page h1, 
+.work-shops-page h1,
 .work-shops-page p {
     width: 90vw;
     margin: auto;
 }
+
 .work-shops-page h1 {
     text-align: center;
     margin-bottom: 2rem;
     margin-top: 4rem;
 }
+
 .work-shops-page__work-shops {
     max-width: 64rem;
     margin: auto;
@@ -28,15 +30,18 @@
     max-width: 50%;
     padding: 0;
 }
+
 .work-shops-page__work-shops p {
     text-align: left;
 }
+
 .work-shops__work-shop {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: .5rem;
 }
+
 .divider {
     height: .5rem;
     width: .5rem;
@@ -60,13 +65,16 @@
     margin-top: 0;
     margin-bottom: 0;
 }
+
 .work-shops__work-shop h3 {
     font-weight: 400;
     /* transition: color .3s; */
 }
+
 .work-shops__work-shop.is-active h3 {
     color: var(--pink);
 }
+
 /* .work-shops__work-shop h3:hover {
     cursor: pointer;
     color: var(--yellow)
@@ -84,6 +92,7 @@
     right: -1rem;
     max-width: 40%;
 }
+
 .work-shops-page .curve--pink {
     transform: rotateY(180deg);
     left: -1rem;
@@ -99,6 +108,7 @@
     .work-shops-page .curve--blue {
         max-width: 65%;
     }
+
     .work-shops-page .curve--pink {
         max-width: 65%;
     }
@@ -107,6 +117,7 @@
         max-width: 100%;
         justify-content: center;
     }
+
     /* .button-lookalike {
         min-width: 70%;
         font-size: 1.3rem !important;

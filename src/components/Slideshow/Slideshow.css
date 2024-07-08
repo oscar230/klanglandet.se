@@ -5,16 +5,18 @@
 }
 
 .slide img {
-   width: 100%;
-   height: 100%;
-   object-fit: cover;
-   border-radius: 0.5rem;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0.5rem;
 }
+
 .slides {
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
 }
+
 .slide {
     min-width: 1024px;
     display: flex;
@@ -44,6 +46,7 @@
     padding: 0;
     margin: 0;
 }
+
 .slide__button.active {
     background-color: var(--yellow);
 }
@@ -54,6 +57,7 @@
     .slide__container {
         max-width: 18.75rem;
     }
+
     .slide {
         min-width: 18.75rem;
         padding: 0;

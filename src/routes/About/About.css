@@ -62,7 +62,8 @@
         justify-content: center;
     }
 
-    .about-page .buy-button, .about-page button {
+    .about-page .buy-button,
+    .about-page button {
         font-size: 1.3rem;
         background-color: var(--bg-black);
     }

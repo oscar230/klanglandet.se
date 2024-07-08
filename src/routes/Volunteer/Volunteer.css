@@ -16,9 +16,11 @@
     align-items: center;
     gap: 1rem;
 }
+
 .volunteer-page__content p {
     margin: 1rem 0;
 }
+
 .volunteer-page .curve {
     position: absolute;
     height: auto;
@@ -31,6 +33,7 @@
     right: -1rem;
     max-width: 40%;
 }
+
 .volunteer-page .curve--yellow {
     left: -1rem;
     bottom: 0;
@@ -38,6 +41,7 @@
     width: auto;
     z-index: -1;
 }
+
 .volunteer-page .curve--green {
     right: -1rem;
     transform: rotateY(180deg);
@@ -49,11 +53,13 @@
     .volunteer-page {
         text-align: center;
     }
+
     .volunteer-page .curve--yellow,
     .volunteer-page .curve--green {
         height: auto;
         max-width: 100%;
     }
+
     .volunteer-page .curve--blue {
         max-width: 65%;
     }

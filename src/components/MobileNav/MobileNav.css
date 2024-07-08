@@ -22,11 +22,13 @@
     gap: 1rem;
     justify-content: center;
 }
+
 .mobile-nav a {
     font-family: var(--font-heading);
     text-transform: uppercase;
     font-size: 2.4rem;
 }
+
 .mobile-nav .active {
     color: var(--pink)
 }

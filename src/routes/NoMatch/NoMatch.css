@@ -1,7 +1,8 @@
 .no-match-page {
     min-height: 100vh;
 }
-.no-match-page > div {
+
+.no-match-page>div {
     padding-top: 4rem;
     display: flex;
     flex-direction: column;

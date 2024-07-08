@@ -1,9 +1,11 @@
 .the-festival-page {
     position: relative;
 }
+
 .the-festival-page h1 {
     text-align: center;
 }
+
 /* .the-festival-page__time-and-place {
     margin: 0;
     font-size: 1rem;
@@ -21,7 +23,7 @@
     margin-top: 4rem;
 }
 
-.the-festival-page__content nav{
+.the-festival-page__content nav {
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
@@ -63,12 +65,12 @@
     margin: 2rem 0;
 }
 
-.the-festival-page__content__posters > .the-festival-page__content__poster {
+.the-festival-page__content__posters>.the-festival-page__content__poster {
     display: inline;
     margin: 0 0.5rem;
 }
 
-.the-festival-page__content__posters > .the-festival-page__content__poster > a > img {
+.the-festival-page__content__posters>.the-festival-page__content__poster>a>img {
     height: auto;
     width: 25vw;
 }
@@ -94,12 +96,12 @@
         margin-bottom: 2rem;
     }
 
-    .the-festival-page__content__posters > .the-festival-page__content__poster {
+    .the-festival-page__content__posters>.the-festival-page__content__poster {
         display: block;
         margin: 0.5rem 0;
     }
 
-    .the-festival-page__content__posters > .the-festival-page__content__poster > a > img {
+    .the-festival-page__content__posters>.the-festival-page__content__poster>a>img {
         height: auto;
         width: 90vw;
     }

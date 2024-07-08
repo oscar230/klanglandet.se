@@ -7,7 +7,7 @@ import SocialMedia from "../SocialMedia";
 function Footer() {
     // Use useLocation hook to get current location
     const location = useLocation();
-    
+
     // Scroll to top when path changes
     useEffect(() => {
         window.scrollTo(0, 0);

@@ -39,7 +39,7 @@
     padding-bottom: 12rem;
 }
 
-.about-page__content nav{
+.about-page__content nav {
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
@@ -70,7 +70,8 @@
         justify-content: center;
     }
 
-    .about-page .buy-button, .about-page button {
+    .about-page .buy-button,
+    .about-page button {
         font-size: 1.3rem;
         background-color: var(--bg-black);
     }

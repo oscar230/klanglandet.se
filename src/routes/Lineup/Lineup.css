@@ -3,16 +3,18 @@
     position: relative;
 }
 
-.lineup-page h1, 
+.lineup-page h1,
 .lineup-page p {
     text-align: center;
     width: 100%;
     max-width: 100%;
 }
+
 .lineup-page h1 {
     margin-bottom: 2rem;
     margin-top: 4rem;
 }
+
 .lineup-page__artists-section {
     max-width: 64rem;
     margin: auto;
@@ -32,6 +34,7 @@
     justify-content: center;
     margin-bottom: 3rem;
 }
+
 .lineup__links {
     display: flex;
     flex-direction: column;
@@ -40,6 +43,7 @@
     margin: 3rem 1rem;
     gap: 2rem;
 }
+
 .lineup__links div {
     display: flex;
     flex-direction: column;
@@ -50,13 +54,16 @@
 .lineup__artist {
     padding-right: .5rem;
 }
+
 .lineup__artist h3 {
     font-weight: 400;
     /* transition: color .3s; */
 }
+
 .lineup__artist.is-active h3 {
     color: var(--pink);
 }
+
 /* .lineup__artist h3:hover {
     cursor: pointer;
     color: var(--yellow)
@@ -74,6 +81,7 @@
     right: -1rem;
     max-width: 40%;
 }
+
 .lineup-page .curve--pink {
     transform: rotateY(180deg);
     left: -1rem;
@@ -89,6 +97,7 @@
     .lineup-page .curve--blue {
         max-width: 65%;
     }
+
     .lineup-page .curve--pink {
         max-width: 65%;
     }
@@ -97,6 +106,7 @@
         max-width: 100%;
         justify-content: center;
     }
+
     /* .button-lookalike {
         min-width: 70%;
         font-size: 1.3rem !important;
