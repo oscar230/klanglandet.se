@@ -10,6 +10,7 @@ import Contact from './routes/Contact';
 import Lineup from './routes/Lineup';
 import Listen from './routes/Listen';
 import WorkShops from './routes/WorkShops';
+import Map from './routes/Map';
 
 
 function App() {
@@ -26,6 +27,7 @@ function App() {
         <Route path="/festivalen" element={<TheFestival />} />
         <Route path="/funktionar" element={<Volunteer />} />
         <Route path="/listen" element={<Listen />} />
+        <Route path="/karta" element={<Map />} />
         <Route path="*" element={<NoMatch />} />
       </Routes>
       <Footer />

@@ -15,6 +15,10 @@ function TheFestival() {
                         <h1>Festivalen</h1>
                         <p className="subtitle">19-21 juli 2024 | <a className="subtitle" href="#location">Östanås, Värmland</a></p>
                         <nav>
+                            <Link className="link" to={'/karta'}>Festivalkarta</Link>
+                        </nav>
+                        <br />
+                        <nav>
                             <Link className="link" to={'/om-oss'}>Om oss</Link>
                             <Link className="link" to={'/lineup'}>Lineup</Link>
                             <Link className="link" to={'/workshops'}>Workshops</Link>
@@ -76,8 +80,7 @@ function TheFestival() {
                         <p>
                             Klanglandet festival håller till vid Östanås, Molkom i Värmland. Du hittar till oss här:
                         </p>
-                        <p><strong><a href="https://maps.app.goo.gl/yjDK5UMGWBZcMrZ46">ÖSTANÅS 615</a></strong></p>
-
+                        <Link className="link" to={'https://maps.app.goo.gl/yjDK5UMGWBZcMrZ46'}>Google Maps-karta till ÖSTANÅS 615</Link>
                     </div>
                     <div>
                         <h2>Transport</h2>
