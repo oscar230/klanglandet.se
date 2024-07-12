@@ -53,9 +53,12 @@
     width: 1em;
 }
 
+.about-page__content .rules {
+    margin: 0 2rem !important;
+}
+
 .about-page__content .rules > li {
     list-style: circle !important;
-    padding-left: 2rem !important;
 }
 
 @media screen and (max-width: 768px) {
@@ -84,5 +87,9 @@
     .about-page .buy-button, .about-page button {
         font-size: 1.3rem;
         background-color: var(--bg-black);
+    }
+
+    .about-page__content .map,.poster {
+        width: 90vw;
     }
 }
