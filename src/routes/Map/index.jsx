@@ -2,7 +2,6 @@ import Curve from "../../components/Curve";
 import Header from "../../components/Header";
 import './Map.css';
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
-import { Link } from "react-router-dom";
 
 function Map() {
 
@@ -27,15 +26,22 @@ function Map() {
                     <h2>Trivselregler</h2>
                     <p>
                         <ul className="rules">
-                            <li><p>Ingen rasism, homofobi, sexism eller kränkande glåpord.</p></li>
-                            <li><p>Inga glasflaskor.</p></li>
-                            <li><p>4 meter mellan tält och fordon på campingen, prata med arrangörer om du vill få ett undantag för detta.</p></li>
-                            <li><p>Hämta ditt festivalarmband i entrén innan du parkerar eller sätter ner ditt tält, detta armband ska vara på under hela festivalen.</p></li>
+                            <li><p>Visa hänsyn för naturen, medbesökare, ansvariga och lokalbefolkningen.</p></li>
+                            <li><p>Avstå från att medtaga drycker i glasflaskor, tänk på naturen och våra fötter.</p></li>
+                            <li><p>Skräp och pant hör hemma i dedikerade sopkärl och pantlådor och fimpar är särskilt olämpliga i gräs och stigar och vägar.</p></li>
+                            <li><p>Klanglandet är en trygg plats där alla vänligt sinnade är välkomna.</p></li>
+                            <li><p>4 meter mellan tält och fordon på campingen, fordonscamping och tältcamping sker på olika platser, prata med en arrangör om du vill få ett undantag för detta.</p></li>
+                            <li><p>Armbandet du får i entren bärs under hela festivalen.</p></li>
+                            <li><p>Det är eldningsförbud på hela festivalområdet förutom på förutbestämda tider i grillstugan.</p></li>
                         </ul>
                     </p>
-                    <p>Om man bryter mot dessa trivselregler kan man bli avstängd från festivalen.</p>
+                    <p>Om alla följer dessa regler får vi en fin gemenskap tillsammans, om man bryter mot detta kan man bli avstängd från festivalen.</p>
+                    <h2>Grillstugan</h2>
+                    <p>Grillstugan är den enda platsen på festivalområdet som tillåter eldning. Grillstugan är öppen fredag 17:00 till 19:00, lördag 12:00 till 14:00 och lördag 17:00 till 19:00.</p>
                     <h2>Lost and found</h2>
                     <p>Upphittade värdesaker hittar ni i baracken vid entrén, fråga en arrangör ifall du behöver tillgång till baracken. Det är inte tillåtet att beträda baracken utan tillstånd från en arrangör.</p>
+                    <h2>Ström</h2>
+                    <p>Ström för att ladda telefoner och dylikt hittar ni under solscenens aktiva timmar vid informationssymbolen intill denna scen. Det finns ström vid chillen under hela festivalen.</p>
                     <h2>Musik</h2>
                     <a href="/poster-lineup.png" target="_blank">
                         <img className="poster" src="/poster-lineup.png" alt="Poster of artist lineup" />
