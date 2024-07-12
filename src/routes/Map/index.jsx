@@ -37,7 +37,7 @@ function Map() {
                     </p>
                     <p>Om alla följer dessa regler får vi en fin gemenskap tillsammans, om man bryter mot detta kan man bli avstängd från festivalen.</p>
                     <h2>Grillstugan</h2>
-                    <p>Grillstugan är den enda platsen på festivalområdet som tillåter eldning. Grillstugan är öppen fredag 17:00 till 19:00, lördag 12:00 till 14:00 och lördag 17:00 till 20:00.</p>
+                    <p>Grillstugan är den enda platsen på festivalområdet som tillåter eldning. Grillstugan är öppen fredag 17:00 till 20:00, lördag 12:00 till 14:00 och lördag 17:00 till 20:00.</p>
                     <h2>Lost and found</h2>
                     <p>Upphittade värdesaker hittar ni i baracken vid entrén, fråga en arrangör ifall du behöver tillgång till baracken. Det är inte tillåtet att beträda baracken utan tillstånd från en arrangör.</p>
                     <h2>Ström</h2>
