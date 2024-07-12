@@ -26,7 +26,7 @@ function Landing() {
                     <nav className="landing-page__nav">
                         <Link to={'/festivalen'} className="landing-page__link">Festivalen</Link>
                         <Link to={'/om-oss'} className="landing-page__link">Om oss</Link>
-                        <Link to={'/funktionar'} className="landing-page__link">Bli funktionär</Link>
+                        {/* <Link to={'/funktionar'} className="landing-page__link">Bli funktionär</Link> */}
                         {
                             isDesktop ?
                                 <div className="landing-page__cta">
