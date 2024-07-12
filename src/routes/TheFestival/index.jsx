@@ -85,8 +85,12 @@ function TheFestival() {
                     <div>
                         <h2>Transport</h2>
                         <p>
-                            Ta gärna buss 300 till Östanås hållplats, se dock till att kolla tiderna innan. Om ni tar bilen samåk och samordna era turer!
+                            Ta gärna <a href="https://www.varmlandstrafik.se/varmlandstrafik" target="_blank">buss 300</a> med Värmlandstrafik till Östanås hållplats. Om ni tar bilen, samåk och samordna era turer.
                         </p>
+                        <p>
+                            Om ni går av bussen vid hållplats Östanås, gå väster ut genom skogen istället för att gå längs länsväg 240 som kan vara tungt trafikerad, för din säkerhet. Se länk nedan för gångväg från busshållplatsen till festivalen.
+                        </p>
+                        <Link className="link" to={'https://maps.app.goo.gl/GRprpcrrrJYbSXFQ9'}>Google Maps-karta gångväg från busshållplats</Link>
                     </div>
                     <div>
                         <p>
