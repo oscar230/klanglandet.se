@@ -28,9 +28,9 @@ function Map() {
                         <ul className="rules">
                             <li><p>Visa hänsyn för naturen, medbesökare, ansvariga och lokalbefolkningen.</p></li>
                             <li><p>Avstå från att medtaga drycker i glasflaskor, tänk på naturen och våra fötter.</p></li>
-                            <li><p>Skräp och pant hör hemma i dedikerade sopkärl och pantlådor och fimpar är särskilt olämpliga i gräs och stigar och vägar.</p></li>
+                            <li><p>Skräp hör hemma i sopkärl, och pant i pantlådor. Fimpar är särskilt olämpligt att kasta i naturen.</p></li>
                             <li><p>Klanglandet är en trygg plats där alla vänligt sinnade är välkomna.</p></li>
-                            <li><p>Tänk på att hålla avstånd mellan tält campingen. Fordonscamping och tältcamping sker på olika platser.</p></li>
+                            <li><p>Tänk på att hålla avstånd mellan tälten på campingen. Fordonscamping och tältcamping sker på olika platser.</p></li>
                             <li><p>Armbandet du får i entren bärs under hela festivalen.</p></li>
                             <li><p>Det är eldningsförbud på hela festivalområdet förutom på förutbestämda tider i grillstugan.</p></li>
                         </ul>
