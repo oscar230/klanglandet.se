@@ -27,7 +27,7 @@ function Map() {
                     <p>
                         <ul className="rules">
                             <li><p>Visa hänsyn för naturen, medbesökare, ansvariga och lokalbefolkningen.</p></li>
-                            <li><p>Avstå från att medtaga drycker i glasflaskor, tänk på naturen och våra fötter.</p></li>
+                            <li><p>Avstå från drycker i glasflaskor, tänk på naturen och våra fötter.</p></li>
                             <li><p>Skräp hör hemma i sopkärl, och pant i pantlådor. Fimpar är särskilt olämpligt att kasta i naturen.</p></li>
                             <li><p>Klanglandet är en trygg plats där alla vänligt sinnade är välkomna.</p></li>
                             <li><p>Tänk på att hålla avstånd mellan tälten på campingen. Fordonscamping och tältcamping sker på olika platser.</p></li>
