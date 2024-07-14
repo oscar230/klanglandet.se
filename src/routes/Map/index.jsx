@@ -35,7 +35,7 @@ function Map() {
                             <li><p>Det är eldningsförbud på hela festivalområdet förutom på förutbestämda tider i grillstugan.</p></li>
                         </ul>
                     </p>
-                    <p>Om alla följer dessa regler får vi en fin gemenskap tillsammans, om man bryter mot detta kan man bli avstängd från festivalen.</p>
+                    <p>Om alla följer dessa regler får vi en fin gemenskap tillsammans, om man bryter mot dessa regler kan det leda till att ditt festivalarmband klipps.</p>
                     <h2>Grillstugan</h2>
                     <p>Grillstugan är den enda platsen på festivalområdet som tillåter eldning. Grillstugan är öppen fredag 17:00 till 20:00, lördag 12:00 till 14:00 och lördag 17:00 till 20:00.</p>
                     <h2>Lost and found</h2>
