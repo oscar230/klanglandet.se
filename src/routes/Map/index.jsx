@@ -42,6 +42,8 @@ function Map() {
                     <p>Upphittade värdesaker hittar ni i baracken vid entrén, fråga en arrangör ifall du behöver tillgång till baracken. Det är inte tillåtet att beträda baracken utan tillstånd från en arrangör.</p>
                     <h2>Ström</h2>
                     <p>Ström för att ladda telefoner och dylikt hittar ni under solscenens aktiva timmar vid informationssymbolen intill denna scen. Det finns ström vid chillen under hela festivalen.</p>
+                    <h2>Dryck</h2>
+                    <p>Tänk på att vi inte har dryck till försäljning, så ta med dig detta.</p>
                     <h2>Musik</h2>
                     <a href="/poster-lineup.png" target="_blank">
                         <img className="poster" src="/poster-lineup.png" alt="Poster of artist lineup" />
