@@ -13,7 +13,7 @@ function TheFestival() {
                 <section className="the-festival-page__content" >
                     <div>
                         <h1>Festivalen</h1>
-                        <p className="subtitle">19-21 juli 2024 | <a className="subtitle" href="#location">Östanås, Värmland</a></p>
+                        <p className="subtitle">Festivalen för 2024 hölls 19-21 juli i <a className="subtitle" href="#location">Östanås, Värmland</a>, tack till alla som kom! Tillsammans skapade vi vackra minnen och fina stunder.</p>
                         <nav>
                             <Link className="link" to={'/karta'}>Festivalkarta</Link>
                         </nav>
