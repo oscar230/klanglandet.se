@@ -27,7 +27,7 @@ function About() {
                         En av våra mest spännande initiativ är vår planerade årliga musikfestival, som är en central del av vår verksamhet och planeras med stor omsorg av våra medlemmar. Det är en kollektiv ansträngning där vi alla bidrar med vår passion och expertis för att skapa en unik och minnesvärd upplevelse för våra besökare. Festivalen kommer att vara en plattform för att upptäcka nya talanger och njuta av favoriter inom konst och musik, samtidigt som den kommer att erbjuda interaktiva aktiviteter och workshops där deltagarna kan delta aktivt och lära sig mer om olika konstnärliga uttryckssätt.
                     </p>
                     <div className="about-page__btn-container">
-                        <BuyButton>Köp biljetter</BuyButton>
+                        {/* <BuyButton>Köp biljetter</BuyButton> */}
                     </div>
                 </div>
             </FadeInAnimationWrapper>

@@ -35,7 +35,7 @@ function Footer() {
                     <Link className="link" to={'/workshops'}>Workshops</Link>
                 </nav>
 
-                <BuyButton>Köp biljetter</BuyButton>
+                {/* <BuyButton>Köp biljetter</BuyButton> */}
             </footer>
             <div className="watermark"><a href="https://cecilialjungquist.github.io/min-portfolio/" target="_blank">producerad av cecilia ljungquist {currentYear}</a></div>
         </>
