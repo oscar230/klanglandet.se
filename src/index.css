@@ -112,10 +112,11 @@ img {
 #main-date {
   position: absolute;
   font-family: var(--font-heading);
-  font-size: 1.4rem;
+  font-size: 3.1rem;
   writing-mode: vertical-rl;
   text-orientation: mixed;
-  /* transform: rotateZ(180deg); */
+  padding-left: 50%;
+  padding-top: 1%;
 }
 
 .subtitle {
