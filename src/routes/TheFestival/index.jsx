@@ -14,7 +14,6 @@ function TheFestival() {
                     <div>
                         <h1>Festivalen</h1>
                         <p className="subtitle">Festivalen för 2025 hålls 25-27 juli i <a className="subtitle" href="#location">Östanås, Värmland</a></p>
-                        <br />
                         <nav>
                             <Link className="link" to={'/om-oss'}>Om oss</Link>
                             <Link className="link" to={'/kontakt'}>Kontakt</Link>
