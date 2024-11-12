@@ -23,7 +23,7 @@ function Header() {
                 <div className="header__section">
                     <figure className="header__logo">
                         <Link to={'/'}>
-                            <img src="/logo-date-2025.png" alt="Klanglandet logo. Round image with flowers and sun." />
+                            <img src="/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
                         </Link>
                     </figure>
                     {
