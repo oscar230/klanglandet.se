@@ -32,8 +32,6 @@ function Footer() {
                     <Link className="link" to={'/om-oss'}>Om oss</Link>
                     {/* <Link className="link" to={'/funktionar'}>Bli funktionär</Link> */}
                     <Link className="link" to={'/kontakt'}>Kontakt</Link>
-                    <Link className="link" to={'/lineup'}>Lineup</Link>
-                    <Link className="link" to={'/workshops'}>Workshops</Link>
                 </nav>
 
                 {/* <BuyButton>Köp biljetter</BuyButton> */}
