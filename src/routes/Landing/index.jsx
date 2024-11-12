@@ -24,8 +24,8 @@ function Landing() {
                         <img src="/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
                     </figure>
                     <nav className="landing-page__nav">
-                        {/* <Link to={'/festivalen'} className="landing-page__link">Festivalen</Link> */}
-                        {/* <Link to={'/om-oss'} className="landing-page__link">Om oss</Link> */}
+                        <Link to={'/festivalen'} className="landing-page__link">Festivalen</Link>
+                        <Link to={'/om-oss'} className="landing-page__link">Om oss</Link>
                         {/* <Link to={'/funktionar'} className="landing-page__link">Bli funktionär</Link> */}
                         {/* {
                             isDesktop ?
