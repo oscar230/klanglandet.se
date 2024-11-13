@@ -19,6 +19,13 @@ function TheFestival() {
                             <Link className="link" to={'/kontakt'}>Kontakt</Link>
                         </nav>
                     </div>
+                    <div className="the-festival-page__content__posters">
+                        <div className="the-festival-page__content__poster">
+                            <a href="https://www.instagram.com/klanglandet/" target="_blank">
+                                <img src="/festival-2025-teaser.jpeg" alt="Bild av logotyp och dansande människor för att introducera festivalen 2025, texten säger 2025 25-27 juli." />
+                            </a>
+                        </div>
+                    </div>
                 </section>
             </FadeInAnimationWrapper>
         </div>
