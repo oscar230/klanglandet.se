@@ -90,10 +90,10 @@ function Lineup() {
                             <p>Sugen på mer än dans?</p>
                             <Link className="link" to={'/workshops'}>Kolla in våra workshops</Link>
                         </div>
-                        {/* <div>
+                        <div>
                             <p>Eller vill du kanske vara med att bidra?</p>
                             <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
-                        </div> */}
+                        </div>
                         {
                             artistsInSlideshow.length < 3 &&
                             <div className="lineup-page__buy-btn-container">

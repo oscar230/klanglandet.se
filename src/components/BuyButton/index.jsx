@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 function BuyButton({ children }) {
 
     function navigate() {
-        window.open('https://klanglandet.se/505', '_blank');
+        window.open('https://klanglandet.se/404', '_blank');
     }
 
     const stylesWhileTap = {
@@ -12,6 +12,7 @@ function BuyButton({ children }) {
         scale: "0.9"
     }
 
+    return <span></span>
     return (
         <motion.button className="buy-button" onClick={navigate} whileTap={stylesWhileTap}>
             {children}

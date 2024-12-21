@@ -25,17 +25,16 @@ function Footer() {
                     <SocialMedia />
                 </section>
 
-                {/* Uppdatera efter behov - kanske ta bort Om oss på första sidan för att ge plats åt line up? */}
                 <nav className="footer__nav">
                     <Link className="link" to={'/festivalen'}>Festivalen</Link>
                     <Link className="link" to={'/festivalen2024'}>Arkiv</Link>
                     <Link className="link" to={'/om-oss'}>Om oss</Link>
-                    {/* <Link className="link" to={'/funktionar'}>Bli funktionär</Link> */}
+                    <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
                     <Link className="link" to={'/medlem'}>Bli medlem</Link>
                     <Link className="link" to={'/kontakt'}>Kontakt</Link>
                 </nav>
 
-                {/* <BuyButton>Köp biljetter</BuyButton> */}
+                <BuyButton>Köp biljetter</BuyButton>
             </footer>
             <div className="watermark"><a href="https://cecilialjungquist.github.io/min-portfolio/" target="_blank">producerad av cecilia ljungquist {currentYear}</a></div>
         </>

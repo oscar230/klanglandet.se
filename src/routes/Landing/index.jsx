@@ -7,14 +7,14 @@ import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 
 
 function Landing() {
-    const [isDesktop, setIsDesktop] = useState(window.innerWidth > 768);
+    const isDesktop = useState(window.innerWidth > 768);
 
     return (
         <div className="landing-page">
             {
                 isDesktop && (
                     <header className="landing-page__header">
-                        {/* <BuyButton>Köp biljetter</BuyButton> */}
+                        <BuyButton>Köp biljetter</BuyButton>
                     </header>
                 )
             }
@@ -26,7 +26,7 @@ function Landing() {
                     <nav className="landing-page__nav">
                         <Link to={'/festivalen'} className="landing-page__link">Festivalen<br />2025 25-27 juli</Link>
                         <Link to={'/om-oss'} className="landing-page__link">Om oss</Link>
-                        {/* <Link to={'/funktionar'} className="landing-page__link">Bli funktionär</Link> */}
+                        <Link to={'/funktionar'} className="landing-page__link">Bli funktionär</Link>
                         <Link to={'/medlem'} className="landing-page__link">Bli medlem</Link>
                         {
                             isDesktop ?
