@@ -13,7 +13,6 @@ function Member() {
                 <div className="about-page__content" >
                     <h1>Bli medlem</h1>
                     <nav>
-                        <Link to={'/stadgar'} className="link">Stadgar</Link>
                         <Link to={'https://forms.gle/FkNqjdNsPZzEyXnQ8'} className="link">Registrera dig som medlem</Link>
                     </nav>
                     <p>

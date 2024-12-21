@@ -11,7 +11,6 @@ import Contact from './routes/Contact';
 import Lineup from './routes/Lineup';
 import Listen from './routes/Listen';
 import WorkShops from './routes/WorkShops';
-import ByLaws from './routes/ByLaws';
 import Member from './routes/Member';
 import Map from './routes/Map';
 
@@ -32,7 +31,6 @@ function App() {
         <Route path="/festivalen2024" element={<TheFestival2024 />} />
         <Route path="/funktionar" element={<Volunteer />} />
         <Route path="/listen" element={<Listen />} />
-        <Route path="/stadgar" element={<ByLaws />} />
         <Route path="/medlem" element={<Member />} />
         <Route path="/karta" element={<Map />} />
         <Route path="*" element={<NoMatch />} />

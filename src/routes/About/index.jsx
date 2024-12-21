@@ -15,7 +15,6 @@ function About() {
                     <h1>Om oss</h1>
                     <nav>
                         <Link to={'/kontakt'} className="link">Kontakta oss</Link>
-                        <Link to={'/stadgar'} className="link">Stadgar</Link>
                         <Link to={'/medlem'} className="link">Bli medlem</Link>
                     </nav>
                     <p>
