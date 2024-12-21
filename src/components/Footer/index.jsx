@@ -30,7 +30,6 @@ function Footer() {
                     <Link className="link" to={'/festivalen2024'}>Arkiv</Link>
                     <Link className="link" to={'/om-oss'}>Om oss</Link>
                     <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
-                    <Link className="link" to={'/medlem'}>Bli medlem</Link>
                     <Link className="link" to={'/kontakt'}>Kontakt</Link>
                 </nav>
 

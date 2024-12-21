@@ -15,7 +15,6 @@ function About() {
                     <h1>Om oss</h1>
                     <nav>
                         <Link to={'/kontakt'} className="link">Kontakta oss</Link>
-                        <Link to={'/medlem'} className="link">Bli medlem</Link>
                     </nav>
                     <p>
                         Klanglandet är mycket mer än bara en ideell förening. Vi är en passionerad grupp individer som brinner för att skapa och dela unika musik- och konstupplevelser, och vi tror starkt på att kultur ska vara tillgänglig för alla, oavsett var de befinner sig. Genom vårt engagemang som ideell förening strävar vi efter att inte bara underhålla utan också utmana och inspirera vår publik att utforska nya dimensioner av konst och kreativitet.
