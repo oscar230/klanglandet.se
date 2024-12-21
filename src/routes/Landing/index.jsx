@@ -38,7 +38,7 @@ function Landing() {
                                 </div>
                                 :
                                 <BuyButton>KÖP BILJETTER</BuyButton>
-                        } */}
+                        }
                     </nav>
                 </section>
             </FadeInAnimationWrapper>
