@@ -41,7 +41,7 @@ function Header() {
                 {
                     isDesktop ? (
                         <div>
-                            <BuyButton>Köp biljetter</BuyButton>
+                            {/* <BuyButton>Köp biljetter</BuyButton> */}
                         </div>
                     ) : (
                         <div id="header__hamburger" onClick={toggleMenu} className={`${isOpen ? 'open' : ''}`}>
