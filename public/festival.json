@@ -1,0 +1,46 @@
+{
+    "artists": [
+        {
+            "name": "DJ Testsson 1",
+            "desc": "Lorem ipsum dolor sit amet",
+            "imgUrl": "/lineup/oscar.png",
+            "playUrl": "https://example.com/"
+        },
+        {
+            "name": "DJ Testsson 2",
+            "desc": "Lorem ipsum dolor sit amet",
+            "imgUrl": "/lineup/oscar.png",
+            "playUrl": "https://example.com/"
+        },
+        {
+            "name": "DJ Testsson 3",
+            "desc": "Lorem ipsum dolor sit amet",
+            "imgUrl": "/lineup/oscar.png",
+            "playUrl": "https://example.com/"
+        },
+        {
+            "name": "DJ Testsson 4",
+            "desc": "Lorem ipsum dolor sit amet",
+            "imgUrl": "/lineup/oscar.png",
+            "playUrl": "https://example.com/"
+        },
+        {
+            "name": "DJ Testsson 5",
+            "desc": "Lorem ipsum dolor sit amet",
+            "imgUrl": "/lineup/oscar.png",
+            "playUrl": "https://example.com/"
+        },
+        {
+            "name": "DJ Testsson 6",
+            "desc": "Lorem ipsum dolor sit amet",
+            "imgUrl": "/lineup/oscar.png",
+            "playUrl": "https://example.com/"
+        },
+        {
+            "name": "DJ Testsson 7",
+            "desc": "Lorem ipsum dolor sit amet",
+            "imgUrl": "/lineup/oscar.png",
+            "playUrl": "https://example.com/"
+        }
+    ]
+}

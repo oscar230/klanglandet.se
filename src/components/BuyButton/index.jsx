@@ -12,7 +12,6 @@ function BuyButton({ children }) {
         scale: "0.9"
     }
 
-    return <span></span>
     return (
         <motion.button className="buy-button" onClick={navigate} whileTap={stylesWhileTap}>
             {children}

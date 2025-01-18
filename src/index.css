@@ -99,6 +99,7 @@ a:hover {
   text-decoration: underline;
   border: none;
   transition: none;
+  padding: 0;
 }
 
 .link:hover,
