@@ -1,4 +1,4 @@
-import './TheFestival2024.css';
+import './Festival.css';
 import { Link } from "react-router-dom";
 import axios from 'axios';
 import BuyButton from "../../components/BuyButton";

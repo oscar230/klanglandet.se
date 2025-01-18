@@ -3,8 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Landing from './routes/Landing';
 import About from './routes/About';
 import NoMatch from './routes/NoMatch';
-import TheFestival from './routes/TheFestival';
-import TheFestival2024 from './routes/TheFestival2024';
+import Festival from './routes/Festival';
 import Volunteer from './routes/Volunteer';
 import Footer from './components/Footer';
 import Contact from './routes/Contact';
@@ -25,8 +24,7 @@ function App() {
         <Route path="/kontakt" element={<Contact />} />
         <Route path="/lineup" element={<Lineup />} />
         <Route path="/workshops" element={<WorkShops />} />
-        <Route path="/festivalen" element={<TheFestival />} />
-        <Route path="/festivalen2024" element={<TheFestival2024 />} />
+        <Route path="/festivalen" element={<Festival />} />
         <Route path="/funktionar" element={<Volunteer />} />
         <Route path="/listen" element={<Listen />} />
         <Route path="*" element={<NoMatch />} />
