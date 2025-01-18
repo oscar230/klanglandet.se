@@ -8,13 +8,6 @@ $ npm install
 $ npm run dev
 ```
 
-### Check for broken links
-Install `libevent-2.1-7`, for debian use `# apt install libevent-2.1-7`.
-```bash
-$ npx playwright install
-$ npm run check-links
-```
-
 ## React + Vite template
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 Currently, two official plugins are available:
