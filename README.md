@@ -14,6 +14,13 @@ Update and removed unused packages
 $ npx --yes npm-check --update-all
 ```
 
+### Analyze using Lighthouse
+Run these commands at once
+```bash
+$ npm run dev
+$ npx lighthouse http://localhost:5173/
+```
+
 ## React + Vite template
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 Currently, two official plugins are available:
