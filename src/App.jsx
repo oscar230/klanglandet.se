@@ -4,6 +4,7 @@ import Landing from './routes/Landing';
 import About from './routes/About';
 import NoMatch from './routes/NoMatch';
 import TheFestival from './routes/TheFestival';
+import TheFestival2024 from './routes/TheFestival2024';
 import Volunteer from './routes/Volunteer';
 import Footer from './components/Footer';
 import Contact from './routes/Contact';
@@ -18,7 +19,8 @@ function App() {
 
   return (
     <Router>
-      <header id='main-date'>19-21 JULI 2024</header>
+      {/* 25-27 JULI 2025 */}
+      <header id='main-date'></header>
       <Routes>
         <Route path="/" element={<Landing />} />
         <Route path="/om-oss" element={<About />} />
@@ -26,6 +28,7 @@ function App() {
         <Route path="/lineup" element={<Lineup />} />
         <Route path="/workshops" element={<WorkShops />} />
         <Route path="/festivalen" element={<TheFestival />} />
+        <Route path="/festivalen2024" element={<TheFestival2024 />} />
         <Route path="/funktionar" element={<Volunteer />} />
         <Route path="/listen" element={<Listen />} />
         <Route path="/stadgar" element={<ByLaws />} />

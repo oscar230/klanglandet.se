@@ -1,0 +1,8 @@
+User-agent: Googlebot
+Disallow: /qr/
+Disallow: /biljett/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://klanglandet.se/sitemap.txt

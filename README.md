@@ -1,5 +1,5 @@
-# Klanglandet Festival 2024
-This is the website [klanglandet.se](https://klanglandet.se/) for the festival Klanglandet held during the summer of 2024.
+# Klanglandet Festival 2025
+This is the website [klanglandet.se](https://klanglandet.se/) for the festival Klanglandet held during the summer of 2025.
 
 # Develop
 Feel free to push a PR with changes if you have any suggestions.

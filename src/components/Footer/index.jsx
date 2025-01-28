@@ -20,7 +20,7 @@ function Footer() {
             <footer className="footer">
                 <section className="footer__section">
                     <h2>Klanglandet</h2>
-                    <time dateTime="2024-07-19 12:00">19-21 JULI 2024</time>
+                    <time dateTime="2025-07-25 12:00">25-27 JULI 2025</time>
                     <p>ÖSTANÅS, Värmland</p>
                     <SocialMedia />
                 </section>
@@ -28,15 +28,13 @@ function Footer() {
                 {/* Uppdatera efter behov - kanske ta bort Om oss på första sidan för att ge plats åt line up? */}
                 <nav className="footer__nav">
                     <Link className="link" to={'/festivalen'}>Festivalen</Link>
+                    <Link className="link" to={'/festivalen2024'}>Arkiv</Link>
                     <Link className="link" to={'/om-oss'}>Om oss</Link>
                     {/* <Link className="link" to={'/funktionar'}>Bli funktionär</Link> */}
-                    <Link className="link" to={'/medlem'}>Bli medlem</Link>
                     <Link className="link" to={'/kontakt'}>Kontakt</Link>
-                    <Link className="link" to={'/lineup'}>Lineup</Link>
-                    <Link className="link" to={'/workshops'}>Workshops</Link>
                 </nav>
 
-                <BuyButton>Köp biljetter</BuyButton>
+                {/* <BuyButton>Köp biljetter</BuyButton> */}
             </footer>
             <div className="watermark"><a href="https://cecilialjungquist.github.io/min-portfolio/" target="_blank">producerad av cecilia ljungquist {currentYear}</a></div>
         </>
