@@ -29,11 +29,8 @@ function Header() {
                     {
                         isDesktop && (
                             <nav className="header__nav">
-                                {/* <NavLink to={'/lineup'}>Lineup</NavLink> */}
-                                <NavLink to={'/festivalen'}>Festivalen</NavLink>
+                                <NavLink to={'/festival'}>Festivalen</NavLink>
                                 <NavLink to={'/om-oss'}>Om oss</NavLink>
-                                <NavLink to={'/medlem'}>Bli medlem</NavLink>
-                                {/* <NavLink to={'/funktionar'}>Bli funktionär</NavLink> */}
                             </nav>
                         )
                     }

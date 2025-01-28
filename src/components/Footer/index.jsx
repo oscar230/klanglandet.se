@@ -25,12 +25,9 @@ function Footer() {
                     <SocialMedia />
                 </section>
 
-                {/* Uppdatera efter behov - kanske ta bort Om oss på första sidan för att ge plats åt line up? */}
                 <nav className="footer__nav">
-                    <Link className="link" to={'/festivalen'}>Festivalen</Link>
-                    <Link className="link" to={'/festivalen2024'}>Arkiv</Link>
+                    <Link className="link" to={'/festival'}>Festivalen</Link>
                     <Link className="link" to={'/om-oss'}>Om oss</Link>
-                    {/* <Link className="link" to={'/funktionar'}>Bli funktionär</Link> */}
                     <Link className="link" to={'/kontakt'}>Kontakt</Link>
                 </nav>
 

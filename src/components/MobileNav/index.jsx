@@ -21,10 +21,8 @@ function MobileNav({ toggle }) {
                 transition={{ duration: .5, type: "spring", stiffness: 100 }}
                 className="mobile-nav"
             >
-                <Link to={'/festivalen'} onClick={toggle} className={location.pathname === '/festivalen' ? 'active' : ''}>Festivalen</Link>
+                <Link to={'/festival'} onClick={toggle} className={location.pathname === '/festival' ? 'active' : ''}>Festivalen</Link>
                 <Link to={'/om-oss'} onClick={toggle} className={location.pathname === '/om-oss' ? 'active' : ''}>Om oss</Link>
-                <Link to={'/medlem'} onClick={toggle} className={location.pathname === '/medlem' ? 'active' : ''}>Bli medlem</Link>
-                {/* <Link to={'/funktionar'} onClick={toggle} className={location.pathname === '/funktionar' ? 'active' : ''}>Bli funktionär</Link> */}
             </motion.nav>
             {/* <BuyButton>Köp biljetter</BuyButton> */}
             <motion.figure className="mobile-nav__logo" onClick={navigateHome} whileTap={{ scale: .9 }}>
