@@ -12,7 +12,8 @@ function About() {
             <Header />
             <FadeInAnimationWrapper>
                 <div className="about-page__content" >
-                    <h1>Klanglandet – en plattform för elektronisk musik, konst och dans i Värmland</h1>
+                    <h1>Klanglandet</h1>
+                    <p>En plattform för elektronisk musik, konst och dans i Värmland</p>
                     <Link to={'/kontakt'} className="link">Kontakta oss</Link>
                     <h2>Vår historia – att skapa en ny plats för kultur i Värmland</h2>
                     <p>Klanglandet föddes ur en önskan att ge plats åt de konstformer som länge saknat utrymme i Värmland. Elektronisk musik, alternativ konst och dans har potential att både inspirera och förena, men har ofta hamnat i skuggan av andra kulturella uttryck. Vi ville ändra på det genom att skapa en plattform där dessa konstformer inte bara får synas utan också utvecklas och lyfta regionens kulturliv. Klanglandet handlar om att bygga något nytt – en scen för kreativitet, innovation och gemenskap som reflekterar Värmlands unika anda.</p>
