@@ -24,7 +24,7 @@ function MobileNav({ toggle }) {
                 <Link to={'/festival'} onClick={toggle} className={location.pathname === '/festival' ? 'active' : ''}>Festivalen</Link>
                 <Link to={'/om-oss'} onClick={toggle} className={location.pathname === '/om-oss' ? 'active' : ''}>Om oss</Link>
             </motion.nav>
-            {/* <BuyButton>Köp biljetter</BuyButton> */}
+            <BuyButton>Köp biljetter</BuyButton>
             <motion.figure className="mobile-nav__logo" onClick={navigateHome} whileTap={{ scale: .9 }}>
                 <img src="/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
             </motion.figure>

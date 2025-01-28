@@ -2,7 +2,7 @@ import './SocialMedia.css';
 
 function SocialMedia() {
     const instagramLink = 'https://www.instagram.com/klanglandet/';
-    const facebookLink = 'https://www.facebook.com/events/1884807041989562/';
+    const facebookLink = 'https://klanglandet.se/404';
 
     return (
         <div className="social-media">

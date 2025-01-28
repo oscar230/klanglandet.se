@@ -54,13 +54,13 @@ function WorkShops() {
                         <br />
                         <img src="/workshops/karlstad2.png" alt="Karlstads Kommuns logotyp" className="ksd-logo" />
                     </div>
-                    {/* <div className="work-shops-page__work-shops">
+                    <div className="work-shops-page__work-shops">
                         <h1>Vill du vara med och bidra?</h1>
                         <p>Som funktionär hjälper du oss i crew att göra festivalen till en fantasisk plats, kreativa ideer formar Klanglandet och om du kan bidra så är du varmt välkommen.</p>
                         <div className="work-shops-page__button">
                             <Link className="link" to={'/funktionar'}>Bli funktionär</Link>
                         </div>
-                    </div> */}
+                    </div>
 
                 </FadeInAnimationWrapper>
                 <Curve color={'blue'} />
