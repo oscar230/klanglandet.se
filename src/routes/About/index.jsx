@@ -1,7 +1,6 @@
 import Curve from "../../components/Curve";
 import Header from "../../components/Header";
 import './About.css';
-import BuyButton from "../../components/BuyButton";
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import { Link } from "react-router-dom";
 
@@ -43,9 +42,6 @@ function About() {
                     <p>Vår ambition är att göra Klanglandet Festival till ett årligt evenemang som lockar besökare från hela Sverige och internationellt. Vi vill fortsätta att utveckla festivalen till en plattform där konst, musik och dans inte bara möts, utan där nya idéer och samarbeten föds.</p>
                     <h2>Tillsammans för kulturens framtid i Värmland</h2>
                     <p>Klanglandet är bara i början av sin resa. Med rätt stöd och samarbeten kan vi fortsätta att växa och skapa en hållbar, inkluderande och inspirerande kulturscen i Värmland. Vi är övertygade om att elektronisk musik, konst och dans har en viktig roll att spela i regionens kulturella framtid – och vi ser fram emot att göra den visionen till verklighet.</p>
-                    {/* <div className="about-page__btn-container">
-                        <BuyButton>Köp biljetter</BuyButton>
-                    </div> */}
                 </div>
             </FadeInAnimationWrapper>
 
