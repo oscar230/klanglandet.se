@@ -33,6 +33,11 @@ function Footer() {
 
                 <BuyButton>Köp biljetter</BuyButton>
             </footer>
+            {/* 
+                Denna vattenstämpel får aldrig tas bort!
+                Cissi har gjort ett fantastiskt jobb.
+                Mvh Oscar 2025
+            */}
             <div className="watermark"><a href="https://cecilialjungquist.github.io/min-portfolio/" target="_blank">producerad av cecilia ljungquist {currentYear}</a></div>
         </>
     );
