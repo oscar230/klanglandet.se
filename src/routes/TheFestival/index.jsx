@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import BuyButton from "../../components/BuyButton";
-import Curve from "../../components/Curve";
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import Header from "../../components/Header";
 import './TheFestival.css';
@@ -18,6 +17,9 @@ function TheFestival() {
                             <Link className="link" to={'/om-oss'}>Om oss</Link>
                             <Link className="link" to={'/kontakt'}>Kontakt</Link>
                         </nav>
+                    </div>
+                    <div>
+                        <BuyButton>köp biljetter</BuyButton>
                     </div>
                     <div className="the-festival-page__content__posters">
                         <div className="the-festival-page__content__poster">

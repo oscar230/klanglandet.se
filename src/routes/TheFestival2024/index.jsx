@@ -56,7 +56,7 @@ function TheFestival2024() {
                             Och låt oss inte glömma den förtrollande skogen som omger vår campingplats, med sin egen strand och badplats. Här kan ni njuta av naturens skönhet, och varför inte ta ett uppfriskande dopp? För matälskare kommer vi att erbjuda flera alternativ på plats, så att ni kan njuta av goda måltider och läckra smaker under er vistelse hos oss.
                         </p>
                     </div>
-                    {/* <BuyButton>Köp biljetter</BuyButton> */}
+                    <BuyButton>Köp biljetter</BuyButton>
                     <div>
                         <h2>Lineup</h2>
                         <p>

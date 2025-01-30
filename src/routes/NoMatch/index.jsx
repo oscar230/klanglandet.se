@@ -11,7 +11,7 @@ function NoMatch() {
                 <h1>Åh nej!</h1>
                 <p>Nu har du gått vilse i Klanglandet... Sidan du letar efter finns inte.</p>
                 <Link to={'/'} className="link">Gå till start</Link>
-                {/* <BuyButton>köp biljetter</BuyButton> */}
+                <BuyButton>köp biljetter</BuyButton>
             </div>
         </div>
     );
