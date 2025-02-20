@@ -48,6 +48,8 @@ function About() {
                     <img src="/karlstads-kommun/PV_Karlstad_RGB_NEG_72.png" alt="Karlstads kommun" className="funding" /> */}
                     {/* <h2>Klanglandet i sammarbete med Region Värmland</h2>
                     <img src="/region-varmland/huvudlogotyp-regionvarmland-vit-300.png" alt="Region Värmland" className="funding" /> */}
+                    {/* <h2>Klanglandet i sammarbete med Prästgårdens Måleri</h2>
+                    <img src="/prastgardens-maleri.png" alt="Prästgårdens Måleri" className="funding" /> */}
                 </div>
             </FadeInAnimationWrapper>
 
