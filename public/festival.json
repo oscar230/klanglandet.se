@@ -1,16 +1,14 @@
 {
     "artists": [
         {
-            "name": "DJ Testsson 1",
-            "desc": "Lorem ipsum dolor sit amet",
+            "name": "DJ massa data",
+            "desc": "Lorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametv",
             "imgUrl": "/lineup/oscar.png",
             "playUrl": "https://example.com/"
         },
         {
-            "name": "DJ Testsson 2",
-            "desc": "Lorem ipsum dolor sit amet",
-            "imgUrl": "/lineup/oscar.png",
-            "playUrl": "https://example.com/"
+            "name": "Dj utan data",
+            "playUrl": null
         },
         {
             "name": "DJ Testsson 3",
