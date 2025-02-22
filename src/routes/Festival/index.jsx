@@ -20,9 +20,11 @@ function TheFestival2024() {
                 const response = await axios.get('/festival.json');
                 const artistsData = response.data?.artists;
                 if (Array.isArray(artistsData)) {
-                    const artistsWithIds = artistsData.map((artist, index) => ({
-                        id: index + 1,
-                        ...artist
+                    const artistsWithIds = artistsData
+                        .filter(x => x.releaseDate && Date.parse(x.releaseDate) <= Date.now())
+                        .map((artist, index) => ({
+                            id: index + 1,
+                            ...artist
                     }));
                     setArtists(artistsWithIds);
                 } else {

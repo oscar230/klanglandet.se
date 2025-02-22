@@ -1,44 +1,49 @@
 {
     "artists": [
         {
-            "name": "DJ massa data",
+            "name": "DJ massa datasson",
             "desc": "Lorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametLorem ipsum dolor sit ametv",
             "imgUrl": "/lineup/oscar.png",
-            "playUrl": "https://example.com/"
+            "playUrl": "https://example.com/",
+            "releaseDate": "2025-01-01"
         },
         {
-            "name": "Dj utan data",
-            "playUrl": null
+            "name": "Dj utan datasson"
         },
         {
-            "name": "DJ Testsson 3",
+            "name": "DJ släpps aldrigsson",
             "desc": "Lorem ipsum dolor sit amet",
             "imgUrl": "/lineup/oscar.png",
-            "playUrl": "https://example.com/"
+            "playUrl": "https://example.com/",
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "DJ Testsson 4",
             "desc": "Lorem ipsum dolor sit amet",
             "imgUrl": "/lineup/oscar.png",
-            "playUrl": "https://example.com/"
+            "playUrl": "https://example.com/",
+            "releaseDate": "2025-01-01"
         },
         {
             "name": "DJ Testsson 5",
             "desc": "Lorem ipsum dolor sit amet",
             "imgUrl": "/lineup/oscar.png",
-            "playUrl": "https://example.com/"
+            "playUrl": "https://example.com/",
+            "releaseDate": "2025-01-01"
         },
         {
             "name": "DJ Testsson 6",
             "desc": "Lorem ipsum dolor sit amet",
             "imgUrl": "/lineup/oscar.png",
-            "playUrl": "https://example.com/"
+            "playUrl": "https://example.com/",
+            "releaseDate": "2025-01-01"
         },
         {
             "name": "DJ Testsson 7",
             "desc": "Lorem ipsum dolor sit amet",
             "imgUrl": "/lineup/oscar.png",
-            "playUrl": "https://example.com/"
+            "playUrl": "https://example.com/",
+            "releaseDate": "2025-01-01"
         }
     ]
 }
