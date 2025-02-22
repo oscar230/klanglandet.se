@@ -38,7 +38,7 @@
 }
 
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1024px) {
     .contact-page {
         text-align: center;
     }

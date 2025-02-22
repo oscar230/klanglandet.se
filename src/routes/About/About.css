@@ -48,7 +48,7 @@ img.funding {
     max-width: 20em;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1024px) {
     .about-page .header {
         margin-bottom: 3rem;
     }

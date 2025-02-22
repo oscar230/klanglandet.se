@@ -132,7 +132,7 @@ img {
   padding-bottom: 2rem;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1024px) {
   /* .button-lookalike {
     min-width: 70%;
     font-size: 1.3rem !important;
