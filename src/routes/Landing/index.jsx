@@ -40,13 +40,8 @@ function Landing() {
                     </nav>
                 </section>
             </FadeInAnimationWrapper>
-
-            <section className="landing-page__curves">
-                <Curve color='pink' />
-                <Curve color='yellow' />
-                <Curve color='blue' />
-                <Curve color='green' />
-            </section>
+            <Curve color={'leafs'} placement={'top-left'} />
+            <Curve color={'mushroom-house-bush'} placement={'bottom-right'} />
         </div>
     );
 }
