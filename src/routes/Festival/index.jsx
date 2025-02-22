@@ -8,7 +8,6 @@ import Header from "../../components/Header";
 import Modal from "../../components/Modal";
 import React, { useEffect, useState } from "react";
 import Slideshow from "../../components/Slideshow";
-import Map from "../../components/Map";
 
 function TheFestival2024() {
     const [error, setError] = useState(null);
@@ -143,10 +142,6 @@ function TheFestival2024() {
                             <p>
                                 Inga återköp på köpta biljetter.
                             </p>
-                        </div>
-                        <div>
-                            <h1>My Leaflet Map</h1>
-                            <Map />
                         </div>
                     </section>
                 </FadeInAnimationWrapper>
