@@ -147,8 +147,8 @@ function TheFestival2024() {
                         </div>
                     </section>
                 </FadeInAnimationWrapper>
-                <Curve color={'flower-branch'} placement={'top-right'} />
-                <Curve color={'branch-wide'} placement={'bottom-center'} />
+                <Curve color={'blue'} />
+                <Curve color={'pink'} />
             </div>
             {
                 activeCardIndex && artists.length > 0 && (

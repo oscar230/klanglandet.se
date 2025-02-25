@@ -1,41 +1,26 @@
-function Curve({ color, placement }) {
-    
-    const colors = [
-        "blue",
-        "branch-wide",
-        "bushes-wide",
-        "flower-branch",
-        "flowers-wide",
-        "green",
-        "leafs",
-        "mushroom-house-bush",
-        "mushroom",
-        "pink",
-        "yellow"
-    ];
+function Curve({ color }) {
 
-    const placements = [
-        "top-left",
-        "top-right",
-        "bottom-left",
-        "bottom-right",
-        "bottom-center"
-    ]
+    if (color === 'green') {
+        return (
+            <img src="/shapes/green.png" className="curve--green curve" />
 
-    if (colors.includes(color)) {
-        if (placements.includes(placement)) {
-            var src = "/shapes/"+color+".png";
-            var classes = "curve--"+color+"--"+placement+" curve";
-            
-            return <img src={src} className={classes} />
-        } else {
-            console.warn("Placement "+placement+" does not exist!")
-        }
+        );
+    } else if (color === 'blue') {
+        return (
+            <img src="/shapes/blue.png" className="curve--blue curve" />
+        );
+    } else if (color === 'yellow') {
+        return (
+            <img src="/shapes/yellow.png" className="curve--yellow curve" />
+        );
+    } else if (color === 'pink') {
+        return (
+            <img src="/shapes/pink.png" className="curve--pink curve" />
+        );
     } else {
-        console.warn("Color "+color+" does not exist!")
+        return <p>Add props color.</p>
     }
-    console.log("Shape "+color+" "+placement+" not rendered!")
-    return null
+
 }
 
 export default Curve;
