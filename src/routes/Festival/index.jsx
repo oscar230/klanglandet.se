@@ -77,20 +77,11 @@ function TheFestival2024() {
                             </>
                         }
                         <div>
-                            <p>
-                                Välkommen till Klanglandet – en elektronisk musikfestival där ljud och rytm förenas i en unik upplevelse. Här, där den fantastiska naturen samspelar med pulserande fest i industrilokaler, utforskar vi elektroniska toner och melodier. Låt dig svepas med av kraften i musiken och upplev en värld där varje ljud bär på sin egen unika känsla.
-                            </p>
-                            <p>
-                                Vi är stolta över att presentera den allra första upplagan av vår festival, där vi bjuder in er att uppleva allt det bästa som vår idyll har att erbjuda: livlig elektronisk musik, glädjefyllda möten och en fantastisk miljö. Här kommer vi att dansa under stjärnorna, bada i glittrande vatten och skapa minnen som kommer att stanna i våra minnen i en lång tid framöver.
-                            </p>
-
-                            <p>
-                                Festivalen kommer att bjuda på flera scener med en mångfald av elektronisk musik som utforskar olika genrer, vilket kommer hålla oss dansande hela dagarna och fram till gryning, både under den öppna himlen i den underbara naturen och inomhus i en industriell spännande och unik miljö. Dessutom kommer det finnas ett utbud av aktiviteter och workshops under dagtid, där ni kommer ha möjlighet att utforska er kreativa sida och skapa magi.
-                            </p>
-
-                            <p>
-                                Och låt oss inte glömma den förtrollande skogen som omger vår campingplats, med sin egen strand och badplats. Här kan ni njuta av naturens skönhet, och varför inte ta ett uppfriskande dopp? För matälskare kommer vi att erbjuda flera alternativ på plats, så att ni kan njuta av goda måltider och läckra smaker under er vistelse hos oss.
-                            </p>
+                            <p>Vi är stolta över att bjuda in till den andra upplagan av Klanglandet Festival – en hyllning till den elektroniska musiken i all dess mångfald.</p>
+                            <p>Under två dagar förvandlas den vackra skogsmiljön i Östanås strax utanför Molkom till en vibrerande mötesplats där rytmer, melodier och kreativitet smälter samman för att skapa en upplevelse utöver det vanliga.</p>
+                            <p>Med 18 utvalda DJs som representerar den elektroniska musikens breda spektrum väntar en resa genom allt från pulserande psytrance, hypnotisk techno, drömmande ambient och intensiv drum and bass. Här får du även möjlighet att utforska kreativa workshops, ta del av unika konstinstallationer och njuta av mat som passar alla smaker.</p>
+                            <p>Vi erbjuder inte återköp av biljetter. Däremot är biljetterna inte personliga och kan överlåtas vid behov.</p>
+                            <p>Välkommen!</p>
                         </div>
                         <BuyButton>Köp biljetter</BuyButton>
                         <div>
