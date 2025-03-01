@@ -7,7 +7,7 @@ import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 
 
 function Landing() {
-    const isDesktop = useState(window.innerWidth > 768);
+    const isDesktop = useState(window.innerWidth > 1024);
 
     return (
         <div className="landing-page">
