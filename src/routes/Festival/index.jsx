@@ -8,7 +8,6 @@ import Header from "../../components/Header";
 import Modal from "../../components/Modal";
 import React, { useEffect, useState } from "react";
 import Slideshow from "../../components/Slideshow";
-import { memo } from 'react';
 
 function TheFestival2024() {
     const [error, setError] = useState(null);
