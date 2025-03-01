@@ -68,14 +68,9 @@
     margin: 2rem 0;
 }
 
-.the-festival-page__content__posters > .the-festival-page__content__poster {
-    display: inline;
-    margin: 0 0.5rem;
-}
-
-.the-festival-page__content__posters > .the-festival-page__content__poster > a > img {
+.the-festival-page__content__poster {
     height: auto;
-    width: 25vw;
+    width: 50vw;
 }
 
 @media screen and (max-width: 1024px) {
@@ -99,12 +94,7 @@
         margin-bottom: 2rem;
     }
 
-    .the-festival-page__content__posters > .the-festival-page__content__poster {
-        display: block;
-        margin: 0.5rem 0;
-    }
-
-    .the-festival-page__content__posters > .the-festival-page__content__poster > a > img {
+    .the-festival-page__content__poster {
         height: auto;
         width: 90vw;
     }

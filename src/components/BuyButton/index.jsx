@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 function BuyButton({ children }) {
 
     function navigate() {
-        window.open('https://klanglandet.se/404', '_blank');
+        window.open('https://billetto.se/e/klanglandet-festival-2025-biljetter-1166339', '_blank');
     }
 
     const stylesWhileTap = {
