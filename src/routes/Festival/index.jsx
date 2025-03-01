@@ -8,36 +8,49 @@ import Header from "../../components/Header";
 import Modal from "../../components/Modal";
 import React, { useEffect, useState } from "react";
 import Slideshow from "../../components/Slideshow";
+import { memo } from 'react';
 
 function TheFestival2024() {
     const [error, setError] = useState(null);
     const [artists, setArtists] = useState([]);
+    const [workshops, setWorkshops] = useState([]);
     const [activeCardIndex, setActiveCardIndex] = useState(null);
-    
+
     useEffect(() => {
-        const fetchArtists = async () => {
+        const fetchData = async () => {
             try {
                 const response = await axios.get('/festival.json');
-                const artistsData = response.data?.artists;
-                if (Array.isArray(artistsData)) {
-                    const artistsWithIds = artistsData
+
+                if (Array.isArray(response.data?.artists)) {
+                    const parsedArtists = response.data?.artists
                         .filter(x => x.releaseDate && Date.parse(x.releaseDate) <= Date.now())
                         .map((artist, index) => ({
                             id: index + 1,
                             ...artist
-                    }));
-                    setArtists(artistsWithIds);
+                        }))
+                    setArtists(parsedArtists);
                 } else {
-                    console.error('Unexpected data format:', response.data);
-                    setError('Unexpected data format.');
+                    throw new Error("Unexpected artist data format");
+                }
+
+                if (Array.isArray(response.data?.workshops)) {
+                    const parsedWorkshops = response.data?.workshops
+                        .filter(x => x.releaseDate && Date.parse(x.releaseDate) <= Date.now())
+                        .map((artist, index) => ({
+                            id: index + 1,
+                            ...artist
+                        }))
+                    setWorkshops(parsedWorkshops);
+                } else {
+                    throw new Error("Unexpected workshop data format");
                 }
             } catch (error) {
-                console.error('Error fetching artists data:', error);
-                setError('Error fetching artists data.');
+                console.error(error, response.data);
+                setError(error);
             }
         };
 
-        fetchArtists();
+        fetchData();
     }, []);
 
     function handleOnClick(id) {
