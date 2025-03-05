@@ -123,7 +123,7 @@ function TheFestival2024() {
                             <h2>Transport</h2>
                             <h3>Buss</h3>
                             <p>
-                                Ta gärna <a href="https://www.varmlandstrafik.se/varmlandstrafik" target="_blank" className='link-inline'>buss 300</a> med Värmlandstrafik till Östanås hållplats. Säkrast är om du går av bussen vid hållplats <i>Östanås</i>, gå väster ut genom skogen istället för att gå längs <i>länsväg 240</i> som kan vara tungt trafikerad och farlig. Se <a href="https://maps.app.goo.gl/GRprpcrrrJYbSXFQ9" target="_blank" className='link-inline'>länk för gångväg</a> från busshållplatsen mot festivalen.
+                                Ta gärna <a href="https://www.varmlandstrafik.se/varmlandstrafik" target="_blank" className='link-inline'>buss 300</a> med Värmlandstrafik till Östanås hållplats. Säkrast är om du går av bussen vid hållplats <i>Östanås</i>, gå västerut genom skogen istället för att gå längs <i>länsväg 240</i> som kan vara tungt trafikerad och farlig. Se <a href="https://maps.app.goo.gl/GRprpcrrrJYbSXFQ9" target="_blank" className='link-inline'>länk för gångväg</a> från busshållplatsen mot festivalen.
                             </p>
                             <h3>Bil</h3>
                             <p>
