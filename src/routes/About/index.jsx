@@ -42,13 +42,13 @@ function About() {
                     <p>Vår ambition är att göra Klanglandet Festival till ett årligt evenemang som lockar besökare från hela Sverige och internationellt. Vi vill fortsätta att utveckla festivalen till en plattform där konst, musik och dans inte bara möts, utan där nya idéer och samarbeten föds.</p>
                     <h2>Tillsammans för kulturens framtid i Värmland</h2>
                     <p>Klanglandet är bara i början av sin resa. Med rätt stöd och samarbeten kan vi fortsätta att växa och skapa en hållbar, inkluderande och inspirerande kulturscen i Värmland. Vi är övertygade om att elektronisk musik, konst och dans har en viktig roll att spela i regionens kulturella framtid – och vi ser fram emot att göra den visionen till verklighet.</p>
-                    {/* <h2>Klanglandet i sammarbete med Europeiska unionen</h2>
+                    {/* <h2>Klanglandet i samarbete med Europeiska unionen</h2>
                     <img src="/eu/EN_FundedbytheEU_RGB_NEG.png" alt="Europeiska unionen" className="funding" /> */}
-                    {/* <h2>Klanglandet i sammarbete med Karlstads kommun</h2>
+                    {/* <h2>Klanglandet i samarbete med Karlstads kommun</h2>
                     <img src="/karlstads-kommun/PV_Karlstad_RGB_NEG_72.png" alt="Karlstads kommun" className="funding" /> */}
-                    {/* <h2>Klanglandet i sammarbete med Region Värmland</h2>
+                    {/* <h2>Klanglandet i samarbete med Region Värmland</h2>
                     <img src="/region-varmland/huvudlogotyp-regionvarmland-vit-300.png" alt="Region Värmland" className="funding" /> */}
-                    {/* <h2>Klanglandet i sammarbete med Prästgårdens Måleri</h2>
+                    {/* <h2>Klanglandet i samarbete med Prästgårdens Måleri</h2>
                     <img src="/prastgardens-maleri.png" alt="Prästgårdens Måleri" className="funding" /> */}
                 </div>
             </FadeInAnimationWrapper>
