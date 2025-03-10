@@ -36,6 +36,20 @@
             "imgUrl": "/workshops/dance.png",
             "socialMediaUrl": "https://example.com/",
             "releaseDate": "2025-01-01"
+        },
+        {
+            "name": "Galet bus och test 2",
+            "desc": "Lorem ipsum dolor sit amet",
+            "imgUrl": "/workshops/dance.png",
+            "socialMediaUrl": "https://example.com/",
+            "releaseDate": "2025-01-01"
+        },
+        {
+            "name": "Galet bus och test 3",
+            "desc": "Lorem ipsum dolor sit amet",
+            "imgUrl": "/workshops/dance.png",
+            "socialMediaUrl": "https://example.com/",
+            "releaseDate": "2025-11-01"
         }
     ]
 }

@@ -35,9 +35,9 @@ function TheFestival2024() {
                 if (Array.isArray(response.data?.workshops)) {
                     const parsedWorkshops = response.data?.workshops
                         .filter(x => x.releaseDate && Date.parse(x.releaseDate) <= Date.now())
-                        .map((artist, index) => ({
-                            id: index + 1,
-                            ...artist
+                        .map((workshop, index) => ({
+                            id: index + 1000 + 1,
+                            ...workshop
                         }))
                     setWorkshops(parsedWorkshops);
                 } else {
@@ -110,8 +110,16 @@ function TheFestival2024() {
                         <div>
                             <h2>Workshops</h2>
                             <p>
-                                Utöver DJs och dans erbjuder Klanglandet olika workshops. Det finns något för alla att njuta av och lära sig av under festivalen! TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST TEST
+                                Utöver DJs och dans erbjuder Klanglandet workshops av olika typer och former, här kan du hitta det som passar dig.
                             </p>
+                            {workshops.map(workshop => (
+                                <p
+                                    className={`link-inline ${activeCardIndex === workshop.id ? 'is-active' : ''}`}
+                                    key={workshop.name}
+                                    onClick={() => handleOnClick(workshop.id)}>
+                                    {workshop.name}
+                                </p>
+                            ))}
                         </div>
                         <div>
                             <h2 id="location">Platsen</h2>
@@ -151,8 +159,13 @@ function TheFestival2024() {
                 <Curve color={'pink'} />
             </div>
             {
-                activeCardIndex && artists.length > 0 && (
+                activeCardIndex && activeCardIndex < 1000 && artists.length > 0 && (
                     <Modal details={artists[activeCardIndex - 1]} setActiveCardIndex={setActiveCardIndex} />
+                )
+            }
+            {
+                activeCardIndex && activeCardIndex >= 1000 && workshops.length > 0 && (
+                    <Modal details={workshops[activeCardIndex - 1 - 1000]} setActiveCardIndex={setActiveCardIndex} />
                 )
             }
         </>
