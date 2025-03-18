@@ -22,7 +22,7 @@ function Landing() {
                         <img src="/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
                     </figure>
                     <nav className="landing-page__nav">
-                        <Link to={'/festival'} className="landing-page__link">Festival 2025</Link>
+                        <Link to={'/festival'} className="landing-page__link">Festivalen<br />2025 25-27 juli</Link>
                         <Link to={'/om-oss'} className="landing-page__link">Om oss</Link>
                         {
                             useIsDesktop() ?
@@ -33,7 +33,7 @@ function Landing() {
                                     </svg>
                                 </div>
                                 :
-                                <BuyButton>KÖP BILJETTER<br />25-27 juli</BuyButton>
+                                <BuyButton>KÖP BILJETTER</BuyButton>
                         }
                     </nav>
                 </section>
