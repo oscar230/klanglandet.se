@@ -15,6 +15,7 @@ steps:
   - name: npm-audit
     image: node:lts-alpine
     commands:
+      - mkdir -p /tmp/npm-audit
       - cp package*.json /tmp/npm-audit
       - cd /tmp/npm-audit
       - npm install
