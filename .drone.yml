@@ -12,21 +12,25 @@ trigger:
     - react-dev
 
 steps:
-  - name: compress-images
+  - name: npm-audit
+    image: node:lts-alpine
+    commands:
+      - cp package*.json /tmp/npm-audit
+      - cd /tmp/npm-audit
+      - npm install
+      - npm audit --json > audit.json || true
+      - echo "Audit results:"
+      - cat audit.json
+
+  - name: compress-and-remove-exif
     image: python:3-alpine
     commands:
+      - apk update && apk add exiftool
       - pip3 install pillow optimize-images
       - optimize-images ./ -jobs 16
       # - optimize-images ./public/lineup -jobs 16 -mw 500
       # - optimize-images ./public/workshops -jobs 16 -mw 500
-
-  - name: remove-exif
-    image: alpine:3
-    commands:
-      - apk update && apk add exiftool
       - exiftool -all:all= -r ./ -overwrite_original
-    depends_on:
-      - compress-images
 
   - name: build-and-push
     image: plugins/docker
@@ -42,7 +46,8 @@ steps:
       force_tag: false
       purge: true
     depends_on:
-      - remove-exif
+      - compress-and-remove-exif
+      - npm-audit
 
   - name: deploy
     image: alpine:3
