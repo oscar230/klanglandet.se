@@ -19,7 +19,7 @@ steps:
       - cp package*.json /tmp/npm-audit
       - cd /tmp/npm-audit
       - npm install
-      - npm audit --json > audit.json || true
+      - npm audit --json > audit.json
       - echo "Audit results:"
       - cat audit.json
 
