@@ -25,6 +25,8 @@ steps:
     commands:
       - apk update && apk add exiftool
       - exiftool -all:all= -r ./ -overwrite_original
+    depends_on:
+      - compress-images
 
   - name: build-and-push
     image: plugins/docker
@@ -39,6 +41,8 @@ steps:
       dockerfile: Dockerfile
       force_tag: false
       purge: true
+    depends_on:
+      - remove-exif
 
   - name: deploy
     image: alpine:3
@@ -54,6 +58,8 @@ steps:
     when:
       status:
         - success
+    depends_on:
+      - build-and-push
 
   - name: discord-notification
     image: appleboy/drone-discord
