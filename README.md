@@ -29,3 +29,4 @@ Currently, two official plugins are available:
 * Fonts
     * [Poiret One](https://fonts.google.com/specimen/Poiret+One)
     * [Poppins](https://fonts.google.com/specimen/Poppins)
+* [Default image](https://commons.wikimedia.org/wiki/File:DefaultImage.png) by Wikimedia Commons user *Truongpd38* licensed under the *Creative Commons Attribution-Share Alike 4.0 International license*.

@@ -31,14 +31,9 @@ function Footer() {
                     <Link className="link" to={'/kontakt'}>Kontakt</Link>
                 </nav>
 
-                <BuyButton>Köp biljetter</BuyButton>
+                <BuyButton className="buy">Köp biljetter</BuyButton>
             </footer>
-            {/* 
-                Denna vattenstämpel får aldrig tas bort!
-                Cissi har gjort ett fantastiskt jobb.
-                Mvh Oscar 2025
-            */}
-            <div className="watermark"><a href="https://cecilialjungquist.github.io/min-portfolio/" target="_blank">producerad av cecilia ljungquist {currentYear}</a></div>
+            <div className="watermark"><a href="https://cecilialjungquist.github.io/min-portfolio/" target="_blank">Producerad av Cecilia Ljungquist 2024</a><br />Innehåll och drift av Klanglandet {currentYear}</div>
         </>
     );
 }
