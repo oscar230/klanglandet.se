@@ -7,7 +7,6 @@ import { useIsDesktop } from "../../device";
 
 
 function Landing() {
-    console.log('Is device desktop?', useIsDesktop());
     return (
         <div className="landing-page">
             {

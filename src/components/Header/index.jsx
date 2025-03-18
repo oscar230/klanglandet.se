@@ -9,6 +9,7 @@ function Header() {
     const [isOpen, setIsOpen] = useState(false);
 
     function toggleMenu() {
+        console.log('Toggling menu');
         if (isOpen) {
             document.body.style.position = 'static';
         } else {
