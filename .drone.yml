@@ -29,12 +29,6 @@ steps:
       - apk update && apk add exiftool
       - exiftool -all:all= -r ./ -overwrite_original
 
-#  - name: print-files
-#    image: alpine:3
-#    commands:
-#      - apk update && apk add tree
-#      - tree ./
-
   - name: build-and-push
     image: plugins/docker
     settings:
