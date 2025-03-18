@@ -19,7 +19,7 @@ function Landing() {
             <FadeInAnimationWrapper delay={.3}>
                 <section className="landing-page__hero" >
                     <figure>
-                        <img src="/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
+                        <img src="/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
                     </figure>
                     <nav className="landing-page__nav">
                         <Link to={'/festival'} className="landing-page__link">Festival 2025</Link>
