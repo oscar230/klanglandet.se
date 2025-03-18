@@ -98,28 +98,28 @@ function TheFestival2024() {
                             <p>
                                 Upptäck DJs som kommer att hålla dig dansande genom festivalen. Vi släpper kontinuerligt nya namn, så håll ögonen öppna för den senaste lineupen!
                             </p>
-                            {artists.map(artist => (
+                            {artists.length > 0 && artists.map(artist => (
                                 <p
                                     className={`link-inline ${activeCardIndex === artist.id ? 'is-active' : ''}`}
                                     key={artist.name}
                                     onClick={() => handleOnClick(artist.id)}>
                                     {artist.name}
                                 </p>
-                            ))}
+                            )) || <p className='no-list-text'>Håll koll här, mer info kommer...</p>}
                         </div>
                         <div>
                             <h2>Workshops</h2>
                             <p>
-                                Utöver DJs och dans erbjuder Klanglandet workshops av olika typer och former, här kan du hitta det som passar dig.
+                                Utöver DJs och dans erbjuder Klanglandet workshops av olika typer och former, här kan du hitta det som passar dig. Vi släpper kontinuerligt nya workshops, så håll utkik.
                             </p>
-                            {workshops.map(workshop => (
+                            { workshops.length > 0 && workshops.map(workshop => (
                                 <p
                                     className={`link-inline ${activeCardIndex === workshop.id ? 'is-active' : ''}`}
                                     key={workshop.name}
                                     onClick={() => handleOnClick(workshop.id)}>
                                     {workshop.name}
                                 </p>
-                            ))}
+                            )) || <p className='no-list-text'>Håll koll här, mer info kommer...</p>}
                         </div>
                         <div>
                             <h2 id="location">Platsen</h2>

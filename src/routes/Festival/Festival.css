@@ -73,6 +73,11 @@
     width: 50vw;
 }
 
+.no-list-text {
+    text-align: center;
+    opacity: 0.5;
+}
+
 @media screen and (max-width: 1024px) {
 
     .the-festival-page .curve--pink {
