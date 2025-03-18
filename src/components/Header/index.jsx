@@ -3,9 +3,9 @@ import BuyButton from "../BuyButton";
 import './Header.css'
 import { useState } from "react";
 import MobileNav from "../MobileNav";
+import { useIsDesktop } from "../../device";
 
 function Header() {
-    const [isDesktop, setIsDesktop] = useState(window.innerWidth > 1024);
     const [isOpen, setIsOpen] = useState(false);
 
     function toggleMenu() {
@@ -27,7 +27,7 @@ function Header() {
                         </Link>
                     </figure>
                     {
-                        isDesktop && (
+                        useIsDesktop() && (
                             <nav className="header__nav">
                                 <NavLink to={'/festival'}>Festivalen</NavLink>
                                 <NavLink to={'/om-oss'}>Om oss</NavLink>
@@ -36,7 +36,7 @@ function Header() {
                     }
                 </div>
                 {
-                    isDesktop ? (
+                    useIsDesktop() ? (
                         <div>
                             <BuyButton>Köp biljetter</BuyButton>
                         </div>

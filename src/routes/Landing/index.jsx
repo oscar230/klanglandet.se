@@ -1,18 +1,17 @@
 import { Link } from "react-router-dom";
 import './Landing.css';
 import Curve from "../../components/Curve";
-import { useState } from "react";
 import BuyButton from "../../components/BuyButton";
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
+import { useIsDesktop } from "../../device";
 
 
 function Landing() {
-    const isDesktop = useState(window.innerWidth > 1024);
-
+    console.log('Is device desktop?', useIsDesktop());
     return (
         <div className="landing-page">
             {
-                isDesktop && (
+                useIsDesktop() && (
                     <header className="landing-page__header">
                         <BuyButton>Köp biljetter</BuyButton>
                     </header>
@@ -27,7 +26,7 @@ function Landing() {
                         <Link to={'/festival'} className="landing-page__link">Festivalen<br />2025 25-27 juli</Link>
                         <Link to={'/om-oss'} className="landing-page__link">Om oss</Link>
                         {
-                            isDesktop ?
+                            useIsDesktop() ?
                                 <div className="landing-page__cta">
                                     <a href="https://billetto.se/e/klanglandet-festival-2025-biljetter-1166339" target="_blank" className="landing-page__link">Köp biljetter här</a>
                                     <svg className="landing-page__svg--arrow" width="74" height="24" viewBox="0 0 74 24" fill="none" xmlns="http://www.w3.org/2000/svg">

@@ -2,14 +2,14 @@ import './Slideshow.css';
 import { useEffect, useState } from "react";
 import anime from 'animejs/lib/anime.es.js';
 import { motion } from 'framer-motion';
+import { useIsDesktop } from "../../device";
 
 function Slideshow({ artistsInSlideshow, setActiveCardIndex, activeCardIndex }) {
-    const [isDesktop, setIsDesktop] = useState(window.innerWidth > 1024);
     const [currentSlideIndex, setCurrentSlideIndex] = useState(0);
     const [isAnimationActive, setIsAnimationActive] = useState(true);
 
     const determineNumberOfArtistsPerSlide = () => {
-        return isDesktop ? 3 : 1;
+        return useIsDesktop() ? 3 : 1;
     };
 
     const numberOfArtistsPerSlide = determineNumberOfArtistsPerSlide();
@@ -39,8 +39,8 @@ function Slideshow({ artistsInSlideshow, setActiveCardIndex, activeCardIndex }) 
     }
 
     function handleToggle(nextSlideIndex) {
-        const slideWidth = isDesktop ? 1024 : 300;
-        const slideDuration = isDesktop ? 1250 : 750;
+        const slideWidth = useIsDesktop() ? 1024 : 300;
+        const slideDuration = useIsDesktop() ? 1250 : 750;
 
         let translateDistance = (nextSlideIndex) * slideWidth;
 
