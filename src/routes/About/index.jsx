@@ -24,20 +24,18 @@ function About() {
                     <h2>Våra grundvärden – upplevelse, gemenskap och hållbarhet</h2>
                     <p>
                         Klanglandets arbete vilar på tre grundpelare:
-                        <ol>
-                            <li><b>Upplevelse</b><br />Vårt fokus är att skapa minnesvärda och högkvalitativa upplevelser som engagerar och inspirerar. Genom musik, konst och dans erbjuder vi besökarna möjlighet att fördjupa sig i uttryck som berör och öppnar nya perspektiv. Med inslag som workshops och familjevänliga aktiviteter breddar vi dessutom tillgängligheten för olika målgrupper, men festivalens huvudfokus ligger på att erbjuda en upplevelse som kan njutas både passivt och aktivt.</li>
-                            <li><b>Gemenskap</b><br />Klanglandet är en plats där människor möts. Våra evenemang bygger på idén att konst och musik kan föra människor samman, oavsett bakgrund eller erfarenhet. Det handlar inte bara om att skapa för publiken utan också om att skapa med publiken, när det passar. Genom att inkludera både etablerade kreatörer och nykomlingar vill vi stärka samhörigheten inom kulturscenen och bidra till en inkluderande levande gemenskap.</li>
-                            <li><b>Hållbarhet</b><br />Vi ser kultur som en viktig del av en hållbar samhällsutveckling. Därför arbetar vi aktivt med både social och miljömässig hållbarhet i allt vi gör. Våra evenemang planeras för att minimera miljöpåverkan och vi strävar efter att använda lokala resurser och aktörer för att skapa långsiktiga positiva effekter för Värmland.</li>
-                        </ol>
                     </p>
+                    <ol>
+                        <li><b>Upplevelse</b><br />Vårt fokus är att skapa minnesvärda och högkvalitativa upplevelser som engagerar och inspirerar. Genom musik, konst och dans erbjuder vi besökarna möjlighet att fördjupa sig i uttryck som berör och öppnar nya perspektiv. Med inslag som workshops och familjevänliga aktiviteter breddar vi dessutom tillgängligheten för olika målgrupper, men festivalens huvudfokus ligger på att erbjuda en upplevelse som kan njutas både passivt och aktivt.</li>
+                        <li><b>Gemenskap</b><br />Klanglandet är en plats där människor möts. Våra evenemang bygger på idén att konst och musik kan föra människor samman, oavsett bakgrund eller erfarenhet. Det handlar inte bara om att skapa för publiken utan också om att skapa med publiken, när det passar. Genom att inkludera både etablerade kreatörer och nykomlingar vill vi stärka samhörigheten inom kulturscenen och bidra till en inkluderande levande gemenskap.</li>
+                        <li><b>Hållbarhet</b><br />Vi ser kultur som en viktig del av en hållbar samhällsutveckling. Därför arbetar vi aktivt med både social och miljömässig hållbarhet i allt vi gör. Våra evenemang planeras för att minimera miljöpåverkan och vi strävar efter att använda lokala resurser och aktörer för att skapa långsiktiga positiva effekter för Värmland.</li>
+                    </ol>
                     <h2>Vad vi gör – en ny kulturscen i Värmland</h2>
-                    <p>
-                        <ol>
-                            <li><b>Etablerar mötesplatser för konst och musik</b><br />Vi skapar evenemang som sammanför olika konstformer och ger besökare möjlighet att uppleva något utöver det vanliga. Klanglandet Festival är ett exempel på hur musik, konst och dans kan kombineras för att erbjuda en helhetsupplevelse som både inspirerar och engagerar.</li>
-                            <li><b>Ger kreatörer en scen att utvecklas på</b><br />Vi skapar plattformar där kreatörer kan visa upp sina verk och nå ut till en bredare publik. Från lokala talanger till nationella och internationella gäster – Klanglandet är en plats där nya idéer får möta verkligheten.</li>
-                            <li><b>Stärker den lokala kulturens attraktionskraft</b><br />Genom våra evenemang bidrar vi till att sätta Värmland på kartan som en region där kultur, kreativitet och innovation står i centrum. Vi samarbetar med lokala aktörer och nätverk för att skapa en hållbar kulturscen som stärker både regionens identitet och ekonomiska utveckling.</li>
-                        </ol>
-                    </p>
+                    <ol>
+                        <li><b>Etablerar mötesplatser för konst och musik</b><br />Vi skapar evenemang som sammanför olika konstformer och ger besökare möjlighet att uppleva något utöver det vanliga. Klanglandet Festival är ett exempel på hur musik, konst och dans kan kombineras för att erbjuda en helhetsupplevelse som både inspirerar och engagerar.</li>
+                        <li><b>Ger kreatörer en scen att utvecklas på</b><br />Vi skapar plattformar där kreatörer kan visa upp sina verk och nå ut till en bredare publik. Från lokala talanger till nationella och internationella gäster – Klanglandet är en plats där nya idéer får möta verkligheten.</li>
+                        <li><b>Stärker den lokala kulturens attraktionskraft</b><br />Genom våra evenemang bidrar vi till att sätta Värmland på kartan som en region där kultur, kreativitet och innovation står i centrum. Vi samarbetar med lokala aktörer och nätverk för att skapa en hållbar kulturscen som stärker både regionens identitet och ekonomiska utveckling.</li>
+                    </ol>
                     <h2>Framtiden för Klanglandet Festival</h2>
                     <p>Vår ambition är att göra Klanglandet Festival till ett årligt evenemang som lockar besökare från hela Sverige och internationellt. Vi vill fortsätta att utveckla festivalen till en plattform där konst, musik och dans inte bara möts, utan där nya idéer och samarbeten föds.</p>
                     <h2>Tillsammans för kulturens framtid i Värmland</h2>

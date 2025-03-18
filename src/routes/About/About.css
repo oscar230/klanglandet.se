@@ -44,6 +44,11 @@ li {
     padding-bottom: 12rem;
 }
 
+.about-page__content > ol {
+    max-width: 39rem;
+    margin: 0 1rem;
+}
+
 img.funding {
     max-width: 20em;
 }
