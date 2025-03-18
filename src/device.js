@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 
 export const useIsDesktop = () => {
-  const getIsDesktop = () => window.innerWidth > 1024;
+  const getIsDesktop = () => window.innerWidth > window.innerHeight;
   const [isDesktop, setIsDesktop] = useState(getIsDesktop);
 
   useEffect(() => {
