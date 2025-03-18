@@ -26,7 +26,7 @@ function MobileNav({ toggle }) {
             </motion.nav>
             <BuyButton>Köp biljetter</BuyButton>
             <motion.figure className="mobile-nav__logo" onClick={navigateHome} whileTap={{ scale: .9 }}>
-                <img src="/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
+                <img src="/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
             </motion.figure>
 
         </section>
