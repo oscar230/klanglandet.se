@@ -10,9 +10,6 @@ trigger:
   branch:
     - main
     - react-dev
-    - dev
-    - test
-    - qa
 
 steps:
   - name: compress-images
