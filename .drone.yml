@@ -76,3 +76,5 @@ steps:
       status:
         # - success
         - failure
+    depends_on:
+      - deploy
