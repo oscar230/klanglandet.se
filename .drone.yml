@@ -18,10 +18,7 @@ steps:
       - mkdir -p /tmp/npm-audit
       - cp package*.json /tmp/npm-audit
       - cd /tmp/npm-audit
-      - npm install
-      - npm audit --json > audit.json
-      - echo "Audit results:"
-      - cat audit.json
+      - npm audit
 
   - name: compress-and-remove-exif
     image: python:3-alpine
