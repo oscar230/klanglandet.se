@@ -23,7 +23,7 @@ function Modal({ details, setActiveCardIndex }) {
                                 </figure>
                             }
                             {playUrl && <span><p>Lyssna på <a className="link-inline" href={playUrl} target="_blank">{name}</a>.</p><br /></span>}
-                            {playUrl && <span><p>Besök <a className="link-inline" href={socialUrl} target="_blank">{name}</a>.</p><br /></span>}
+                            {socialUrl && <span><p>Besök <a className="link-inline" href={socialUrl} target="_blank">{name}</a>.</p><br /></span>}
                             {desc && <p>{desc}</p>}
                         </div>
                     </div>
