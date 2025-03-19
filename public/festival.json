@@ -6,7 +6,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-05-02"
         },
         {
             "name": "Christian Séance",
@@ -14,7 +14,7 @@
             "imgUrl": "/images/artists/christian-seance.png",
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-04-04"
         },
         {
             "name": "Fia Fomo",
@@ -22,7 +22,7 @@
             "imgUrl": null,
             "playUrl": "https://on.soundcloud.com/n3BUaHeGLro7ixZV6",
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-05-30"
         },
         {
             "name": "Victor & Albin",
@@ -30,7 +30,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-06-27"
         },
         {
             "name": "Aranea",
@@ -38,7 +38,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-06-27"
         },
         {
             "name": "Bimse Fett",
@@ -46,7 +46,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-05-02"
         },
         {
             "name": "Kvant & Mayk B2B",
@@ -54,7 +54,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-04-18"
         },
         {
             "name": "Ambient Universe",
@@ -62,7 +62,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-06-13"
         },
         {
             "name": "Red Eye Jedi",
@@ -70,7 +70,7 @@
             "imgUrl": "/images/artists/red-eye-jedi.png",
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-04-04"
         },
         {
             "name": "Asea B2B Meers",
@@ -78,7 +78,7 @@
             "imgUrl": null,
             "playUrl": "https://www.twitch.tv/thelr/v/613155257?sr=a&t=7144s",
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-04-18"
         },
         {
             "name": "Marble",
@@ -86,7 +86,7 @@
             "imgUrl": null,
             "playUrl": "https://www.youtube.com/watch?v=c1qwbR5Wtds",
             "socialMediaUrl": "https://www.instagram.com/____marble/",
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-04-18"
         },
         {
             "name": "Jessie Granqvist",
@@ -94,7 +94,7 @@
             "imgUrl": "/images/artists/jessie-granqvist.png",
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-04-04"
         },
         {
             "name": "E012",
@@ -102,7 +102,7 @@
             "imgUrl": null,
             "playUrl": "https://soundcloud.com/dap-event/oscar-kokrummet20",
             "socialMediaUrl": "https://e012.se/",
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-05-02"
         },
         {
             "name": "DJ Diskmachine",
@@ -110,7 +110,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-05-30"
         },
         {
             "name": "Re-Lo",
@@ -118,7 +118,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-06-13"
         },
         {
             "name": "SCHVLLE",
@@ -126,7 +126,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-06-27"
         },
         {
             "name": "Lymmelaktig",
@@ -134,7 +134,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-06-13"
         },
         {
             "name": "J. Nordström",
@@ -142,16 +142,30 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "3000-01-01"
+            "releaseDate": "2025-05-30"
         }
     ],
     "workshops": [
         {
-            "name": "Template workshop",
-            "desc": "Template workshop description",
-            "imgUrl": "/images/workshops/default.png",
-            "socialMediaUrl": "https://example.com/",
-            "releaseDate": "3000-01-01"
+            "name": "Test workshop 1",
+            "desc": "Test workshop beskrivning 1",
+            "imgUrl": null,
+            "socialMediaUrl": null,
+            "releaseDate": "2025-05-16"
+        },
+        {
+            "name": "Test workshop 2",
+            "desc": "Test workshop beskrivning 2",
+            "imgUrl": null,
+            "socialMediaUrl": null,
+            "releaseDate": "2025-05-16"
+        },
+        {
+            "name": "Test workshop 3",
+            "desc": "Test workshop beskrivning 3",
+            "imgUrl": null,
+            "socialMediaUrl": null,
+            "releaseDate": "2025-05-16"
         }
     ]
 }
