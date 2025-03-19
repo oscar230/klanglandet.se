@@ -132,4 +132,8 @@ img {
   .link {
     font-size: 1.125rem;
   }
+
+  #root {
+    overflow-x: hidden;
+  }
 }
