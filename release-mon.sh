@@ -10,7 +10,7 @@ if [ ! -f "$json_file" ]; then
 fi
 
 # Get the current date in YYYY-MM-DD format
-current_date="2025-05-01" #$(date +%Y-%m-%d)
+current_date="2025-05-02" #$(date +%Y-%m-%d)
 
 # Read and filter the JSON data using jq
 filtered_data=$(jq --arg current_date "$current_date" '
@@ -35,25 +35,35 @@ fi
 # Format the filtered data
 formatted_data=$(jq -n --argjson data "$filtered_data" '
     {
-        username: "Webhook",
-        avatar_url: "",
-        content: "Text message. Up to 2000 characters.",
+        username: "Klanglandet",
+        avatar_url: "https://klanglandet.se/images/logo-round.png",
         embeds: [
             {
-                author: {
-                    name: "Klanglandet",
-                    icon_url: "https://klanglandet.se/images/logo-round.png",
-                    url: "https://klanglandet.se"
-                },
-                title: "Släppta artister och workshops",
-                url: null,
-                description: "List of artists and workshops released up to the current date.",
-                color: 15258703,
+                title: "Släppta artister",
+                color: 5763719,
                 fields: (
-                    ($data.released.artists | map({name: "✅ Artist: \(.name)", value: "Release Date: \(.releaseDate)"})) +
-                    ($data.released.workshops | map({name: "✅ Workshop: \(.name)", value: "Release Date: \(.releaseDate)"})) +
-                    ($data.unreleased.artists | map({name: "⛔ Artist: \(.name)", value: "Release Date: \(.releaseDate)"})) +
-                    ($data.unreleased.workshops | map({name: "⛔ Workshop: \(.name)", value: "Release Date: \(.releaseDate)"}))
+                    ($data.released.artists | map({name: "✅ Artist: \(.name)", value: "Release Date: \(.releaseDate)", inline: true}))
+                )
+            },
+            {
+                title: "Släppta workshops",
+                color: 5763719,
+                fields: (
+                    ($data.released.workshops | map({name: "✅ Workshop: \(.name)", value: "Release Date: \(.releaseDate)", inline: true}))
+                )
+            },
+            {
+                title: "Ej ännu släppta artister",
+                color: 15548997,
+                fields: (
+                    ($data.unreleased.artists | map({name: "⛔ Artist: \(.name)", value: "Release Date: \(.releaseDate)", inline: true}))
+                )
+            },
+            {
+                title: "Ej ännu släppta workshops",
+                color: 15548997,
+                fields: (
+                    ($data.unreleased.workshops | map({name: "⛔ Workshop: \(.name)", value: "Release Date: \(.releaseDate)", inline: true}))
                 )
             }
         ]
