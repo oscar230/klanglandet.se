@@ -19,6 +19,11 @@ steps:
       - cp package*.json /tmp/npm-audit
       - cd /tmp/npm-audit
       - npm audit
+    when:
+      branch:
+      - main
+      event:
+      - push
 
   - name: compress-and-remove-exif
     image: python:3-alpine
@@ -29,6 +34,11 @@ steps:
       - optimize-images ./public/images/workshops -jobs 16 -mw 500
       - optimize-images ./public/images/lineup -jobs 16 -mw 500
       - exiftool -all:all= -r ./ -overwrite_original
+    when:
+      branch:
+      - main
+      event:
+      - push
 
   - name: build-and-push
     image: plugins/docker
@@ -46,6 +56,9 @@ steps:
     depends_on:
       - compress-and-remove-exif
       - npm-audit
+    when:
+      event:
+      - push
 
   - name: deploy
     image: alpine:3
@@ -58,11 +71,11 @@ steps:
       - apk add --no-cache curl
       - |
         curl -H "Authorization: Bearer $WATCHTOWER_AUTH_TOKEN" "https://$WATCHTOWER_HOST/v1/update"
+    depends_on:
+      - build-and-push
     when:
       status:
         - success
-    depends_on:
-      - build-and-push
 
   - name: discord-notification-build
     image: appleboy/drone-discord
@@ -72,12 +85,13 @@ steps:
       webhook_token:
         from_secret: discord_webhook_token
       message: "{{#success build.status}}✅{{else}}❌{{/success}}  Repository `[{{repo.name}}/{{commit.branch}}]` triggered by event `[{{uppercase build.event}}]` for build.\n    - Commit [[{{commit.sha}}]({{commit.link}})]\n    - Author `[{{commit.author}} / {{commit.email}}]`\n    - Message: {{commit.message}}    - Drone build [[#{{build.number}}]({{build.link}})] reported `[{{uppercase build.status}}]` at `[{{datetime build.finished \"2006.01.02 15:04\" \"\"}}]`\n"
-    when:
-      status:
-        # - success
-        - failure
     depends_on:
       - deploy
+    when:
+      branch:
+        - main
+      status:
+        - failure
 
   - name: discord-notification-release
     image: appleboy/drone-discord
