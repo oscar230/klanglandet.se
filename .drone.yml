@@ -64,7 +64,7 @@ steps:
     depends_on:
       - build-and-push
 
-  - name: discord-notification
+  - name: discord-notification-build
     image: appleboy/drone-discord
     settings:
       webhook_id:
@@ -78,3 +78,17 @@ steps:
         - failure
     depends_on:
       - deploy
+
+  - name: discord-notification-release
+    image: appleboy/drone-discord
+    settings:
+      webhook_id:
+        from_secret: discord_webhook_id
+      webhook_token:
+        from_secret: discord_webhook_token
+      message: "{{#success build.status}}✅{{else}}❌{{/success}}  Repository `[{{repo.name}}/{{commit.branch}}]` triggered by event `[{{uppercase build.event}}]` for build.\n    - Commit [[{{commit.sha}}]({{commit.link}})]\n    - Author `[{{commit.author}} / {{commit.email}}]`\n    - Message: {{commit.message}}    - Drone build [[#{{build.number}}]({{build.link}})] reported `[{{uppercase build.status}}]` at `[{{datetime build.finished \"2006.01.02 15:04\" \"\"}}]`\n"
+    when:
+      event:
+      - cron
+      cron:
+      - daily
