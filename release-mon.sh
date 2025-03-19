@@ -10,7 +10,7 @@ if [ ! -f "$json_file" ]; then
 fi
 
 # Get the current date in YYYY-MM-DD format
-current_date="2025-05-02" #$(date +%Y-%m-%d)
+current_date=$(date +%Y-%m-%d)
 
 # Read and filter the JSON data using jq
 filtered_data=$(jq --arg current_date "$current_date" '
@@ -30,6 +30,15 @@ filtered_data=$(jq --arg current_date "$current_date" '
 if [ $? -ne 0 ]; then
     echo "Failed to parse JSON data"
     exit 1
+fi
+
+# Check if there are any released artists or workshops
+released_artists_count=$(echo "$filtered_data" | jq '.released.artists | length')
+released_workshops_count=$(echo "$filtered_data" | jq '.released.workshops | length')
+
+if [ "$released_artists_count" -eq 0 ] && [ "$released_workshops_count" -eq 0 ]; then
+    echo "⚠️ No artists or workshops released today"
+    exit 0
 fi
 
 # Format the filtered data
