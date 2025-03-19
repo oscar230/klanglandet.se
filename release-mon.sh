@@ -9,11 +9,16 @@ if [ ! -f "$json_file" ]; then
     exit 1
 fi
 
-# Read the JSON data from the file
-json_data=$(cat "$json_file")
+# Get the current date in YYYY-MM-DD format
+current_date="2025-12-01" #$(date +%Y-%m-%d)
 
-# Parse the JSON data using jq
-parsed_data=$(echo "$json_data" | jq '.')
+# Read and filter the JSON data using jq
+filtered_data=$(jq --arg current_date "$current_date" '
+    {
+        artists: .artists | map(select(.releaseDate <= $current_date)),
+        workshops: .workshops | map(select(.releaseDate <= $current_date))
+    }
+' "$json_file")
 
 # Check if the jq command was successful
 if [ $? -ne 0 ]; then
@@ -21,5 +26,5 @@ if [ $? -ne 0 ]; then
     exit 1
 fi
 
-# Output the parsed data
-echo "$parsed_data"
+# Output the filtered data
+echo "$filtered_data"
