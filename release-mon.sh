@@ -81,6 +81,3 @@ formatted_data=$(jq -n --argjson data "$filtered_data" '
 
 # Output the formatted data
 echo "$formatted_data"
-
-# Send the formatted data to the Discord webhook
-curl -X POST -H "Content-Type: application/json" -d "$formatted_data" "https://discord.com/api/webhooks/1329427901090762823/8JX6qFIJHdadQn2QdQkqUebQybi0BCWcuD4G4DBQKMUjbgClqCncs_UuQEdFYgETftdx" && echo "Sent release information to Discord" || echo "Failed to send release information to Discord"
