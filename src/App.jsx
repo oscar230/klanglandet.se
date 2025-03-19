@@ -12,8 +12,6 @@ function App() {
 
   return (
     <Router>
-      {/* 25-27 JULI 2025 */}
-      <header id='main-date'></header>
       <Routes>
         <Route path="/" element={<Landing />} />
         <Route path="/om-oss" element={<About />} />
