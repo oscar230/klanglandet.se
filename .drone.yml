@@ -23,7 +23,8 @@ steps:
       branch:
       - main
       event:
-      - push
+        exclude:
+        - cron
 
   - name: compress-and-remove-exif
     image: python:3-alpine
@@ -38,7 +39,8 @@ steps:
       branch:
       - main
       event:
-      - push
+        exclude:
+        - cron
 
   - name: build-and-push
     image: plugins/docker
@@ -58,7 +60,8 @@ steps:
       - npm-audit
     when:
       event:
-      - push
+        exclude:
+        - cron
 
   - name: deploy
     image: alpine:3
@@ -74,6 +77,9 @@ steps:
     depends_on:
       - build-and-push
     when:
+      event:
+        exclude:
+        - cron
       status:
         - success
 
@@ -88,6 +94,9 @@ steps:
     depends_on:
       - deploy
     when:
+      event:
+        exclude:
+        - cron
       branch:
         - main
       status:
@@ -101,8 +110,8 @@ steps:
       DISCORD_WEBHOOK_TOKEN:
         from_secret: discord_webhook_token
     commands:
-      - apk add --no-cache curl jq
-      - /bin/bash release-mon.sh > /tmp/release.json
+      - apk add --no-cache curl jq bash
+      - ./release-mon.sh > /tmp/release.json
       - |
         curl -X POST -H "Content-Type: application/json" -d "@/tmp/release.json" "https://discord.com/api/webhooks/${DISCORD_WEBHOOK_ID}/${DISCORD_WEBHOOK_TOKEN}" && echo "✅ Sent release information to Discord" || echo "❌ Failed to send release information to Discord"
     when:
