@@ -111,6 +111,7 @@ steps:
         from_secret: discord_webhook_token
     commands:
       - apk add --no-cache curl jq bash
+      - chmod +x ./release-mon.sh
       - ./release-mon.sh > /tmp/release.json
       - |
         curl -X POST -H "Content-Type: application/json" -d "@/tmp/release.json" "https://discord.com/api/webhooks/${DISCORD_WEBHOOK_ID}/${DISCORD_WEBHOOK_TOKEN}" && echo "✅ Sent release information to Discord" || echo "❌ Failed to send release information to Discord"
