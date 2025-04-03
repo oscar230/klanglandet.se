@@ -79,5 +79,32 @@ formatted_data=$(jq -n --argjson data "$filtered_data" '
     }
 ')
 
-# Output the formatted data
-echo "$formatted_data"
+# Check if the jq command was successful
+if [ -z "$formatted_data" ]; then
+    echo "❌ JSON formatting failed"
+    exit 1
+fi
+
+# Prepare message
+echo "$formatted_data" > /tmp/payload.json
+
+# Output the formatted data for debugging
+echo " Sending the following data to Discord:"
+echo "----------------------------------------"
+echo $formatted_data
+echo "----------------------------------------"
+
+DISCORD_WEBHOOK_URL="https://discord.com/api/webhooks/${DISCORD_WEBHOOK_ID}/${DISCORD_WEBHOOK_TOKEN}"
+
+# Send the formatted data to Discord
+RESPONSE=$(curl -s -o /tmp/response.log -w "%{http_code}" -X POST -H "Content-Type: application/json" -d "${formatted_data}" $DISCORD_WEBHOOK_URL)
+
+# Check the response code
+if [ "$RESPONSE" -eq 200 ]; then
+    echo "✅ Sent release information to Discord"
+else
+    echo "❌ Failed to send release information to Discord (HTTP $RESPONSE)"
+    echo "🔍 Response from Discord:"
+    echo /tmp/response.log
+    exit 1
+fi
