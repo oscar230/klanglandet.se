@@ -32,12 +32,12 @@ if [ $? -ne 0 ]; then
     exit 1
 fi
 
-# Check if there are any released artists or workshops
-released_artists_count=$(echo "$filtered_data" | jq '.released.artists | length')
-released_workshops_count=$(echo "$filtered_data" | jq '.released.workshops | length')
+# Check for releases today
+today_released_artists_count=$(echo "$filtered_data" | jq --arg current_date "$current_date" '.artists | map(select(.releaseDate == $current_date)) | length' "$json_file")
+today_released_workshops_count=$(echo "$filtered_data" | jq --arg current_date "$current_date" '.workshops | map(select(.releaseDate == $current_date)) | length' "$json_file")
 
-if [ "$released_artists_count" -eq 0 ] && [ "$released_workshops_count" -eq 0 ]; then
-    echo "⚠️ No artists or workshops released today"
+if [ "$today_released_artists_count" -eq 0 ] && [ "$today_released_workshops_count" -eq 0 ]; then
+    echo "📅 No artists or workshops released today ($current_date) — not sending to Discord."
     exit 0
 fi
 
@@ -79,5 +79,32 @@ formatted_data=$(jq -n --argjson data "$filtered_data" '
     }
 ')
 
-# Output the formatted data
-echo "$formatted_data"
+# Check if the jq command was successful
+if [ -z "$formatted_data" ]; then
+    echo "❌ JSON formatting failed"
+    exit 1
+fi
+
+# Prepare message
+echo "$formatted_data" > /tmp/payload.json
+
+# Output the formatted data for debugging
+echo " Sending the following data to Discord:"
+echo "----------------------------------------"
+echo $formatted_data
+echo "----------------------------------------"
+
+DISCORD_WEBHOOK_URL="https://discord.com/api/webhooks/${DISCORD_WEBHOOK_ID}/${DISCORD_WEBHOOK_TOKEN}"
+
+# Send the formatted data to Discord
+RESPONSE=$(curl -s -o /tmp/response.log -w "%{http_code}" -X POST -H "Content-Type: application/json" -d "${formatted_data}" $DISCORD_WEBHOOK_URL)
+
+# Check the response code
+if [ "$RESPONSE" -eq 200 ]; then
+    echo "✅ Sent release information to Discord"
+else
+    echo "❌ Failed to send release information to Discord (HTTP $RESPONSE)"
+    echo "🔍 Response from Discord:"
+    echo /tmp/response.log
+    exit 1
+fi

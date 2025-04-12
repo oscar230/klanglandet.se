@@ -12,7 +12,9 @@ import Slideshow from "../../components/Slideshow";
 function TheFestival2024() {
     const [error, setError] = useState(null);
     const [artists, setArtists] = useState([]);
+    const [areAllArtistsReleased, setAreAllArtistsReleased] = useState(false);
     const [workshops, setWorkshops] = useState([]);
+    const [areAllWorkshopsReleased, setAreAllWorkshopsReleased] = useState(false);
     const [activeCardIndex, setActiveCardIndex] = useState(null);
 
     useEffect(() => {
@@ -28,6 +30,8 @@ function TheFestival2024() {
                             ...artist
                         }))
                     setArtists(parsedArtists);
+                    setAreAllArtistsReleased(response.data?.artists.length == parsedArtists.length);
+                    console.log("Total artists: " + response.data?.artists.length + "\nArtists released: " + parsedArtists.length + "\nAre all artists released: " + areAllArtistsReleased);
                 } else {
                     throw new Error("Unexpected artist data format");
                 }
@@ -40,6 +44,8 @@ function TheFestival2024() {
                             ...workshop
                         }))
                     setWorkshops(parsedWorkshops);
+                    setAreAllWorkshopsReleased(response.data?.workshops.length == parsedWorkshops.length);
+                    console.log("Total workshops: " + response.data?.workshops.length + "\nWorkshops released: " + parsedWorkshops.length + "\nAre all workshops released: " + areAllWorkshopsReleased);
                 } else {
                     throw new Error("Unexpected workshop data format");
                 }
@@ -96,7 +102,7 @@ function TheFestival2024() {
                         <div>
                             <h2>Lineup</h2>
                             <p>
-                                Upptäck DJs som kommer att hålla dig dansande genom festivalen. Vi släpper kontinuerligt nya namn, så håll ögonen öppna för den senaste lineupen!
+                                Upptäck DJs som kommer att hålla dig dansande genom festivalen. Vi är stolta över att presentera en lineup som sträcker sig över olika genrer och stilar.
                             </p>
                             {artists.length > 0 && artists.map(artist => (
                                 <p
@@ -105,12 +111,13 @@ function TheFestival2024() {
                                     onClick={() => handleOnClick(artist.id)}>
                                     {artist.name}
                                 </p>
-                            )) || <p className='no-list-text'>Håll koll här, mer info kommer...</p>}
+                            ))}
+                            {!areAllArtistsReleased && <p className='no-list-text'>Håll koll här, fler artister kommer...</p>}
                         </div>
                         <div>
                             <h2>Workshops</h2>
                             <p>
-                                Utöver DJs och dans erbjuder Klanglandet workshops av olika typer och former, här kan du hitta det som passar dig. Vi släpper kontinuerligt nya workshops, så håll utkik.
+                                Utöver DJs och dans erbjuder Klanglandet workshops av olika typer och former, här kan du hitta det som passar dig. Träffa nya vänner med dessa intressanta och roliga akitiviter.
                             </p>
                             { workshops.length > 0 && workshops.map(workshop => (
                                 <p
@@ -119,7 +126,8 @@ function TheFestival2024() {
                                     onClick={() => handleOnClick(workshop.id)}>
                                     {workshop.name}
                                 </p>
-                            )) || <p className='no-list-text'>Håll koll här, mer info kommer...</p>}
+                            ))}
+                            {!areAllWorkshopsReleased && <p className='no-list-text'>Håll koll här, fler workshops kommer...</p>}
                         </div>
                         <div>
                             <h2 id="location">Platsen</h2>
