@@ -66,7 +66,7 @@ function TheFestival2024() {
     
         const interval = setInterval(() => {
             setSlideshowIndex((prevIndex) => (prevIndex + 1) % artists.length);
-        }, 2000); // every 2 seconds
+        }, 4000);
     
         return () => clearInterval(interval); // Cleanup
     }, [artists.length]);
