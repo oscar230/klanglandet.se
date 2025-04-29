@@ -14,7 +14,7 @@
             "imgUrl": "/images/artists/christian-seance.png",
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-04-04"
+            "releaseDate": "2025-03-30"
         },
         {
             "name": "Fia Fomo",
@@ -49,9 +49,9 @@
             "releaseDate": "2025-05-02"
         },
         {
-            "name": "Kvant & Mayk B2B",
+            "name": "Frogorg & Synthez B2B",
             "desc": null,
-            "imgUrl": null,
+            "imgUrl": "/images/artists/frogorg-synthez.png",
             "playUrl": null,
             "socialMediaUrl": null,
             "releaseDate": "2025-04-18"
@@ -70,12 +70,12 @@
             "imgUrl": "/images/artists/red-eye-jedi.png",
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-04-04"
+            "releaseDate": "2025-03-30"
         },
         {
             "name": "Asea B2B Meers",
             "desc": "ASEA från Göteborg är grundare av Drum & Bass-klubben Frequency. Med sina  20+ år som DJ är Asea ett välkänt namn inom DnB scenen. Förutom spelningar runtom i Sverige finns även Malta och Tokyos legendariska klubb Circus Tokyo i bagaget.\\nMeers har 15+ år som DJ och ett sound som går mer åt det tekniska hållet av Drum & Bass. Producenten med stort P med släpp på svenska bolaget Impact Reset och support av Noisia på deras Noisia Radio har Meers hittat ett sound som består.",
-            "imgUrl": null,
+            "imgUrl": "/images/artists/asea-meers.png",
             "playUrl": "https://www.twitch.tv/thelr/v/613155257?sr=a&t=7144s",
             "socialMediaUrl": null,
             "releaseDate": "2025-04-18"
@@ -83,7 +83,7 @@
         {
             "name": "Marble",
             "desc": "Marble knows her house and garage, and has rolled that passion out like a vigorous steamroller from Farsta in Stockholm all the way to British radio and not the least to Boiler Room and festivals such as Way Out West & PLX. She is the mother of club Gosh! which focuses on reintroducing UK garage on the dance floors in Sweden aswell as part of the club concepts Flowers & Matron. Marble is known for her groovy and energetic vibe. She blends classic UKG with new bumpy bangers, breaks and soulful house on a stable backbone of funk. You’ll be guaranteed to move your feet!",
-            "imgUrl": null,
+            "imgUrl": "/images/artists/marble.png",
             "playUrl": "https://www.youtube.com/watch?v=c1qwbR5Wtds",
             "socialMediaUrl": "https://www.instagram.com/____marble/",
             "releaseDate": "2025-04-18"
@@ -94,7 +94,7 @@
             "imgUrl": "/images/artists/jessie-granqvist.png",
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-04-04"
+            "releaseDate": "2025-03-24"
         },
         {
             "name": "E012",
