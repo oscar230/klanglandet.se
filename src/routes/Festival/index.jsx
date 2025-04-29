@@ -26,6 +26,7 @@ function TheFestival2024() {
                 if (Array.isArray(response.data?.artists)) {
                     const parsedArtists = response.data?.artists
                         .filter(x => x.releaseDate && Date.parse(x.releaseDate) <= Date.now())
+                        .sort((a, b) => new Date(a.releaseDate) - new Date(b.releaseDate))
                         .map((artist, index) => ({
                             id: index + 1,
                             ...artist
@@ -40,6 +41,7 @@ function TheFestival2024() {
                 if (Array.isArray(response.data?.workshops)) {
                     const parsedWorkshops = response.data?.workshops
                         .filter(x => x.releaseDate && Date.parse(x.releaseDate) <= Date.now())
+                        .sort((a, b) => new Date(a.releaseDate) - new Date(b.releaseDate))
                         .map((workshop, index) => ({
                             id: index + 1000 + 1,
                             ...workshop
