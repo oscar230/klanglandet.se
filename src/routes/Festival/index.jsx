@@ -7,9 +7,9 @@ import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import Header from "../../components/Header";
 import Modal from "../../components/Modal";
 import React, { useEffect, useState } from "react";
-import Slideshow from "../../components/Slideshow";
 
 function TheFestival2024() {
+    const [slideshowIndex, setSlideshowIndex] = useState(0);
     const [error, setError] = useState(null);
     const [artists, setArtists] = useState([]);
     const [areAllArtistsReleased, setAreAllArtistsReleased] = useState(false);
@@ -58,6 +58,16 @@ function TheFestival2024() {
         fetchData();
     }, []);
 
+    useEffect(() => {
+        if (artists.length === 0) return;
+    
+        const interval = setInterval(() => {
+            setSlideshowIndex((prevIndex) => (prevIndex + 1) % artists.length);
+        }, 2000); // every 2 seconds
+    
+        return () => clearInterval(interval); // Cleanup
+    }, [artists.length]);
+
     function handleOnClick(id) {
         console.log("Clicked id=" + id)
         setActiveCardIndex(id);
@@ -78,19 +88,15 @@ function TheFestival2024() {
                                 <Link className="link" to={'/kontakt'}>Kontakt</Link>
                             </nav>
                         </div>
-                        {
-                            artists.length >= 3 &&
-                            <>
-                                <BuyButton>Köp biljett</BuyButton>
-                                <div className="lineup-page__slideshow">
-                                    <Slideshow
-                                        artistsInSlideshow={artists}
-                                        setActiveCardIndex={setActiveCardIndex}
-                                        activeCardIndex={activeCardIndex}
-                                    />
-                                </div>
-                            </>
-                        }
+                        <div className='the-festival-page__content__poster'>
+                        {artists.length > 0 && (
+                            <img
+                                src={artists[slideshowIndex].imgUrl}
+                                alt={artists[slideshowIndex].name}
+                                onClick={() => handleOnClick(artists[slideshowIndex].id)}
+                            />
+                        )}
+                        </div>
                         <div>
                             <p>Vi är stolta över att bjuda in till den andra upplagan av Klanglandet Festival – en hyllning till den elektroniska musiken i all dess mångfald.</p>
                             <p>Under två dagar förvandlas den vackra skogsmiljön i Östanås strax utanför Molkom till en vibrerande mötesplats där rytmer, melodier och kreativitet smälter samman för att skapa en upplevelse utöver det vanliga.</p>
