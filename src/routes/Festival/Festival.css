@@ -71,7 +71,15 @@
 .the-festival-page__content__poster {
     height: auto;
     width: 50vw;
+}
+
+.the-festival-page__content__poster img {
     cursor: pointer;
+}
+
+.the-festival-page__content__poster p {
+    text-align: center;
+    margin: 0;
 }
 
 .no-list-text {

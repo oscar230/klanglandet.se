@@ -7,6 +7,7 @@ import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import Header from "../../components/Header";
 import Modal from "../../components/Modal";
 import React, { useEffect, useState } from "react";
+import { div } from 'framer-motion/client';
 
 function TheFestival2024() {
     const [slideshowIndex, setSlideshowIndex] = useState(0);
@@ -90,11 +91,14 @@ function TheFestival2024() {
                         </div>
                         <div className='the-festival-page__content__poster'>
                         {artists.length > 0 && (
-                            <img
-                                src={artists[slideshowIndex].imgUrl}
-                                alt={artists[slideshowIndex].name}
-                                onClick={() => handleOnClick(artists[slideshowIndex].id)}
-                            />
+                            <div>
+                                <img
+                                    src={artists[slideshowIndex].imgUrl}
+                                    alt={artists[slideshowIndex].name}
+                                    onClick={() => handleOnClick(artists[slideshowIndex].id)}
+                                />
+                                <p>{artists[slideshowIndex].name}</p>
+                            </div>
                         )}
                         </div>
                         <div>
