@@ -143,21 +143,21 @@
             "desc": "Test workshop beskrivning 1",
             "imgUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-05-16"
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "Test workshop 2",
             "desc": "Test workshop beskrivning 2",
             "imgUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-05-16"
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "Test workshop 3",
             "desc": "Test workshop beskrivning 3",
             "imgUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-05-16"
+            "releaseDate": "2030-01-01"
         }
     ]
 }
