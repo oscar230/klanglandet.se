@@ -119,8 +119,11 @@
             "name": "SCHVLLE",
             "desc": null,
             "imgUrl": null,
-            "playUrl": null,
-            "socialMediaUrl": null,
+            "playUrl": [
+                "https://soundcloud.com/trustedtracks/trusted-tracks-078-schulle",
+                "https://soundcloud.com/grupp054/soon-radio-schvlle"
+            ],
+            "socialMediaUrl": "https://www.instagram.com/iamschulle",
             "releaseDate": "2030-01-01"
         },
         {
