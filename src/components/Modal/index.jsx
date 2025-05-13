@@ -66,7 +66,6 @@ function Modal({ details, setActiveCardIndex }) {
                                                 {name}
                                             </a>.
                                         </p>
-                                        <p>aaaaa</p>
                                         <br />
                                     </span>
                                 ))
