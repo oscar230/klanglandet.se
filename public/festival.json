@@ -29,7 +29,10 @@
             "desc": null,
             "imgUrl": null,
             "playUrl": null,
-            "socialMediaUrl": null,
+            "socialMediaUrl": [
+                "https://instagram.com/victor__lundberg",
+                "https://instagram.com/abjerkland"
+            ],
             "releaseDate": "2030-01-01"
         },
         {
