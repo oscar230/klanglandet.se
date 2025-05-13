@@ -139,23 +139,37 @@
     ],
     "workshops": [
         {
-            "name": "Test workshop 1",
-            "desc": "Test workshop beskrivning 1",
-            "imgUrl": null,
+            "name": "Graffiti",
+            "desc": "På Klanglandet väntar inte bara fantastisk musik, vackra miljöer och härliga människor. Här finns också chansen att delta i inspirerande workshops där du får skapa, testa, känna och uppleva. Samtliga workshops kommer att äga rum under lördagen. Först ut att presenteras är vår egen graffitiworkshop där du får prova att måla med sprayfärg på vägg. Här i Värmland är vi lyckligt lottade med en stark och levande undergroundkultur där graffiti länge varit en självklar del. Under festivalen finns flera av regionens mest talangfulla konstnärer på plats. Du kommer kunna se dem skapa egna verk och samtidigt få tips och vägledning när du själv provar på att uttrycka din kreativitet. Välkomna!",
+            "imgUrl": "/images/workshops/graffiti.png",
+            "socialMediaUrl": null,
+            "releaseDate": "2025-05-13"
+        },
+        {
+            "name": "Dans",
+            "desc": null,
+            "imgUrl": "/images/workshops/ana-och-sanna.png",
             "socialMediaUrl": null,
             "releaseDate": "2030-01-01"
         },
         {
-            "name": "Test workshop 2",
-            "desc": "Test workshop beskrivning 2",
-            "imgUrl": null,
+            "name": null,
+            "desc": null,
+            "imgUrl": "/images/workshops/natalia.png",
             "socialMediaUrl": null,
             "releaseDate": "2030-01-01"
         },
         {
-            "name": "Test workshop 3",
-            "desc": "Test workshop beskrivning 3",
-            "imgUrl": null,
+            "name": null,
+            "desc": null,
+            "imgUrl": "/images/workshops/patrik.png",
+            "socialMediaUrl": null,
+            "releaseDate": "2030-01-01"
+        },
+        {
+            "name": "Tarot",
+            "desc": null,
+            "imgUrl": "/images/workshops/tekla-och-loella.png",
             "socialMediaUrl": null,
             "releaseDate": "2030-01-01"
         }
