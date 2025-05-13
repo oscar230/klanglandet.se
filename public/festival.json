@@ -22,7 +22,7 @@
             "imgUrl": null,
             "playUrl": "https://on.soundcloud.com/n3BUaHeGLro7ixZV6",
             "socialMediaUrl": null,
-            "releaseDate": "2025-05-30"
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "Victor & Albin",
@@ -30,7 +30,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-06-27"
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "Aranea",
@@ -38,7 +38,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-06-27"
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "FrogOrg & Synthez B2B",
@@ -54,7 +54,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-06-13"
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "Red Eye Jedi",
@@ -99,10 +99,10 @@
         {
             "name": "DJ Diskmachine",
             "desc": "DJ Diskmachine från Karlstad är en av medgrundarna till musikkollektivet Grupp 054 och en dynamisk figur inom Chiptune och den elektroniska musikscenen. Hans musikaliska uttryck är en blandning av retrospel-inspirerade ljud och moderna elektroniska beats och han strävar alltid efter att hitta nya influenser för kreativa clasher. Du hittar honom på sol-scenen på fredagen, förvänta dig brutna takter och basgångar som får byxorna att fladdra!",
-            "imgUrl": null,
+            "imgUrl": "/images/artists/dj-diskmachine.png",
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-05-30"
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "Re-Lo",
@@ -110,7 +110,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-06-13"
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "SCHVLLE",
@@ -118,7 +118,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-06-27"
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "Lymmelaktig",
@@ -126,7 +126,7 @@
             "imgUrl": null,
             "playUrl": null,
             "socialMediaUrl": null,
-            "releaseDate": "2025-06-13"
+            "releaseDate": "2030-01-01"
         },
         {
             "name": "J. Nordström",
