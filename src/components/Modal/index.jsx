@@ -2,7 +2,8 @@ import FadeInAnimationWrapper from '../FadeInAnimationWrapper';
 import './Modal.css';
 
 function Modal({ details, setActiveCardIndex }) {
-    const { name, desc, imgUrl, playUrl, socialUrl } = details;
+    const { name, desc, imgUrl, playUrl, socialMediaUrl } = details;
+    console.log(details);
     return (
         <div className="modal__backdrop">
             <FadeInAnimationWrapper>
@@ -22,8 +23,54 @@ function Modal({ details, setActiveCardIndex }) {
                                     <img src={imgUrl} />
                                 </figure>
                             }
-                            {playUrl && <span><p>Lyssna på <a className="link-inline" href={playUrl} target="_blank">{name}</a>.</p><br /></span>}
-                            {socialUrl && <span><p>Besök <a className="link-inline" href={socialUrl} target="_blank">{name}</a>.</p><br /></span>}
+                            {playUrl && (typeof playUrl === 'string' ? (
+                                <span>
+                                    <p>
+                                        Lyssna på{' '}
+                                        <a className="link-inline" href={playUrl} target="_blank" rel="noopener noreferrer">
+                                            {name}
+                                        </a>.
+                                    </p>
+                                    <br />
+                                </span>
+                            ) : (
+                                playUrl.map((url, idx) => (
+                                    <span key={`play-${idx}`}>
+                                        <p>
+                                            Lyssna på{' '}
+                                            <a className="link-inline" href={url} target="_blank" rel="noopener noreferrer">
+                                                {name}
+                                            </a>.
+                                        </p>
+                                        <br />
+                                    </span>
+                                ))
+                            ))}
+
+                            {socialMediaUrl && (typeof socialMediaUrl === 'string' ? (
+                                <span>
+                                    <p>
+                                        Besök{' '}
+                                        <a className="link-inline" href={socialMediaUrl} target="_blank" rel="noopener noreferrer">
+                                            {name}
+                                        </a>.
+                                    </p>
+                                    <br />
+                                </span>
+                            ) : (
+                                socialMediaUrl.map((url, idx) => (
+                                    <span key={`social-${idx}`}>
+                                        <p>
+                                            Besök{' '}
+                                            <a className="link-inline" href={url} target="_blank" rel="noopener noreferrer">
+                                                {name}
+                                            </a>.
+                                        </p>
+                                        <br />
+                                    </span>
+                                ))
+                            ))}
+
                             {desc && <p>{desc}</p>}
                         </div>
                     </div>
