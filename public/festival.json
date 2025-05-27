@@ -166,28 +166,34 @@
             "name": "Dans",
             "desc": null,
             "imgUrl": "/images/workshops/ana-och-sanna.png",
-            "socialMediaUrl": null,
+            "socialMediaUrl": [
+                "https://instagram.com/anastrandberg",
+                "https://instagram.com/iphonen"
+            ],
             "releaseDate": "2030-01-01"
         },
         {
-            "name": null,
+            "name": "Massage",
             "desc": null,
             "imgUrl": "/images/workshops/natalia.png",
             "socialMediaUrl": null,
             "releaseDate": "2030-01-01"
         },
         {
-            "name": null,
+            "name": "Circus & akrobatik",
             "desc": null,
             "imgUrl": "/images/workshops/patrik.png",
-            "socialMediaUrl": null,
+            "socialMediaUrl": "https://instagram.com/Passion4presence",
             "releaseDate": "2030-01-01"
         },
         {
-            "name": "Tarot",
+            "name": "Örtvandring & Tarot",
             "desc": null,
             "imgUrl": "/images/workshops/tekla-och-loella.png",
-            "socialMediaUrl": null,
+            "socialMediaUrl": [
+                "https://instagram.com/Teklas_bitchcraft",
+                "https://instagram.com/mamaherbalista"
+            ],
             "releaseDate": "2030-01-01"
         }
     ]
