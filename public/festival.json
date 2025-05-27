@@ -104,11 +104,11 @@
         },
         {
             "name": "DJ Diskmachine",
-            "desc": null,
+            "desc": "Vi kan inte prata om elektronisk musikkultur i Värmland utan att lyfta fram vår egen DJ Diskmachine. En mångsidig kreatör, producent och DJ med ett öra för detaljer och en hjärna full av idéer. Han är en sådan som inte bara spelar musik. Han bygger den från grunden. Allt från att löda ihop egna ljudmoduler inspirerade av gamla Gameboys, till att finjustera scenljud med millimeterprecision och mixa spår som både känns i bröstkorgen och får fötterna att lyfta. Diskmachine har varit aktiv i hela landet, från norr till söder, innan han slog sig ner i Värmland. Här var han med och grundade det inflytelserika undergroundkollektivet Grupp 054 och spelade en nyckelroll i uppstarten av Klanglandet. Han är även en av de drivande krafterna bakom The Living Room, en plattform för livestreamade DJ-set. Hans musikaliska uttryck blandar retrodoftande speltoner med moderna elektroniska beats, och han söker ständigt nya influenser som kan krocka på kreativa sätt. Du hittar honom på solscenen på fredagen. Räkna med studsande footwork och tung jungle som får byxbenen att fladdra.",
             "imgUrl": "/images/artists/dj-diskmachine.png",
-            "playUrl": null,
-            "socialMediaUrl": null,
-            "releaseDate": "2030-01-01"
+            "playUrl": "https://soundcloud.com/grupp054/soon-radio-infer",
+            "socialMediaUrl": "https://www.youtube.com/@DJDiskmachine",
+            "releaseDate": "2030-05-16"
         },
         {
             "name": "Re-Lo",
