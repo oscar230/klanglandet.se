@@ -71,6 +71,7 @@
 .the-festival-page__content__poster {
     height: auto;
     width: 50vw;
+    max-width: 40rem;
 }
 
 .the-festival-page__content__poster__clickable img {
