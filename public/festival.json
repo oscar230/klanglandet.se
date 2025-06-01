@@ -196,5 +196,25 @@
             ],
             "releaseDate": "2030-01-01"
         }
+    ],
+    "genericSlideshowImagePaths": [
+        "/images/generic/1.png",
+        "/images/generic/2.png",
+        "/images/generic/3.png",
+        "/images/generic/4.png",
+        "/images/generic/5.png",
+        "/images/generic/6.png",
+        "/images/generic/7.png",
+        "/images/generic/8.png",
+        "/images/generic/9.png",
+        "/images/generic/10.png",
+        "/images/generic/11.png",
+        "/images/generic/12.png",
+        "/images/generic/13.png",
+        "/images/generic/14.png",
+        "/images/generic/15.png",
+        "/images/generic/16.png",
+        "/images/generic/17.png",
+        "/images/generic/18.png"
     ]
 }

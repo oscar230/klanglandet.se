@@ -10,19 +10,22 @@ import React, { useEffect, useState } from "react";
 import { div } from 'framer-motion/client';
 
 function TheFestival2024() {
-    const [slideshowIndex, setSlideshowIndex] = useState(0);
+    const [artistSlideshowIndex, setArtistSlideshowIndex] = useState(0);
+    const [genericSlideshowIndex, setGenericSlideshowIndex] = useState(0);
     const [error, setError] = useState(null);
     const [artists, setArtists] = useState([]);
     const [areAllArtistsReleased, setAreAllArtistsReleased] = useState(false);
     const [workshops, setWorkshops] = useState([]);
     const [areAllWorkshopsReleased, setAreAllWorkshopsReleased] = useState(false);
     const [activeCardIndex, setActiveCardIndex] = useState(null);
+    const [genericSlideshowImagePaths, setGenericSlideshowImagePaths] = useState([]);
 
     useEffect(() => {
         const fetchData = async () => {
             try {
                 const response = await axios.get('/festival.json');
 
+                // Artists
                 if (Array.isArray(response.data?.artists)) {
                     const parsedArtists = response.data?.artists
                         .filter(x => x.releaseDate && Date.parse(x.releaseDate) <= Date.now())
@@ -38,6 +41,7 @@ function TheFestival2024() {
                     throw new Error("Unexpected artist data format");
                 }
 
+                // Workshops
                 if (Array.isArray(response.data?.workshops)) {
                     const parsedWorkshops = response.data?.workshops
                         .filter(x => x.releaseDate && Date.parse(x.releaseDate) <= Date.now())
@@ -52,6 +56,19 @@ function TheFestival2024() {
                 } else {
                     throw new Error("Unexpected workshop data format");
                 }
+
+                // Generic slideshow
+                if (Array.isArray(response.data?.genericSlideshowImagePaths)) {
+                    const parsedGenericSlideshow = response.data?.genericSlideshowImagePaths
+                        .map((path, index) => ({
+                            id: index + 1,
+                            imgUrl: path
+                        }))
+                    setGenericSlideshowImagePaths(parsedGenericSlideshow);
+                    console.log("Generic slideshow images: " + response.data?.genericSlideshowImagePaths.length);
+                } else {
+                    throw new Error("Unexpected generic slideshow images data format");
+                }
             } catch (error) {
                 console.error(error, response.data);
                 setError(error);
@@ -61,15 +78,27 @@ function TheFestival2024() {
         fetchData();
     }, []);
 
+    // Artist slideshow timer
     useEffect(() => {
         if (artists.length === 0) return;
     
         const interval = setInterval(() => {
-            setSlideshowIndex((prevIndex) => (prevIndex + 1) % artists.length);
+            setArtistSlideshowIndex((prevIndex) => (prevIndex + 1) % artists.length);
         }, 4000);
     
         return () => clearInterval(interval); // Cleanup
     }, [artists.length]);
+
+    // Genereic slideshow timer
+    useEffect(() => {
+        if (genericSlideshowImagePaths.length === 0) return;
+    
+        const interval = setInterval(() => {
+            setGenericSlideshowIndex((prevIndex) => (prevIndex + 1) % genericSlideshowImagePaths.length);
+        }, 4000);
+    
+        return () => clearInterval(interval); // Cleanup
+    }, [genericSlideshowImagePaths.length]);
 
     function handleOnClick(id) {
         console.log("Clicked id=" + id)
@@ -91,15 +120,15 @@ function TheFestival2024() {
                                 <Link className="link" to={'/kontakt'}>Kontakt</Link>
                             </nav>
                         </div>
-                        <div className='the-festival-page__content__poster'>
+                        <div className='the-festival-page__content__poster the-festival-page__content__poster__clickable'>
                         {artists.length > 0 && (
                             <div>
                                 <img
-                                    src={artists[slideshowIndex].imgUrl}
-                                    alt={artists[slideshowIndex].name}
-                                    onClick={() => handleOnClick(artists[slideshowIndex].id)}
+                                    src={artists[artistSlideshowIndex].imgUrl}
+                                    alt={artists[artistSlideshowIndex].name}
+                                    onClick={() => handleOnClick(artists[artistSlideshowIndex].id)}
                                 />
-                                <p>{artists[slideshowIndex].name}</p>
+                                <p>{artists[artistSlideshowIndex].name}</p>
                             </div>
                         )}
                         </div>
@@ -163,6 +192,17 @@ function TheFestival2024() {
                             </p>
                         </div>
                         <BuyButton>Köp biljetter</BuyButton>
+                        <div className='the-festival-page__content__poster'>
+                        {genericSlideshowImagePaths.length > 0 && (
+                            <div>
+                                <img
+                                    src={genericSlideshowImagePaths[genericSlideshowIndex].imgUrl}
+                                    alt="En fin bild som visar hur Klanglandet ser ut, denna bild har ingen kontextuell betydelse och innehåller ingen viktig information."
+                                />
+                                <p>{genericSlideshowImagePaths[genericSlideshowIndex].imgUrl}</p>
+                            </div>
+                        )}
+                        </div>
                         <div>
                             <p>
                                 Välkomna till Klanglandet, där magin i musiken möter skönheten i naturen och där varje ögonblick blir till en oförglömlig upplevelse. Vi ser fram emot att dela denna fantastiska resa med er!

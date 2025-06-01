@@ -73,7 +73,7 @@
     width: 50vw;
 }
 
-.the-festival-page__content__poster img {
+.the-festival-page__content__poster__clickable img {
     cursor: pointer;
 }
 
