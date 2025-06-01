@@ -6,8 +6,7 @@ import Curve from "../../components/Curve";
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import Header from "../../components/Header";
 import Modal from "../../components/Modal";
-import React, { useEffect, useState } from "react";
-import { div } from 'framer-motion/client';
+import { useEffect, useState } from "react";
 
 function TheFestival2024() {
     const [artistSlideshowIndex, setArtistSlideshowIndex] = useState(0);
