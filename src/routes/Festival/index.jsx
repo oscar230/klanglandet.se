@@ -128,7 +128,6 @@ function TheFestival2024() {
                                     alt={artists[artistSlideshowIndex].name}
                                     onClick={() => handleOnClick(artists[artistSlideshowIndex].id)}
                                 />
-                                <p>{artists[artistSlideshowIndex].name}</p>
                             </div>
                         )}
                         </div>
@@ -199,7 +198,6 @@ function TheFestival2024() {
                                     src={genericSlideshowImagePaths[genericSlideshowIndex].imgUrl}
                                     alt="En fin bild som visar hur Klanglandet ser ut, denna bild har ingen kontextuell betydelse och innehåller ingen viktig information."
                                 />
-                                <p>{genericSlideshowImagePaths[genericSlideshowIndex].imgUrl}</p>
                             </div>
                         )}
                         </div>
