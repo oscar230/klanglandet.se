@@ -78,11 +78,6 @@
     cursor: pointer;
 }
 
-.the-festival-page__content__poster p {
-    text-align: center;
-    margin: 0;
-}
-
 .no-list-text {
     /* text-align: center; */
     opacity: 0.5;
