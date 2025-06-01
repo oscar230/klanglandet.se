@@ -168,6 +168,7 @@ function TheFestival2024() {
                             ))}
                             {!areAllWorkshopsReleased && <p className='no-list-text'>Håll koll här, fler workshops kommer...</p>}
                         </div>
+                        <BuyButton>Köp biljetter</BuyButton>
                         <div>
                             <h2 id="location">Platsen</h2>
                             <p>
@@ -189,7 +190,6 @@ function TheFestival2024() {
                                 Ta gärna tåget till <a href="https://www.jernhusen.se/hitta-din-station/karlstad-centralstation/" target="_blank" className='link-inline'>Karlstads Centralstation</a>. Denna station byggs om, men tågtrafiken påverkas inte avsevärt då halva stationen byggs om i taget. Om du har frågor om tillgänglighet under ombyggnationen hör av dig till <a href="https://karlstad.se/karlstad-vaxer/projekt/tag-i-tid/karlstad-c---nya-spar-taglagen-och-perronger" target="_blank" className='link-inline'>Karlstads kommun</a>. Från tågstationen tar ni enklast buss till festivalen.
                             </p>
                         </div>
-                        <BuyButton>Köp biljetter</BuyButton>
                         <div className='the-festival-page__content__poster'>
                         {genericSlideshowImagePaths.length > 0 && (
                             <div>
