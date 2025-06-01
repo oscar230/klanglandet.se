@@ -205,6 +205,7 @@ function TheFestival2024() {
                                 Välkomna till Klanglandet, där magin i musiken möter skönheten i naturen och där varje ögonblick blir till en oförglömlig upplevelse. Vi ser fram emot att dela denna fantastiska resa med er!
                             </p>
                         </div>
+                        <BuyButton>Köp biljetter</BuyButton>
                         <div>
                             <p>
                                 Inga återköp på köpta biljetter.
