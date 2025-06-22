@@ -183,7 +183,7 @@ function TheFestival2024() {
                             </p>
                             <h3>Bil</h3>
                             <p>
-                                Om ni tar bilen, samåk gärna och samordna era turer med andra underbara festivalbesökare. Ni får gärna leta efter resekamrater genom att göra ett inlägg på Klanglandets Facebook-sida.
+                                Om ni tar bilen, samåk gärna och samordna era turer med andra underbara festivalbesökare. Ni får gärna leta efter resekamrater genom att göra ett inlägg på Klanglandets Facebook-sida. Du kan hitta likasinnade chaufförer och samåkare i <a href="https://chat.whatsapp.com/FyrRohqZzIn9c8k9QJgTl0" target="_blank" rel="noopener noreferrer">denna WhatsApp-grupp</a>.
                             </p>
                             <h3>Tåg</h3>
                             <p>
