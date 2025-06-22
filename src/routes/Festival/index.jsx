@@ -172,22 +172,85 @@ function TheFestival2024() {
                         <div>
                             <h2 id="location">Platsen</h2>
                             <p>
-                                Klanglandet festival håller till vid Östanås, Molkom i Värmland, närmare bestämt <a href="https://maps.app.goo.gl/yjDK5UMGWBZcMrZ46" target="_blank" className='link-inline'>ÖSTANÅS 615, 655 98 Molkom</a>.
+                                Klanglandet Festival hålls i natursköna Östanås i Molkom, Värmland, på adressen <a href="https://maps.app.goo.gl/yjDK5UMGWBZcMrZ46" target="_blank" className='link-inline'>ÖSTANÅS 615, 655 98 Molkom</a>. Festivalområdet ligger vackert vid sjön med camping bara fem minuters promenad bort.
                             </p>
                         </div>
                         <div>
                             <h2>Transport</h2>
+                            <p>
+                                Festivalen är enkel att nå med kollektivtrafik eller bil.
+                            </p>
                             <h3>Buss</h3>
                             <p>
-                                Ta gärna <a href="https://www.varmlandstrafik.se/varmlandstrafik" target="_blank" className='link-inline'>buss 300</a> med Värmlandstrafik till Östanås hållplats. Säkrast är om du går av bussen vid hållplats <i>Östanås</i>, gå västerut genom skogen istället för att gå längs <i>länsväg 240</i> som kan vara tungt trafikerad och farlig. Se <a href="https://maps.app.goo.gl/GRprpcrrrJYbSXFQ9" target="_blank" className='link-inline'>länk för gångväg</a> från busshållplatsen mot festivalen.
+                                Ta gärna <a href="https://www.varmlandstrafik.se/varmlandstrafik" target="_blank" className='link-inline'>buss 300</a> med Värmlandstrafik till hållplats <i>Östanås</i> med cirka 1 timmes restid från Karlstad.
+                            </p>
+                            <p>
+                                Säkrast avstigning från bussen är att du går av bussen vid hållplats <i>Östanås</i>, gå västerut genom skogen, istället för att promenera längs <i>länsväg 240</i>. Då lansvägen kan vara tungt trafikerad och farlig. Se <a href="https://maps.app.goo.gl/GRprpcrrrJYbSXFQ9" target="_blank" className='link-inline'>denna karta för gångväg</a> från busshållplatsen mot festivalen.
+                            </p>
+                            <p>
+                                Observera att det inte går några bussar på kvällar eller helger. Anländer du efter 19:00 på fredag eller under helgen rekommenderas samåkning, se rubriken <i>Bil</i> nedan.
                             </p>
                             <h3>Bil</h3>
                             <p>
-                                Om ni tar bilen, samåk gärna och samordna era turer med andra underbara festivalbesökare. Ni får gärna leta efter resekamrater genom att göra ett inlägg på Klanglandets Facebook-sida. Du kan hitta likasinnade chaufförer och samåkare i <a href="https://chat.whatsapp.com/FyrRohqZzIn9c8k9QJgTl0" target="_blank" rel="noopener noreferrer">denna WhatsApp-grupp</a>.
+                                Om ni kör bil, välj gärna att samåka. Samordna med andra festivalbesökare via <a href="https://chat.whatsapp.com/FyrRohqZzIn9c8k9QJgTl0" target="_blank" rel="noopener noreferrer" className='link-inline'>Klanglandets officiella samåkningsgrupp på WhatsApp</a> eller gör ett inlägg på <a href="https://www.facebook.com/events/1098605505351687" target="_blank" rel="noopener noreferrer" className='link-inline'>Klanglandets Facebook-sida</a>.
+                            </p>
+                            <p>
+                                Resan från Stockholm, Oslo eller Göteborg tar ca 3–4 timmar med tåg, buss eller bil. För miljöns skull, välj gärna kollektivtrafik.
                             </p>
                             <h3>Tåg</h3>
                             <p>
-                                Ta gärna tåget till <a href="https://www.jernhusen.se/hitta-din-station/karlstad-centralstation/" target="_blank" className='link-inline'>Karlstads Centralstation</a>. Denna station byggs om, men tågtrafiken påverkas inte avsevärt då halva stationen byggs om i taget. Om du har frågor om tillgänglighet under ombyggnationen hör av dig till <a href="https://karlstad.se/karlstad-vaxer/projekt/tag-i-tid/karlstad-c---nya-spar-taglagen-och-perronger" target="_blank" className='link-inline'>Karlstads kommun</a>. Från tågstationen tar ni enklast buss till festivalen.
+                                Ta tåget till <a href="https://www.jernhusen.se/hitta-din-station/karlstad-centralstation/" target="_blank" className='link-inline'>Karlstads Centralstation</a>. Denna station byggs om, men tågtrafiken påverkas inte avsevärt då halva stationen byggs om i taget. Om du har frågor om tillgänglighet under ombyggnationen hör av dig till <a href="https://karlstad.se/karlstad-vaxer/projekt/tag-i-tid/karlstad-c---nya-spar-taglagen-och-perronger" target="_blank" className='link-inline'>Karlstads kommun</a>.
+                            </p>
+                            <p>
+                                Från Karlstads Centralstation tar ni enklast buss till festivalen, se rubriken <i>Buss</i> ovan. Det finns också samåkningsmöjligheter med andra festivalbesökare, se rubriken <i>Bil</i> ovan.
+                            </p>
+                        </div>
+                        <div>
+                            <h2>Boende</h2>
+                            <h3>Camping</h3>
+                            <p> 
+                                Campingen ligger vid sjön, endast fem minuter från festivalområdet. Både tält och husbilar är välkomna, och det finns ett vanligt och ett lugnt campingområde. Toaletter finns tillgängliga både på campingområdet och festivalområdet. Enkla duschar erbjuds, och varför inte passa på att bada i sjön?
+                            </p>
+                            <h3>Alternativ till camping</h3>
+                            <p>
+                                För dig som föredrar annat boende finns två mysiga B&B inom 10 minuters gångväg. Boka gärna boende i god tid.
+                            </p>
+                            <ul>
+                                <li>Fyrbo B&B</li>
+                                <li>Södra Halla B&B</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h2>Tillgänglighet</h2>
+                            <p>
+                                Vi gör vårt bästa för att alla ska känna sig välkomna och inkluderade under festivalen. Festivalområdet är dock naturnära och delvis slitet, vilket innebär att vissa delar kan vara svårframkomliga för rullstolsburna.
+                            </p>
+                            <p>
+                                <a href="/kontakt" className='link-inline'>Skriv till oss</a> om du undrar något.
+                            </p>
+                        </div>
+                        <div>
+                            <h2>Natur & trivselregler</h2>
+                            <p>
+                                Klanglandet är en gemenskapsdriven festival där vi alla hjälps åt att skapa ett tryggt, respektfullt och inkluderande klimat. Visa hänsyn till varandra, bybor och grannar. Om du ser eller upplever något obehagligt, kontakta gärna festivalpersonalen.
+                            </p>
+                            <p>
+                                Lämna inga spår efter dig! Var rädd om naturen och lämna festivalområdet lika fint eller finare än du fann det. Släng inte skräp på marken eller i sjön. Klanglandet ligger i ett naturskönt område, och alla hjälps åt att hålla det rent. Använd gärna våra återvinningsstationer, papperskorgar och askkoppar.
+                            </p>
+                            <p>
+                                Vi vill minska vår miljöpåverkan så mycket som möjligt, tänk därför på att minimera avfallet redan när du packar. Undvik material som kan vara skört eller skadligt för miljön, exempelvis glasflaskor eller våtservetter.
+                            </p>
+                        </div>
+                        <div>
+                            <h2>Mat</h2>
+                            <p>
+                                Mat med veganska alternativ finns till försäljning på plats. Frukost går också att köpa.
+                            </p>
+                        </div>
+                        <div>
+                            <h2>Information om eldning</h2>
+                            <p>
+                                Beroende på väderlek kan det råda eldningsförbud. Vi planerar särskilda eldplatser för mysiga kvällsstunder, men vid torra perioder är all form av eldning förbjuden.
                             </p>
                         </div>
                         <div className='the-festival-page__content__poster'>
