@@ -244,7 +244,7 @@ function TheFestival2024() {
                         <div>
                             <h2>Mat</h2>
                             <p>
-                                Mat med veganska alternativ finns till försäljning av Happy Belly. Frukost med kaffe går att köpa av det lokala bageriet Skorpan. Både Happy Belly och Skorpan är på plats på festivalområdet, ni hittar dem vid stranden bredvid campingen.
+                                Mat med veganska alternativ finns till försäljning av Happy Belly. Frukost, kaffe och fika går att köpa av det lokala bageriet Skorpan. Både Happy Belly och Skorpan är på plats på festivalområdet, ni hittar dem vid stranden bredvid campingen. I anslutning till månscenen hittar ni markägaren Thomas som kommer att servera hamburgare.
                             </p>
                             <h2>Alkohol</h2>
                             <p>
