@@ -102,6 +102,20 @@ function Info() {
                             </p>
                         </div>
                         <div>
+                            <h2>Alkohol</h2>
+                            <p>
+                                Det finns ingen försäljning av alkohol på festivalen, du får ta med dig egen om du vill.
+                            </p>
+                            <h2>Förbud mot glasflaskor</h2>
+                            <p>
+                                Vi tillåter inte glasflaskor på festivalen. Häll över din dryck från glasflaskor till en annan förpackning. Tänk på våra fötter, många besökare gillar att gå barfota för en extra naturnära känsla.
+                            </p>
+                            <h2>Fimpar</h2>
+                            <p>
+                                Det finns askkoppar på området, använd dessa. På månscenen dansar vi på hö, tänk på brandrisken när du röker och dansar.
+                            </p>
+                        </div>
+                        <div>
                             <h2>Tillgänglighet</h2>
                             <p>
                                 Vi gör vårt bästa för att alla ska känna sig välkomna och inkluderade under festivalen. Festivalområdet är dock naturnära och delvis slitet, vilket innebär att vissa delar kan vara svårframkomliga för rullstolsburna. Vi hjälper dig mer än gärna, vänligen kontakta oss på plats eller <a href="/kontakt" className='link-inline'>i förväg</a> om du undrar något, eller om du behöver några specifika anpassningar.

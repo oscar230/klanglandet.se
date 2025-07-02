@@ -246,6 +246,10 @@ function TheFestival2024() {
                             <p>
                                 Mat med veganska alternativ finns till försäljning på plats. Frukost går också att köpa.
                             </p>
+                            <h2>Alkohol</h2>
+                            <p>
+                                Det finns ingen försäljning av alkohol på festivalen, du får ta med dig egen om du vill. Vi tillåter inte glasflaskor, så häll över din dryck från glasflaskor till en annan förpackning.
+                            </p>
                         </div>
                         <div>
                             <h2>Information om eldning</h2>
