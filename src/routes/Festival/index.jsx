@@ -278,6 +278,14 @@ function TheFestival2024() {
                                 Inga återköp på köpta biljetter.
                             </p>
                         </div>
+                        {/* <h2>Klanglandet i samarbete med Europeiska unionen</h2>
+                        <img src="/images/sponsors/eu/EN_FundedbytheEU_RGB_NEG.png" alt="Europeiska unionen" className="funding" /> */}
+                        <h2>Klanglandet i samarbete med Karlstads kommun</h2>
+                        <img src="/images/sponsors/karlstads-kommun/PV_Karlstad_RGB_NEG_72.png" alt="Karlstads kommun" className="funding" />
+                        {/* <h2>Klanglandet i samarbete med Region Värmland</h2>
+                        <img src="/images/sponsors/region-varmland/huvudlogotyp-regionvarmland-vit-300.png" alt="Region Värmland" className="funding" /> */}
+                        {/* <h2>Klanglandet i samarbete med Prästgårdens Måleri</h2>
+                        <img src="/images/sponsors/prastgardens-maleri.png" alt="Prästgårdens Måleri" className="funding" /> */}
                     </section>
                 </FadeInAnimationWrapper>
                 <Curve color={'blue'} />
