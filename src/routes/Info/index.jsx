@@ -85,14 +85,28 @@ function Info() {
                                 <br />
                                 03:00-05:00 Aranea (Techno)
                             </p>
-                            <h2>Aktivitetsschema</h2>
-                            <h3>Fredag</h3>
+                            <h2>Aktiviteter</h2>
+                            <h3>Graffiti</h3>
                             <p>
-                                10:00-11:00 Test Testsson
+                                Först ut att presenteras är vår egen graffitiworkshop där du får prova att måla med sprayfärg på vägg. Här i Värmland är vi lyckligt lottade med en stark och levande undergroundkultur där graffiti länge varit en självklar del.
+                                <br />
+                                Under festivalen finns flera av regionens mest talangfulla konstnärer på plats. Du kommer kunna se dem skapa egna verk och samtidigt få tips och vägledning när du själv provar på att uttrycka din kreativitet.
                             </p>
-                            <h3>Lördag</h3>
+                            <h3>Dans</h3>
                             <p>
-                                12:00-13:00 Test testsson
+                                Dansworkshopen fokuserar att skapa rörelsevärldar tillsammans. Alla är välkomna och inga som helst förkunskaper krävs.
+                                <br />
+                                Sätt på dig nåt du kan svettas och röra dig i. Ana Strandberg & Sanna Norbäck Welin. Danskonstnärer och frilansare med fötterna i streetdancescenens bredd och gränser. Både är del av konst- och kulturkollektivet DAGRA Collective och verkar som dansare, koreografer, pedagoger och projektledare. Baserade i Stockholm (Ana) & Karlstad (Sanna) med dansfokus i riktningen Hip Hop, Housedance, Popping, Improvisation & samtida dans.
+                            </p>
+                            <h3>Circus & akrobatik</h3>
+                            <p>
+                                Ni kanske minns Patrik från förra året, jonglerandes vid stranden i eftermiddagssolen. Närvarande, avslappnad och ständigt i rörelse. Han arbetar med kropp och föremål i samspel. Ibland följer han en rytm, ibland låter han formen uppstå där och då. Stort eller smått, snabbt eller långsamt – allt blir en del av flödet. I år bjuder han in till en öppen workshop på lördagen. Kom och var med. Prova att kasta, snurra, balansera. Utforska rörelse, hitta ett tempo eller bara följ med i leken. Välkomna!
+                            </p>
+                            <h3>Örtvandring</h3>
+                            <p>
+                                Under lördagen finns möjligheten att följa med Tekla och Lucia på en lugn vandring genom naturen runt festivalområdet i Östanås – ett landskap känt för sin artrika biotop och sina vilda växter. Du får lära dig om örter och växter som länge använts i vardag, tradition och läkekonst, och vad de kan berätta för oss idag. Tempot är stilla, med tid att stanna, känna, dofta och ställa frågor längs vägen.
+                                <br />
+                                Under festivalen kommer du även att kunna besöka dem i sitt lilla krypin – en rofylld plats där du kan slå dig ner för en kopp örtte eller få en tarotläsning i lugn och trygghet.
                             </p>
                         </div>
                         <div>
