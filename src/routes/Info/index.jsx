@@ -35,12 +35,6 @@ function Info() {
                                 Kom ihåg att äta och dricka ordentligt. 
                             </p>
                         </div>
-                        <div>
-                            <h2>Karta</h2>
-                            <p>
-                                aaaaaaaaaaaaaa
-                            </p>
-                        </div>
                         <div className='info-page__content__poster info-page__content__poster__clickable'>
                             <a href="/images/map.png" target="_blank">
                                 <img src="/images/map.png" alt="En karta över Klanglandet" />
