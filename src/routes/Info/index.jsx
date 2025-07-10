@@ -94,9 +94,11 @@ function Info() {
                             </p>
                             <h3>Dans</h3>
                             <p>
-                                Dansworkshopen fokuserar att skapa rörelsevärldar tillsammans. Alla är välkomna och inga som helst förkunskaper krävs.
+                                Vi är glada att presentera Dagra Collective. Ana och Sanna som varit med och byggt upp kollektivet, kommer att leda oss genom ett danspass med fokus på kropp, rörelse och närvaro.
                                 <br />
-                                Sätt på dig nåt du kan svettas och röra dig i. Ana Strandberg & Sanna Norbäck Welin. Danskonstnärer och frilansare med fötterna i streetdancescenens bredd och gränser. Både är del av konst- och kulturkollektivet DAGRA Collective och verkar som dansare, koreografer, pedagoger och projektledare. Baserade i Stockholm (Ana) & Karlstad (Sanna) med dansfokus i riktningen Hip Hop, Housedance, Popping, Improvisation & samtida dans.
+                                De har jobbat ihop länge och har en stark känsla för att skapa rum där man kan utforska, släppa prestation och hitta något eget i rörelsen. Det handlar inte om att kunna något i förväg, utan om att komma som man är och vara med i det som händer.
+                                <br />
+                                Workshopen är öppen för alla, oavsett om du har dansat mycket eller aldrig testat innan.
                             </p>
                             <h3>Circus & akrobatik</h3>
                             <p>
