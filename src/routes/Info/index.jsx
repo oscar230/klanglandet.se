@@ -55,7 +55,7 @@ function Info() {
                                 <br />
                                 17:30-19:00 SCHVLLE (House & techno)
                                 <br />
-                                19:00-21:00 Elcay (Deep Jungle)
+                                19:00-21:00 Elcay (Jungle)
                                 <br />
                                 21:00-23:00 Psykoterapi (Techno)
                                 <br />
