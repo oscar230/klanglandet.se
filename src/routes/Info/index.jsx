@@ -53,7 +53,7 @@ function Info() {
                                 <br />
                                 16:00-17:30 Re-Lo (Psytrance)
                                 <br />
-                                17:30-19:00 SCHVLLE (House & techno)
+                                17:30-19:00 SCHVLLE (Progressive house)
                                 <br />
                                 19:00-21:00 Elcay (Jungle)
                                 <br />
