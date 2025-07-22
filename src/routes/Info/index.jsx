@@ -35,6 +35,10 @@ function Info() {
                                 Kom ihåg att äta och dricka ordentligt. 
                             </p>
                         </div>
+                        <div>
+                            <h2>Åldersgränser</h2>
+                            <p>Festivalen är öppen för barn under 18 år mellan 10:00 och 18:00, i sällskap av vuxen med giltlig biljett.</p>
+                        </div>
                         <div className='info-page__content__poster info-page__content__poster__clickable'>
                             <a href="/images/map.png" target="_blank">
                                 <img src="/images/map.png" alt="En karta över Klanglandet" />
