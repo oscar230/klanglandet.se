@@ -257,6 +257,14 @@ function TheFestival2024() {
                                 Beroende på väderlek kan det råda eldningsförbud. Vi planerar särskilda eldplatser för mysiga kvällsstunder, men vid torra perioder är all form av eldning förbjuden.
                             </p>
                         </div>
+                        <div>
+                            <h2>Åldersgränser</h2>
+                            <p>Festivalen är öppen för barn under 18 år mellan 10:00 och 18:00, i sällskap av vuxen med giltlig biljett.</p>
+                        </div>
+                        <div>
+                            <h2>Öppet för allmänheten på lördag</h2>
+                            <p>På lördagen är det fri entré under tiderna 10:00 till 18:00 för alla som vill komma förbi och kika. Efter 18:00 på lördag är det bara personer med festivalarmband över 18 år som får vara kvar. Du är såklart välkommen att köpa en biljett vid 18:00, och då är det fullpris för endagsbiljett som gäller.</p>
+                        </div>
                         <div className='the-festival-page__content__poster'>
                         {genericSlideshowImagePaths.length > 0 && (
                             <div>
