@@ -28,6 +28,9 @@ function TheFestival2024() {
                             <p>Ha en fortsatt fin sommar.</p>
                         </div>
                         <div>
+                            <p><a href="/info" className="link">Länk till artisterna som spelade</a></p>
+                        </div>
+                        <div>
                             <p>
                                 Inga återköp på köpta biljetter.
                             </p>
