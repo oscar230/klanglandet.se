@@ -13,42 +13,17 @@ function Info() {
                         <div>
                             <h1>Information till besökare</h1>
                             <p className="subtitle">Klanglandet Festival 2025</p>
-                            <p>
-                                Varmt välkommen till Klanglandet, på denna hittar du information om hur du hittar på festivalområdet, schema över aktiviteter och artister, regler, bra tips och säkerhetsinformation, detta riktar sig till dig som redan har köpt en biljett och är på plats på festivalen. Om du inte ännu har köpt en biljett så rekommenderar vi dig att läsa <a href="/festival" className='link-inline'>denna sida</a>.
-                            </p>
-                            <p>
-                                Om det är något du undrar som inte står på den här sidan, eller om du bara vill säga hej, fråga oss i personalen, vi har orangea armbindlar på oss.
-                            </p>
                         </div>
                         <div>
-                            <h2>Säkerhetsinformation</h2>
-                            <p>
-                                Studera kartan. Notera speciellt platserna för brandsläckare och första hjälpen-kit.
-                            </p>
-                            <p>
-                                Om du behöver hjälp, leta upp personalen som identifieras med våra orangea armbindlar. Om behovet av hjälp är akut <b>ring nödnumret 112</b>. Notera att tröjorna med texten "Klanglandet" säljs som merch och att de som bär dessa nödvändigtvis inte behöver vara personal.
-                            </p>
-                            <p>
-                                Trygghetspersonal som tillhör Klanglandet patrullerar området under festivalens aktiva timmar, vi kollar till campingen, scenerna och festivalens kringområde. På nattetid går vi i par med ficklampor och komradio. Även denna personal identifieras med orangea armbindlar.
-                            </p>
-                            <p>
-                                Kom ihåg att äta och dricka ordentligt. 
-                            </p>
-                        </div>
-                        <div>
-                            <h2>Åldersgränser</h2>
-                            <p>Festivalen är öppen för barn under 18 år mellan 10:00 och 18:00, i sällskap av vuxen med giltlig biljett.</p>
-                        </div>
-                        <div className='info-page__content__poster info-page__content__poster__clickable'>
-                            <a href="/images/map.png" target="_blank">
-                                <img src="/images/map.png" alt="En karta över Klanglandet" />
-                            </a>
+                            <h1>Stort tack!</h1>
+                            <p>Festivalen för 2025 är avslutad, vi ifrån crew vill med hela våra hjärtan tacka er besökare för ännu en fanstistisk upplaga av Klanglandet.</p>
+                            <p>Vi vill också rikta ett speciellt tack till våra funktionärer, artister, markägare, matvagnar, ljustekniker och arrangörer av workshops, som alla har gjort sitt absolut bästa med att skapa vad vi precis har upplevt.</p>
+                            <br />
+                            <p>Tillsammans gjorde vi något stort, en festival av kärlek och omtanke som vi aldrig glömmer.</p>
+                            <p>Ha en fortsatt fin sommar.</p>
                         </div>
                         <div>
                             <h2>Spelschema</h2>
-                            <p>
-                                Vid 21:00 båda kvällarna så byter vi plats från solscenen vid stranden till månscenen vid fabriken. Om du vill veta mer om artisterna, <a href="/festival" className='link-inline'>gå till festivalsidan</a> och klicka dig fram bland artisterna.
-                            </p>
                             <h3>Fredag</h3>
                             <p>
                                 13:00-14:30 E012 (Progressive Techno)
@@ -90,7 +65,7 @@ function Info() {
                                 03:00-05:00 Aranea (Techno)
                             </p>
                             <h2>Aktiviteter</h2>
-                            <h3>Graffiti fredag 16:00-17:00 och lördag 13:30-15:00</h3>
+                            <h3>Graffiti lördag 13:30-15:00</h3>
                             <p>
                                 Först ut att presenteras är vår egen graffitiworkshop där du får prova att måla med sprayfärg på vägg. Här i Värmland är vi lyckligt lottade med en stark och levande undergroundkultur där graffiti länge varit en självklar del.
                                 <br />
@@ -113,26 +88,6 @@ function Info() {
                                 Under lördagen finns möjligheten att följa med Tekla och Lucia på en lugn vandring genom naturen runt festivalområdet i Östanås – ett landskap känt för sin artrika biotop och sina vilda växter. Du får lära dig om örter och växter som länge använts i vardag, tradition och läkekonst, och vad de kan berätta för oss idag. Tempot är stilla, med tid att stanna, känna, dofta och ställa frågor längs vägen.
                                 <br />
                                 Under festivalen kommer du även att kunna besöka dem i sitt lilla krypin – en rofylld plats där du kan slå dig ner för en kopp örtte eller få en tarotläsning i lugn och trygghet.
-                            </p>
-                        </div>
-                        <div>
-                            <h2>Alkohol</h2>
-                            <p>
-                                Det finns ingen försäljning av alkohol på festivalen, du får ta med dig egen om du vill.
-                            </p>
-                            <h2>Förbud mot glasflaskor</h2>
-                            <p>
-                                Vi tillåter inte glasflaskor på festivalen. Häll över din dryck från glasflaskor till en annan förpackning. Tänk på våra fötter, många besökare gillar att gå barfota för en extra naturnära känsla.
-                            </p>
-                            <h2>Fimpar</h2>
-                            <p>
-                                Det finns askkoppar på området, använd dessa. På månscenen dansar vi på hö, tänk på brandrisken när du röker och dansar.
-                            </p>
-                        </div>
-                        <div>
-                            <h2>Tillgänglighet</h2>
-                            <p>
-                                Vi gör vårt bästa för att alla ska känna sig välkomna och inkluderade under festivalen. Festivalområdet är dock naturnära och delvis slitet, vilket innebär att vissa delar kan vara svårframkomliga för rullstolsburna. Vi hjälper dig mer än gärna, vänligen kontakta oss på plats eller <a href="/kontakt" className='link-inline'>i förväg</a> om du undrar något, eller om du behöver några specifika anpassningar.
                             </p>
                         </div>
                     </section>
