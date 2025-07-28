@@ -6,6 +6,7 @@ import NoMatch from './routes/NoMatch';
 import Festival from './routes/Festival';
 import Footer from './components/Footer';
 import Contact from './routes/Contact';
+import Info from './routes/Info';
 
 function App() {
 
@@ -16,7 +17,7 @@ function App() {
         <Route path="/om-oss" element={<About />} />
         <Route path="/kontakt" element={<Contact />} />
         <Route path="/festival" element={<Festival />} />
-        <Route path="/info" element={<Festival />} /> {/* !!! Temporär redirect !!! */}
+        <Route path="/info" element={<Info />} />
         <Route path="*" element={<NoMatch />} />
       </Routes>
       <Footer />
