@@ -122,6 +122,10 @@ ul li {
     left: 2em;
 }
 
+img.funding {
+    max-width: 20em;
+}
+
 @media screen and (max-width: 1024px) {
   .link {
     font-size: 1.125rem;
