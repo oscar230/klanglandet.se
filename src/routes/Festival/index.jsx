@@ -66,6 +66,7 @@ function TheFestival2024() {
                         </div>
                         <div>
                             <h2>Resa</h2>
+                            <p><b>Adress:</b> Östanås 610, 655 98 Molkom <a className='link-inline' href="https://maps.app.goo.gl/oGjL9UJhB5HeqxmV8" target="_blank" rel="noopener noreferrer">(Google Maps)</a></p>
                             <p>
                                 <ul>
                                     <li>Ca 3–4 timmar från Stockholm, Oslo eller Göteborg.</li>
