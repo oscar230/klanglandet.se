@@ -32,8 +32,8 @@ steps:
       - apk update && apk add exiftool
       - pip3 install pillow optimize-images
       - optimize-images ./ -jobs 16
-      - optimize-images ./public/images/workshops -jobs 16 -mw 500
-      - optimize-images ./public/images/lineup -jobs 16 -mw 500
+      # - optimize-images ./public/images/workshops -jobs 16 -mw 500
+      # - optimize-images ./public/images/lineup -jobs 16 -mw 500
       - exiftool -all:all= -r ./ -overwrite_original
     when:
       branch:
