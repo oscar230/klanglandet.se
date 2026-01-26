@@ -12,31 +12,74 @@ function TheFestival2024() {
                 <FadeInAnimationWrapper>
                     <section className="the-festival-page__content" >
                         <div>
-                            <h1>Festivalen</h1>
-                            <p className="subtitle">Festivalen för 2025 ägde rum 25-27 juli i Östanås, Värmland</p>
+                            <h1>Klanglandet Festival 2026</h1>
+                            <p className="subtitle">24-26 Juli i Östanås, Värmland</p>
                             <nav>
                                 <Link className="link" to={'/om-oss'}>Om oss</Link>
                                 <Link className="link" to={'/kontakt'}>Kontakt</Link>
                             </nav>
                         </div>
-                        <div>
-                            <h1>Stort tack!</h1>
-                            <p>Festivalen för 2025 är avslutad, vi ifrån crew vill med hela våra hjärtan tacka er besökare för ännu en fanstistisk upplaga av Klanglandet.</p>
-                            <p>Vi vill också rikta ett speciellt tack till våra funktionärer, artister, markägare, matvagnar, ljustekniker och arrangörer av workshops, som alla har gjort sitt absolut bästa med att skapa vad vi precis har upplevt.</p>
-                            <br />
-                            <p>Tillsammans gjorde vi något stort, en festival av kärlek och omtanke som vi aldrig glömmer.</p>
-                            <p>Ha en fortsatt fin sommar.</p>
+                        <div className='the-festival-page__content__poster'>
+                            <img src="images/klanglandet2026wide.jpg" alt="En rosa och grön affish av en blomma med texten Klanglandet 24-26 Juli 2026 Östanås, Värmland" />
                         </div>
                         <div>
-                            <p><a href="/info" className="link">Länk till artisterna som spelade</a></p>
-                        </div>
-                        <div>
+                            <h1>Välkommen till 2026!</h1>
+                            <p>Klanglandet är en intim festival där elektronisk dansmusik, natur och gemenskap möts.</p>
+                            <p>Under två dagar samlas vi mitt i den värmländska skogen för dans, kreativitet och närvaro – långt bort från vardagens brus.</p>
+                            <h2>Musik</h2>
+                            <p>Med 22 DJs presenterar vi ett brett spektrum av elektronisk dansmusik, bland annat:</p>
                             <p>
-                                Inga återköp på köpta biljetter.
+                                <ul>
+                                    <li>Psytrance</li>
+                                    <li>Techno</li>
+                                    <li>House</li>
+                                    <li>Drum & Bass</li>
+                                    <li>Hardstyle</li>
+                                    <li>UK Garage</li>
+                                </ul>
+                            </p>
+                            <h2>Mat och aktiviteter</h2>
+                            <p>Här handlar det om mer än musik. På området hittar du även:</p>
+                            <p>
+                                <ul>
+                                    <li>Konst & kreativa installationer</li>
+                                    <li>God mat (veganska alternativ finns)</li>
+                                    <li>Workshops & aktiviteter</li>
+                                    <li>Fantastisk natur</li>
+                                    <li>Badstrand vid sjön</li>
+                                    <li>Gemenskap, nya möten & skratt</li>
+                                </ul>
+                            </p>
+                            <h2>Boende</h2>
+                            <p>Möjlighet för camping med tält, husbil och husvagn finns på området. Lugnare campingyta finns för dig som vill sova ostört.</p>
+                            <p>Toaletter och enkla duschar finns på plats.</p>
+                            <h2>Tillgänglighet</h2>
+                            <p>Området är naturmark och kan vara ojämnt. Handikapptoalett finns.</p>
+                            <p>Barn under 18 år är välkomna dagtid från 10:00 till 18:00 tillsammans med vuxen.</p>
+                            <h2>Värdegrund</h2>
+                            <p>Klanglandet bygger på respekt, omtanke och ansvar:</p>
+                            <p>
+                                <ul>
+                                    <li>För varandra</li>
+                                    <li>För platsen</li>
+                                    <li>För naturen</li>
+                                </ul>
+                            </p>
+                            <p>Vi skapar festivalen tillsammans.</p>
+                            <h2>Biljetter</h2>
+                            <p>Ett begränsat antal Early Bird-biljetter släpps till reducerat pris. Därefter gäller ordinarie pris.</p>
+                            <p>Först till kvarn gäller.</p>
+                            <p><b>Observera:</b> Vi erbjuder inte återköp av biljetter. Biljetterna är inte personliga och kan överlåtas vid behov.</p>
+                            <h2>Följ oss & håll dig uppdaterad</h2>
+                            <p>För senaste information om lineup, workshops, tider och praktiska detaljer:</p>
+                            <p>
+                                <ul>
+                                    <li><a href="https://www.facebook.com/events/1369322564677421" target="_blank" rel="noopener">Facebook-eventet</a></li>
+                                    <li><a href="https://www.instagram.com/klanglandet/" target="_blank" rel="noopener">Instagram</a></li>
+                                    <li><a href="https://billetto.se/e/klanglandet-festival-2026-biljetter-1808122" target="_blank" rel="noopener">Biljetter på Billetto</a></li>
+                                </ul>
                             </p>
                         </div>
-                        <h2>Klanglandet i samarbete med Karlstads kommun</h2>
-                        <img src="/images/sponsors/karlstads-kommun/PV_Karlstad_RGB_NEG_72.png" alt="Karlstads kommun" className="funding" />
                     </section>
                 </FadeInAnimationWrapper>
                 <Curve color={'blue'} />
