@@ -4,7 +4,7 @@ import './BuyButton.css';
 function BuyButton({ children }) {
 
     function navigate() {
-        window.open('https://billetto.se/e/klanglandet-festival-2025-biljetter-1166339', '_blank');
+        window.open('https://billetto.se/e/klanglandet-festival-2026-biljetter-1808122', '_blank');
     }
 
     const stylesWhileTap = {
