@@ -33,7 +33,7 @@ function Footer() {
 
                 <BuyButton className="buy">Köp biljetter</BuyButton>
             </footer>
-            <div className="watermark"><a href="https://cecilialjungquist.github.io/min-portfolio/" target="_blank">Producerad av Cecilia Ljungquist 2024</a><br />Innehåll och drift av Klanglandet {currentYear}</div>
+            <div className="watermark"><a href="https://cecilialjungquist.github.io/min-portfolio/" target="_blank">Producerad av Cecilia Ljungquist 2024</a><br />Innehåll av Klanglandet {currentYear}</div>
         </>
     );
 }
