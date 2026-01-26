@@ -21,7 +21,7 @@ function TheFestival2024() {
                             </nav>
                         </div>
                         <div className='the-festival-page__content__poster'>
-                            <img src="images/klanglandet2026wide.jpg" alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida." />
+                            <img src="images/klanglandet2026poster_instagram.jpg" alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida." />
                         </div>
                         <div>
                             <h1>Välkommen till 2026!</h1>
@@ -91,6 +91,9 @@ function TheFestival2024() {
                                     <li><a href="/kontakt" className='link-inline'>Kontakta oss</a></li>
                                 </ul>
                             </p>
+                        </div>
+                        <div className='the-festival-page__content__poster'>
+                            <img src="images/klanglandet2026wide.jpg" alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida." />
                         </div>
                     </section>
                 </FadeInAnimationWrapper>
