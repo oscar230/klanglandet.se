@@ -75,11 +75,6 @@ button:hover,
   cursor: pointer;
 }
 
-
-a {
-  transition: color .2s;
-}
-
 a:hover {
   color: var(--yellow);
 }
@@ -87,7 +82,6 @@ a:hover {
 .link,
 .link-inline {
   color: var(--yellow);
-  /* text-decoration: underline; */
   transition: border 0.3s, color 0.3s;
   cursor: pointer;
   border-left: 1px solid var(--blue);
@@ -122,13 +116,13 @@ img {
   padding-bottom: 2rem;
 }
 
-@media screen and (max-width: 1024px) {
-  /* .button-lookalike {
-    min-width: 70%;
-    font-size: 1.3rem !important;
-    background-color: var(--bg-black);
-  } */
+ul li {
+    list-style-type: disc;
+    position: relative;
+    left: 2em;
+}
 
+@media screen and (max-width: 1024px) {
   .link {
     font-size: 1.125rem;
   }

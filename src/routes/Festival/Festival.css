@@ -78,20 +78,6 @@
     cursor: pointer;
 }
 
-.no-list-text {
-    /* text-align: center; */
-    opacity: 0.5;
-}
-
-img.funding {
-    max-width: 20em;
-}
-ul li {
-    list-style-type: disc;
-    position: relative;
-    left: 2em;
-}
-
 @media screen and (max-width: 1024px) {
 
     .the-festival-page .curve--pink {
