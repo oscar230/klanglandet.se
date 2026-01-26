@@ -25,8 +25,7 @@ function TheFestival2024() {
                         </div>
                         <div>
                             <h1>Välkommen till 2026!</h1>
-                            <p>Klanglandet är en intim festival där elektronisk dansmusik, natur och gemenskap möts.</p>
-                            <p>Under två dagar samlas vi mitt i den värmländska skogen för dans, kreativitet och närvaro – långt bort från vardagens brus.</p>
+                            <p>I sommar ses vi igen för tredje året i Östanås, strax utanför Molkom. Under två dagar samlas vi för musik, dans, gemenskap och kreativitet – mitt i naturen. För att få släppa taget om vardagen en stund och bara vara här och nu.</p>
                         </div>
                         <BuyButton>Köp biljetter</BuyButton>
                         <div>
@@ -45,7 +44,7 @@ function TheFestival2024() {
                         </div>
                         <div>
                             <h2>Mat och aktiviteter</h2>
-                            <p>Här handlar det om mer än musik. På området hittar du även:</p>
+                            <p>På området hittar du även:</p>
                             <p>
                                 <ul>
                                     <li>Konst & kreativa installationer</li>
@@ -58,20 +57,66 @@ function TheFestival2024() {
                             </p>
                         </div>
                         <div>
-                            <h2>Boende</h2>
-                            <p>Möjlighet för camping med tält, husbil och husvagn finns på området. Lugnare campingyta finns för dig som vill sova ostört.</p>
-                            <p>Toaletter och enkla duschar finns på plats.</p>
+                            <h2>Lineup</h2>
+                            <p>Artiserna släpps inom kort, håll utkik här eller på våra sociala medier.</p>
                         </div>
                         <div>
-                            <h2>Tillgänglighet</h2>
+                            <h2>Workshops</h2>
+                            <p>Våra workshops släpps inom kort, håll utkik här eller på våra sociala medier.</p>
+                        </div>
+                        <div>
+                            <h2>Resa</h2>
+                            <p>
+                                <ul>
+                                    <li>Ca 3–4 timmar från Stockholm, Oslo eller Göteborg.</li>
+                                    <li>Ca 5–6 timmar från Malmö</li>
+                                    <li>Till Karlstad:
+                                        <ul>
+                                            <li>Tåg: SJ</li>
+                                            <li>Buss: Flixbus / Bus4You</li>
+                                        </ul>
+                                    </li>
+                                    <li>Från Karlstad:
+                                        <ul>
+                                            <li>Buss 300 till Östanås (vardagar, ca 1 gång i timmen)</li>
+                                            <li>Obs: Ingen buss kvällar eller helger.</li>
+                                        </ul>
+                                    </li>
+                                    <li>Samåkning rekommenderas, håll utkik på våra sociala medier för hjälp med samåkning.</li>
+                                </ul>
+                            </p>
+                        </div>
+                        <div>
+                            <h2>Boende & Mat</h2>
+                            <p>
+                                <ul>
+                                    <li>Vanlig camping med tält på festivalområdet</li>
+                                    <li>Campingyta för husbil/husvagn finns – meddela oss gärna innan</li>
+                                    <li>Det finns en lugn campingyta för ostörd sömn</li>
+                                    <li>Toaletter finns på området, även handikappsanpassade</li>
+                                    <li>Enkla duschar samt bad i sjön</li>
+                                    <li>Ett varierat utbud av mat på plats (veganska alternativ finns). Håll koll på våra sociala medier för mer information om mat.</li>
+                                    <li>Inomhusboende:
+                                        <ul>
+                                            <li>Fyrbo B&B</li>
+                                            <li>Södra Halla B&B</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </p>
+                        </div>
+                        <div>
+                            <h2>Tillgänglighet & Ålder</h2>
                             <p>Området är naturmark och kan vara ojämnt. Handikapptoalett finns.</p>
-                            <p>Barn under 18 år är välkomna dagtid från 10:00 till 18:00 tillsammans med vuxen.</p>
+                            <p>Barn under 18 år är välkomna dagtid från 10:00 till 18:00 tillsammans med vuxet sällskap.</p>
                             <p><a href="/kontakt" className='link-inline'>Kontakta oss</a> om du har frågor.</p>
                         </div>
                         <div>
-                            <h2>Värdegrund</h2>
-                            <p>Klanglandet bygger på respekt, omtanke och ansvar; för varandra, för platsen och för naturen.</p>
-                            <p>Vi skapar festivalen tillsammans.</p>
+                            <h2>Natur & Trivsel</h2>
+                            <p>Vi vill att Klanglandet ska vara tryggt, öppet och respektfullt för alla besökare, grannar och naturen.</p>
+                            <p>Ta hand om varandra, ta hand om platsen, släng skräp rätt, prata med personal om något känns fel.</p>
+                            <p>Eldning endast på anvisade platser.</p>
+                            <p>Hundar är välkomna om de är kopplade.</p>
                         </div>
                         <div>
                             <h2>Biljetter</h2>
