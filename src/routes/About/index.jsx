@@ -30,6 +30,8 @@ function About() {
                     <img src="/images/sponsors/region-varmland/huvudlogotyp-regionvarmland-vit-300.png" alt="Region Värmland" className="funding" /> */}
                     {/* <h2>Klanglandet i samarbete med Prästgårdens Måleri</h2>
                     <img src="/images/sponsors/prastgardens-maleri.png" alt="Prästgårdens Måleri" className="funding" /> */}
+                    {/* <h2>Klanglandet i samarbete med Bolist Olsäter</h2>
+                    <img src="/images/sponsors/karlstads-kommun/bolist-olsater.png" alt="Karlstads kommun" className="funding" /> */}
                 </div>
             </FadeInAnimationWrapper>
 
