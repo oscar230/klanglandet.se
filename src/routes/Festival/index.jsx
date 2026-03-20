@@ -5,6 +5,9 @@ import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import Header from "../../components/Header";
 import BuyButton from '../../components/BuyButton';
 
+const instagramLink = 'https://www.instagram.com/klanglandet/';
+const facebookLink = 'https://www.facebook.com/events/1369322564677421';
+
 function TheFestival2024() {
     return (
         <>
@@ -41,6 +44,7 @@ function TheFestival2024() {
                                     <li>UK Garage</li>
                                 </ul>
                             </p>
+                            <p>Se hela listan med DJs på vår <a href={instagramLink} aria-label="Länk till instagram" className='link-inline'>Instagram</a> och <a href={facebookLink} aria-label="Länk till facebook" className='link-inline'>Facebook</a>.</p>
                         </div>
                         <div>
                             <h2>Mat och aktiviteter</h2>
