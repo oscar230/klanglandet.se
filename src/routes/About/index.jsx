@@ -22,6 +22,10 @@ function About() {
                     <p>Vår ambition är att fortsätta utveckla Klanglandet som en trygg, inspirerande och meningsfull mötesplats – där konst, musik och människor får ta plats på sina egna villkor.</p>
                     <p>Tillsammans skapar vi Klanglandet.</p>
                     <Link to={'/kontakt'} className="link">Kontakta oss</Link>
+
+                    <h2>Klanglandet i samarbete med Event Sweden</h2>
+                    <p>Uthyrning av tält, golv, möbler, staket och sanitet. Mer information på <a href="https://eventswed.se/" target="_blank">eventswed.se</a> eller via telefon på 070-822 02 03.</p>
+                    <img src="/images/sponsors/eventsweden.png" alt="Event Sweden" className="funding" />
                     {/* <h2>Klanglandet i samarbete med Europeiska unionen</h2>
                     <img src="/images/sponsors/eu/EN_FundedbytheEU_RGB_NEG.png" alt="Europeiska unionen" className="funding" /> */}
                     <h2>Klanglandet i samarbete med Karlstads kommun</h2>
