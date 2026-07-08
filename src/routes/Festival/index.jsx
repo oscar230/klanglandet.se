@@ -24,7 +24,7 @@ function TheFestival2024() {
                             </nav>
                         </div>
                         <div className='the-festival-page__content__poster'>
-                            <img src="images/klanglandet2026poster_instagram.jpg" alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida." />
+                            <img src="images/poster.jpg" alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida." />
                         </div>
                         <div>
                             <h1>Välkommen till 2026!</h1>
@@ -33,18 +33,10 @@ function TheFestival2024() {
                         <BuyButton>Köp biljetter</BuyButton>
                         <div>
                             <h2>Musik</h2>
-                            <p>Med 22 DJs presenterar vi ett brett spektrum av elektronisk dansmusik, bland annat:</p>
-                            <p>
-                                <ul>
-                                    <li>Psytrance</li>
-                                    <li>Techno</li>
-                                    <li>House</li>
-                                    <li>Drum & Bass</li>
-                                    <li>Hardstyle</li>
-                                    <li>UK Garage</li>
-                                </ul>
-                            </p>
-                            <p>Se hela listan med DJs på vår <a href={instagramLink} aria-label="Länk till instagram" className='link-inline'>Instagram</a> och <a href={facebookLink} aria-label="Länk till facebook" className='link-inline'>Facebook</a>.</p>
+                            <p>Läs mer om artisterna på <a href={instagramLink} aria-label="Länk till instagram" className='link-inline'>Instagram</a> eller <a href={facebookLink} aria-label="Länk till facebook" className='link-inline'>Facebook</a>.</p>
+                            <div className='the-festival-page__content__poster'>
+                                <img src="images/lineup.png" alt="En informativ affish med namnen på artister som kommer till årets festival." />
+                            </div>
                         </div>
                         <div>
                             <h2>Mat och aktiviteter</h2>
@@ -143,7 +135,7 @@ function TheFestival2024() {
                             </p>
                         </div>
                         <div className='the-festival-page__content__poster'>
-                            <img src="images/klanglandet2026wide.jpg" alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida." />
+                            <img src="images/wide.jpg" alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida." />
                         </div>
                     </section>
                 </FadeInAnimationWrapper>
