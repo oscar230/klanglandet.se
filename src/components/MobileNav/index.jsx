@@ -22,6 +22,7 @@ function MobileNav({ toggle }) {
                 className="mobile-nav"
             >
                 <Link to={'/festival'} onClick={toggle} className={location.pathname === '/festival' ? 'active' : ''}>Festivalen</Link>
+                <Link to={'/konstbrigaden'} onClick={toggle} className={location.pathname === '/konstbrigaden' ? 'active' : ''}>Konstbrigaden</Link>
                 <Link to={'/om-oss'} onClick={toggle} className={location.pathname === '/om-oss' ? 'active' : ''}>Om oss</Link>
             </motion.nav>
             <BuyButton>Köp biljetter</BuyButton>

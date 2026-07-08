@@ -23,6 +23,7 @@ function Landing() {
                     </figure>
                     <nav className="landing-page__nav">
                         <Link to={'/festival'} className="landing-page__link">Festival</Link>
+                        <Link to={'/konstbrigaden'} className="landing-page__link">Konstbrigaden</Link>
                         <Link to={'/om-oss'} className="landing-page__link">Om oss</Link>
                         {
                             useIsDesktop() ?

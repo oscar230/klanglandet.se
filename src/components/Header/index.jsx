@@ -31,6 +31,7 @@ function Header() {
                         useIsDesktop() && (
                             <nav className="header__nav">
                                 <NavLink to={'/festival'}>Festivalen</NavLink>
+                                <NavLink to={'/konstbrigaden'}>Konstbrigaden</NavLink>
                                 <NavLink to={'/om-oss'}>Om oss</NavLink>
                             </nav>
                         )
