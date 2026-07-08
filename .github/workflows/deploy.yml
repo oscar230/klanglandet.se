@@ -169,5 +169,5 @@ jobs:
             "${{ secrets.DISCORD_WEBHOOK_URL }}" \
             -H "Content-Type: application/json" \
             -d "{
-              \"content\": \"${{ steps.status.outputs.emoji }} Repository \`[${{ github.event.repository.name }}/${{ github.ref_name }}]\` triggered by event \`[PUSH]\` for build.\n    - Commit [[\`${{ github.sha }}\`](${{ github.event.head_commit.url }})]\n    - Author \`[${{ github.actor }} / ${{ github.event.head_commit.author.email }}]\`\n    - Message: ${{ github.event.head_commit.message }}\n    - GitHub Actions run [[#${{ github.run_number }}](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})] reported \`[${{ steps.status.outputs.label }}]\`\"
+              \"content\": \"${{ steps.status.outputs.emoji }} Repository \`[${{ github.event.repository.name }}/${{ github.ref_name }}]\` triggered by event \`[PUSH]\` for build.\n    - Commit [[\`${{ github.sha }}\`](${{ github.event.head_commit.url }})]\n    - Author \`[${{ github.actor }} / ${{ github.event.head_commit.author.email }}]\`\n    - GitHub Actions run [[#${{ github.run_number }}](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})] reported \`[${{ steps.status.outputs.label }}]\`\"
             }"
