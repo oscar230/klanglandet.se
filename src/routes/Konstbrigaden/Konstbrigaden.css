@@ -1,28 +1,19 @@
-/* Root color override */
-:root {
-  --bg-black: #ffffff !important;
-  --font-white: #000000 !important;
-  --yellow: #D29B77 !important;
-  --green: #000000 !important;
-  --blue: #000000 !important;
-  --pink: #000000 !important;
-}
-
-.the-festival-page {
+.konstbrigaden-page {
     position: relative;
+    --bg-black: #ffffff;
+    --font-white: #000000;
+    --yellow: #D29B77;
+    --green: #000000;
+    --blue: #000000;
+    --pink: #000000;
+    background-color: var(--bg-black);
 }
-.the-festival-page h1 {
-    text-align: center;
-}
-/* .the-festival-page__time-and-place {
-    margin: 0;
-    font-size: 1rem;
-    color: var(--pink);
-    text-align: center;
-    padding-bottom: 2rem;
-} */
 
-.the-festival-page__content {
+.konstbrigaden-page h1 {
+    text-align: center;
+}
+
+.konstbrigaden-page__content {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -31,12 +22,12 @@
     margin-top: 4rem;
 }
 
-.the-festival-page__content div {
+.konstbrigaden-page__content div {
     width: 50vw;
     max-width: 40rem;
 }
 
-.the-festival-page__content nav{
+.konstbrigaden-page__content nav{
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
@@ -44,15 +35,15 @@
     justify-content: center;
 }
 
-.the-festival-page__content h2 {
+.konstbrigaden-page__content h2 {
     margin-bottom: 1rem;
 }
 
-.the-festival-page__content p {
+.konstbrigaden-page__content p {
     margin: 1rem 0;
 }
 
-.the-festival-page .curve--blue {
+.konstbrigaden-page .curve--blue {
     position: absolute;
     transform: rotateX(180deg);
     top: -1rem;
@@ -62,7 +53,7 @@
     height: auto;
 }
 
-.the-festival-page .curve--pink {
+.konstbrigaden-page .curve--pink {
     position: absolute;
     right: -1rem;
     bottom: 0;
@@ -71,20 +62,20 @@
     z-index: -1;
 }
 
-.the-festival-page__btn-container {
+.konstbrigaden-page__btn-container {
     display: flex;
     flex-direction: column;
     align-items: center;
     margin: 2rem 0;
 }
 
-.the-festival-page__content__poster {
+.konstbrigaden-page__content__poster {
     height: auto;
     width: 50vw;
     max-width: 40rem;
 }
 
-.the-festival-page__content__logo {
+.konstbrigaden-page__content__logo {
     display: block;
     margin: auto;
     height: auto;
@@ -93,22 +84,22 @@
     transform: scale(1.25);
 }
 
-.the-festival-page__content__poster__clickable img {
+.konstbrigaden-page__content__poster__clickable img {
     cursor: pointer;
 }
 
 @media screen and (max-width: 1024px) {
 
-    .the-festival-page .curve--pink {
+    .konstbrigaden-page .curve--pink {
         height: auto;
         max-width: 100%;
     }
 
-    .the-festival-page .curve--blue {
+    .konstbrigaden-page .curve--blue {
         max-width: 65%;
     }
 
-    .the-festival-page__content {
+    .konstbrigaden-page__content {
         padding-bottom: 10rem;
     }
 
@@ -118,7 +109,7 @@
         margin-bottom: 2rem;
     }
 
-    .the-festival-page__content__poster {
+    .konstbrigaden-page__content__poster {
         height: auto;
         width: 90vw;
     }

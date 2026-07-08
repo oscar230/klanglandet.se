@@ -6,12 +6,12 @@ import Header from "../../components/Header";
 function Konstbrigaden() {
     return (
         <>
-            <div className="the-festival-page">
+            <div className="konstbrigaden-page">
                 <Header />
                 <FadeInAnimationWrapper>
-                    <section className="the-festival-page__content" >
+                    <section className="konstbrigaden-page__content" >
                         <div>
-                            <img className='the-festival-page__content__logo' src="images/konstbrigaden/logo.svg" alt="Konstbrigadens abstrakta logotyp utan text" width='5px' />
+                            <img className='konstbrigaden-page__content__logo' src="images/konstbrigaden/logo.svg" alt="Konstbrigadens abstrakta logotyp utan text" width='5px' />
                             <h1>KONSTBRIGADEN</h1>
                             <p className="subtitle">Konstbrigaden är ett konstnärskollektiv inom Klanglandets kulturförening som
 arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
@@ -22,7 +22,7 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
                             <p>Fri entré 11:00-16:00</p>
                             <p>Adress: Östanås 610, 655 98 Molkom <a href='https://maps.app.goo.gl/PMfaNqd94QF1vhwS9' aria-label="Länk till Google Maps" className='link-inline'>(Google Maps)</a></p>
                         </div>
-                        <div className='the-festival-page__content__poster'>
+                        <div className='konstbrigaden-page__content__poster'>
                             <img src="images/konstbrigaden/poster.jpg" alt="" />
                         </div>
                         <div>
@@ -52,7 +52,7 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
                             <h2>Om Konstbrigaden</h2>
                             <p>Konstbrigaden är ett konstnärskollektiv grundat 2026 och kureras av Alice Ekelöf och Olof Kolthoff Guldbrandsson inom Klanglandets kulturförening</p>
                         </div>
-                        <div className='the-festival-page__content__poster'>
+                        <div className='konstbrigaden-page__content__poster'>
                             <img src="images/konstbrigaden/alice-olof.jpg" alt="" />
                         </div>
                         <div>
