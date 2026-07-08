@@ -62,7 +62,6 @@ jobs:
 
   # ── Only runs on push (not cron), after both audit and compress ─────────────
   build-and-push:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs:
       - compress-and-remove-exif
       - npm-audit
@@ -73,6 +72,7 @@ jobs:
     # npm-audit actually ran but failed.
     if: |
       github.event_name == 'push' &&
+      github.ref == 'refs/heads/main' &&
       (needs.compress-and-remove-exif.result == 'success') &&
       (needs.npm-audit.result == 'success' || needs.npm-audit.result == 'skipped')
     runs-on: ubuntu-latest
