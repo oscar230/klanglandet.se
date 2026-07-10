@@ -23,7 +23,7 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
                             <p>Adress: Östanås 610, 655 98 Molkom <a href='https://maps.app.goo.gl/PMfaNqd94QF1vhwS9' aria-label="Länk till Google Maps" className='link-inline'>(Google Maps)</a></p>
                         </div>
                         <div className='konstbrigaden-page__content__poster'>
-                            <img src="images/konstbrigaden/poster.jpg" alt="" />
+                            <img src="images/konstbrigaden/poster.png" alt="" />
                         </div>
                         <div>
                             <h2>TAG. TIER. TAKEOVER.</h2>
