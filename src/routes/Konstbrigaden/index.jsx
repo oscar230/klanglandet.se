@@ -28,7 +28,7 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
                         <div>
                             <h2>TAG. TIER. TAKEOVER.</h2>
                             <p>Konstnärer: Cookin Crystlz, Ester Aurora, Foting, H. Thåg, Pernie Paints</p>
-                            <p>DJs: Joel Nordström, Digge Shim</p>
+                            <p>DJ: Joel Nordström</p>
                         </div>
                         <div>
                             <h3>TAG.</h3>
