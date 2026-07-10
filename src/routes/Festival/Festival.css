@@ -104,6 +104,10 @@
         margin-bottom: 2rem;
     }
 
+    .the-festival-page__content div {
+        width: 90vw;
+    }
+
     .the-festival-page__content__poster {
         height: auto;
         width: 90vw;

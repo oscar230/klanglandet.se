@@ -109,6 +109,10 @@
         margin-bottom: 2rem;
     }
 
+    .konstbrigaden-page__content div {
+        width: 90vw;
+    }
+
     .konstbrigaden-page__content__poster {
         height: auto;
         width: 90vw;
