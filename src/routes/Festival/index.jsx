@@ -79,7 +79,7 @@ function TheFestival2024() {
                                             <li>Obs: Ingen buss kvällar eller helger.</li>
                                         </ul>
                                     </li>
-                                    <li>Samåkning rekommenderas, håll utkik på våra sociala medier för hjälp med samåkning.</li>
+                                    <li>Samåkning rekommenderas, håll utkik på våra sociala medier där du hittar en grupp för samåkning.</li>
                                 </ul>
                             </p>
                         </div>
