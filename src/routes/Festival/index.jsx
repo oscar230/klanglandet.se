@@ -69,7 +69,7 @@ function TheFestival2024() {
                                     <li>Direkt till Östanås med bil:
                                         <ul>
                                             <li>Ca 3–4 timmar från Stockholm, Oslo eller Göteborg.</li>
-                                            <li>6 timmar från Malmö</li>
+                                            <li>6 timmar från Malmö.</li>
                                             <li>Det finns gratis parkering på festivalområdet.</li>
                                         </ul>
                                     </li>
