@@ -95,7 +95,7 @@ function TheFestival2024() {
                             <p>
                                 <ul>
                                     <li>Vanlig camping med tält på festivalområdet</li>
-                                    <li>Campingyta för husbil/husvagn finns – meddela oss gärna innan</li>
+                                    <li>Campingyta för husbil/husvagn finns – <a href="/kontakt" className='link-inline'>kontakta oss</a> innan ankomst</li>
                                     <li>Det finns en lugn campingyta för ostörd sömn</li>
                                     <li>Toaletter finns på området, även handikappsanpassade</li>
                                     <li>Enkla duschar samt bad i sjön</li>
