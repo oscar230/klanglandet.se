@@ -63,20 +63,27 @@ function TheFestival2024() {
                         <div>
                             <h2>Resa</h2>
                             <p><b>Adress:</b> Östanås 610, 655 98 Molkom <a className='link-inline' href="https://maps.app.goo.gl/oGjL9UJhB5HeqxmV8" target="_blank" rel="noopener noreferrer">(Google Maps)</a></p>
+                            <p><b>Obs</b>: Om du söker på "Östanås" i Google Maps ger detta <b>fel plats</b>! Denna plats ligger 45 minuter från festivalen, använd istället hela adressen ovan eller vår länk till Google Maps.</p>
                             <p>
                                 <ul>
-                                    <li>Ca 3–4 timmar från Stockholm, Oslo eller Göteborg.</li>
-                                    <li>Ca 5–6 timmar från Malmö</li>
-                                    <li>Till Karlstad:
+                                    <li>Direkt till Östanås med bil:
                                         <ul>
-                                            <li>Tåg: SJ</li>
-                                            <li>Buss: Flixbus / Bus4You</li>
+                                            <li>Ca 3–4 timmar från Stockholm, Oslo eller Göteborg.</li>
+                                            <li>6 timmar från Malmö</li>
+                                            <li>Det finns gratis parkering på festivalområdet.</li>
                                         </ul>
                                     </li>
-                                    <li>Från Karlstad:
+                                    <li>Byte i Karlstad:
                                         <ul>
-                                            <li>Buss 300 till Östanås (vardagar, ca 1 gång i timmen)</li>
-                                            <li>Obs: Ingen buss kvällar eller helger.</li>
+                                            <li>Tåg till <a className='link-inline' href="https://www.jernhusen.se/hitta-din-station/karlstad-centralstation/" target="_blank" rel="noopener noreferrer">Karlstads Centralstation</a>.</li>
+                                            <li>Buss till <a className='link-inline' href="https://www.varmlandstrafik.se/varmlandstrafik/kundservice/kontakta-oss/karlstad-busstation" target="_blank" rel="noopener noreferrer">Karlstad busstation</a>, med exempelvis långfärdsbuss Flixbus och Bus4You.</li>
+                                        </ul>
+                                    </li>
+                                    <li>Från Karlstad till Östanås:
+                                        <ul>
+                                            <li>Buss 300 till Östanås (vardagar, ca 1 gång i timmen) med <a className='link-inline' href="https://www.varmlandstrafik.se/varmlandstrafik" target="_blank" rel="noopener noreferrer">Värmlandstrafik</a>, så här <a className='link-inline' href="https://www.varmlandstrafik.se/varmlandstrafik/biljetter/sa-koper-du-din-biljett" target="_blank" rel="noopener noreferrer">köper du din biljett</a>.</li>
+                                            <li>Hållplatsen heter <i>Östanås, Molkom</i> och ligger precis bredvid festivalen, du kan gå genom skogen på en grusväg. Se dig för när du går över vägen ifall du anländer på hållplatsen i läge B.</li>
+                                            <li><b>Obs</b>: Inga avgångar med buss på kvällar eller helger.</li>
                                         </ul>
                                     </li>
                                     <li>Samåkning rekommenderas, håll utkik på våra sociala medier där du hittar en grupp för samåkning.</li>
