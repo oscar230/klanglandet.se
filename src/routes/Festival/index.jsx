@@ -68,25 +68,25 @@ function TheFestival2024() {
                                 <ul>
                                     <li>Direkt till Östanås med bil:
                                         <ul>
-                                            <li>Ca 3–4 timmar från Stockholm, Oslo eller Göteborg.</li>
-                                            <li>6 timmar från Malmö.</li>
-                                            <li>Det finns gratis parkering på festivalområdet.</li>
+                                            <li>Ca 3–4 timmar från Stockholm, Oslo eller Göteborg</li>
+                                            <li>6 timmar från Malmö</li>
+                                            <li>Det finns gratis parkering på festivalområdet</li>
                                         </ul>
                                     </li>
                                     <li>Byte i Karlstad:
                                         <ul>
-                                            <li>Tåg till <a className='link-inline' href="https://www.jernhusen.se/hitta-din-station/karlstad-centralstation/" target="_blank" rel="noopener noreferrer">Karlstads Centralstation</a>.</li>
-                                            <li>Buss till <a className='link-inline' href="https://www.varmlandstrafik.se/varmlandstrafik/kundservice/kontakta-oss/karlstad-busstation" target="_blank" rel="noopener noreferrer">Karlstad busstation</a>, med exempelvis långfärdsbuss Flixbus och Bus4You.</li>
+                                            <li>Tåg till <a className='link-inline' href="https://www.jernhusen.se/hitta-din-station/karlstad-centralstation/" target="_blank" rel="noopener noreferrer">Karlstads Centralstation</a></li>
+                                            <li>Buss till <a className='link-inline' href="https://www.varmlandstrafik.se/varmlandstrafik/kundservice/kontakta-oss/karlstad-busstation" target="_blank" rel="noopener noreferrer">Karlstad busstation</a>, med exempelvis långfärdsbuss Flixbus och Bus4You</li>
                                         </ul>
                                     </li>
                                     <li>Från Karlstad till Östanås:
                                         <ul>
-                                            <li>Buss 300 till Östanås (vardagar, ca 1 gång i timmen) med <a className='link-inline' href="https://www.varmlandstrafik.se/varmlandstrafik" target="_blank" rel="noopener noreferrer">Värmlandstrafik</a>, så här <a className='link-inline' href="https://www.varmlandstrafik.se/varmlandstrafik/biljetter/sa-koper-du-din-biljett" target="_blank" rel="noopener noreferrer">köper du din biljett</a>.</li>
-                                            <li>Hållplatsen heter <i>Östanås, Molkom</i> och ligger precis bredvid festivalen, du kan gå genom skogen på en grusväg. Se dig för när du går över vägen ifall du anländer på hållplatsen i läge B.</li>
-                                            <li><b>Obs</b>: Inga avgångar med buss på kvällar eller helger.</li>
+                                            <li>Buss 300 till Östanås (vardagar, ca 1 gång i timmen) med <a className='link-inline' href="https://www.varmlandstrafik.se/varmlandstrafik" target="_blank" rel="noopener noreferrer">Värmlandstrafik</a>, så här <a className='link-inline' href="https://www.varmlandstrafik.se/varmlandstrafik/biljetter/sa-koper-du-din-biljett" target="_blank" rel="noopener noreferrer">köper du din biljett</a></li>
+                                            <li>Hållplatsen heter <i>Östanås, Molkom</i> och ligger precis bredvid festivalen, du kan gå genom skogen på en grusväg. Se dig för när du går över vägen ifall du anländer på hållplatsen i läge B</li>
+                                            <li><b>Obs</b>: Inga avgångar med buss på kvällar eller helger</li>
                                         </ul>
                                     </li>
-                                    <li>Samåkning rekommenderas, håll utkik på våra sociala medier där du hittar en grupp för samåkning.</li>
+                                    <li>Samåkning rekommenderas, håll utkik på våra sociala medier där du hittar en grupp för samåkning</li>
                                 </ul>
                             </p>
                         </div>
@@ -99,7 +99,7 @@ function TheFestival2024() {
                                     <li>Det finns en lugn campingyta för ostörd sömn</li>
                                     <li>Toaletter finns på området, även handikappsanpassade</li>
                                     <li>Enkla duschar samt bad i sjön</li>
-                                    <li>Ett varierat utbud av mat på plats (veganska alternativ finns). Håll koll på våra sociala medier för mer information om mat.</li>
+                                    <li>Ett varierat utbud av mat på plats (veganska alternativ finns). Håll koll på våra sociala medier för mer information om mat</li>
                                     <li>Inomhusboende:
                                         <ul>
                                             <li>Fyrbo B&B</li>
