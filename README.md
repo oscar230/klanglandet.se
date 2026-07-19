@@ -14,12 +14,6 @@ Update and removed unused packages
 $ npx --yes npm-check --update-all
 ```
 
-## React + Vite template
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-Currently, two official plugins are available:
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
 
 ## Legal
 * Logotypes
@@ -28,4 +22,20 @@ Currently, two official plugins are available:
     * [Region Värmland](https://www.regionvarmland.se/regionvarmland/om-regionen/grafisk-manual/logotyp)
 * Fonts
     * [Poiret One](https://fonts.google.com/specimen/Poiret+One)
+    ```
+    Copyright (c) 2011, Denis Masharov (denis.masharov@gmail.com)
+    This Font Software is licensed under the SIL Open Font License, Version 1.1 . This license is copied below, and is also available with a FAQ at: https://openfontlicense.org
+    SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+    ```
     * [Poppins](https://fonts.google.com/specimen/Poppins)
+    ```
+    Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+    This Font Software is licensed under the SIL Open Font License, Version 1.1 . This license is copied below, and is also available with a FAQ at: https://openfontlicense.org
+    SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+    ```
+    * [Zen Dots](https://fonts.google.com/specimen/Zen+Dots)
+    ```
+    Copyright 2021 The Dots Project Authors (https://github.com/googlefonts/zen-dots)
+    This Font Software is licensed under the SIL Open Font License, Version 1.1 . This license is copied below, and is also available with a FAQ at: https://openfontlicense.org
+    SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+    ```
