@@ -17,7 +17,7 @@ function Konstbrigaden() {
 arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
                         </div>
                         <div>
-                            <h2>Kommande grupputställning Juli 25, Östanås Värmland</h2>
+                            <h2>Grupputställning Juli 25, Östanås Värmland</h2>
                             <p><b>TAG. TIER. TAKEOVER.</b></p>
                             <p>Fri entré 11:00-16:00</p>
                             <p>Adress: Östanås 610, 655 98 Molkom <a href='https://maps.app.goo.gl/PMfaNqd94QF1vhwS9' aria-label="Länk till Google Maps" className='link-inline'>(Google Maps)</a></p>
