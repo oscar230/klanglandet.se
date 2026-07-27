@@ -16,21 +16,20 @@ function TheFestival2024() {
                 <FadeInAnimationWrapper>
                     <section className="the-festival-page__content" >
                         <div>
-                            <h1>Klanglandet Festival 2026</h1>
-                            <p className="subtitle">24-26 Juli i Östanås, Värmland</p>
+                            <h1>Klanglandet Festival</h1>
                             <nav>
                                 <Link className="link" to={'/om-oss'}>Om oss</Link>
                                 <Link className="link" to={'/kontakt'}>Kontakt</Link>
                             </nav>
                         </div>
-                        <div className='the-festival-page__content__poster'>
-                            <img src="images/poster.jpg" alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida." />
-                        </div>
                         <div>
                             <h1>Tack!</h1>
-                            <p>Tack för att ni besökte oss i Östanås i år, vår tredje upplaga av Klanglandet festival. Om du vill engagera dig i vår ideella förening och hjälpa till att skapa nästa års upplaga av festivalen, hör gärna av dig till oss.<br />Mail: <a href="mailto:hej@klanglandet.se" className="link-inline">hej@klanglandet.se</a></p>
+                            <p>Tack för att ni besökte oss i Östanås i år, vår tredje upplaga av Klanglandet festival. Om du vill engagera dig i vår ideella förening och skapa nästa års upplaga av festivalen, hör gärna av dig till oss.<br />Mail: <a href="mailto:hej@klanglandet.se" className="link-inline">hej@klanglandet.se</a></p>
                             <p>Ha en fortsatt fin sommar.</p>
                             <p>Mvh Klanglandet crew.</p>
+                        </div>
+                        <div className='the-festival-page__content__poster'>
+                            <img src="images/wide.jpg" alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida." />
                         </div>
                     </section>
                 </FadeInAnimationWrapper>
