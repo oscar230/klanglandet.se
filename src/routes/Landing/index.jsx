@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import './Landing.css';
 import Curve from "../../components/Curve";
 import BuyButton from "../../components/BuyButton";

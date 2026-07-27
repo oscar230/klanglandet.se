@@ -1,5 +1,5 @@
 import './Konstbrigaden.css';
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import Header from "../../components/Header";
 

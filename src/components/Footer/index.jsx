@@ -1,4 +1,4 @@
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router";
 import BuyButton from "../BuyButton";
 import './Footer.css';
 import { useEffect } from "react";

@@ -1,5 +1,5 @@
 import './Festival.css';
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import Curve from "../../components/Curve";
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import Header from "../../components/Header";

@@ -2,7 +2,7 @@ import Curve from "../../components/Curve";
 import Header from "../../components/Header";
 import './About.css';
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 function About() {
 

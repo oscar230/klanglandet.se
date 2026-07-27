@@ -1,4 +1,4 @@
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router";
 import BuyButton from "../BuyButton";
 import './Header.css'
 import { useState } from "react";
