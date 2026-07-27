@@ -4,7 +4,6 @@ import Curve from "../../components/Curve";
 import FadeInAnimationWrapper from "../../components/FadeInAnimationWrapper";
 import Header from "../../components/Header";
 import BuyButton from '../../components/BuyButton';
-import SocialMedia from "../../components/SocialMedia";
 
 const instagramLink = 'https://www.instagram.com/klanglandet/';
 const facebookLink = 'https://www.facebook.com/events/1369322564677421';
@@ -29,10 +28,7 @@ function TheFestival2024() {
                         </div>
                         <div>
                             <h1>Tack!</h1>
-                            <p>Tack för att ni besökte oss i Östanås i år, vår tredje upplaga av Klanglandet festival.</p>
-                            <p>Om du vill engagera dig i vår ideella förening hör gärna av dig till oss.</p>
-                            <p><br />Mail: <a href="mailto:hej@klanglandet.se" className="link-inline">hej@klanglandet.se</a></p>
-                            <SocialMedia />
+                            <p>Tack för att ni besökte oss i Östanås i år, vår tredje upplaga av Klanglandet festival. Om du vill engagera dig i vår ideella förening och hjälpa till att skapa nästa års upplaga av festivalen, hör gärna av dig till oss.<br />Mail: <a href="mailto:hej@klanglandet.se" className="link-inline">hej@klanglandet.se</a></p>
                             <p>Ha en fortsatt fin sommar.</p>
                             <p>Mvh Klanglandet crew.</p>
                         </div>
