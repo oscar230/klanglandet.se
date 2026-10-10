@@ -1,0 +1,145 @@
+@import '/fonts/PoiretOne/stylesheet.css';
+@import '/fonts/Poppins/stylesheet.css';
+@import '/fonts/ZenDots/stylesheet.css';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  color: var(--font-white);
+}
+
+:root {
+  --bg-black: #212121;
+  --font-white: #FFFEF5;
+
+  --yellow: #F7EBAE;
+  --green: #B0BA91;
+  --blue: #839C8F;
+  --pink: #E8A682;
+
+  --font-heading: 'Poiret One';
+  --font-main: 'Poppins';
+  --font-konstbrigaden: 'Zen Dots';
+
+  --border-radius: 3rem;
+}
+
+body {
+  background-color: var(--bg-black);
+  min-height: 100vh;
+  width: 100%;
+
+  font-family: var(--font-main);
+}
+
+#root {
+  padding: 1rem;
+}
+
+h1,
+h2 {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 170%;
+  max-width: 40rem;
+}
+
+button,
+.button-lookalike {
+  appearance: none;
+  border: 1px solid var(--yellow);
+  background-color: transparent;
+  padding: .5rem 3.5rem;
+  border-radius: var(--border-radius);
+  font-family: var(--font-main);
+  text-transform: uppercase;
+  font-size: 1rem;
+  text-align: center;
+
+  transition: background-color .4s, color .3s;
+}
+
+button:hover,
+.button-lookalike:hover {
+  background-color: var(--yellow);
+  color: var(--bg-black);
+  cursor: pointer;
+}
+
+a:hover {
+  color: var(--yellow);
+}
+
+.link,
+.link-inline {
+  color: var(--yellow);
+  transition: border 0.3s, color 0.3s;
+  cursor: pointer;
+  border-left: 1px solid var(--blue);
+  border-right: 1px solid var(--blue);
+  padding: 0 .5rem;
+}
+
+.link-inline {
+  text-decoration: underline;
+  border: none;
+  transition: none;
+  padding: 0;
+}
+
+.link:hover,
+.link-inline:hover {
+  color: var(--pink);
+  border-left: 1px solid transparent;
+  border-right: 1px solid transparent;
+}
+
+/* Footer.css previously carried this unscoped override, which (being a plain
+   global import) applied to every .link on the site, not just the footer's.
+   Kept global here to preserve that existing visual behavior. */
+.link {
+  border: none !important;
+}
+
+img {
+  width: 100%;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--pink);
+  text-align: center;
+  padding-bottom: 2rem;
+}
+
+ul li {
+    list-style-type: disc;
+    position: relative;
+    left: 2em;
+}
+
+img.funding {
+    max-width: 20em;
+}
+
+@media screen and (max-width: 1024px) {
+  .link {
+    font-size: 1.125rem;
+  }
+
+  #root {
+    overflow-x: hidden;
+  }
+}
