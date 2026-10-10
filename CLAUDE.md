@@ -6,7 +6,8 @@ This is a small, static marketing/festival site for Klanglandet. There is no bac
 
 - **SvelteKit** (Svelte 5, runes mode: `$props`, `$state`, `{@render ...}`) + **`@sveltejs/adapter-static`**.
 - Every route is fully prerendered (`export const prerender = true` in the root `src/routes/+layout.js`) — the production build is 100% static HTML/CSS/JS, no Node server at runtime.
-- Built in a multi-stage `Dockerfile`: `node` builds `npm run build` into `build/`, then `ghcr.io/static-web-server/static-web-server:2` serves that output. Keep it this way — don't introduce a Node runtime server (e.g. SvelteKit's `adapter-node`) unless the site gains server-side behavior that actually needs it (forms, auth, personalization, etc.).
+- Production hosting is **AWS S3 (static website hosting) behind CloudFront** — see "Deployment / infrastructure" below for the full picture. There's no server to run in production at all, not even a container. Keep it that way — don't introduce a Node runtime server (e.g. SvelteKit's `adapter-node`) unless the site gains server-side behavior that actually needs it (forms, auth, personalization, etc.), and if that ever happens the hosting model changes too, not just the adapter.
+- The `Dockerfile` is **local-testing tooling only** — it's not built or deployed anywhere in CI. `npm run build` into `build/`, served by `ghcr.io/static-web-server/static-web-server:2` configured the same way S3 + CloudFront behave (directory → `index.html`, 404.html error document with a real 404 status), so you can sanity-check routing/404 behavior locally without needing real AWS resources. See the README's "Test the production build locally" section.
 
 ## Conventions
 
@@ -31,6 +32,31 @@ Every image that's actually rendered on a page (not a dead/unused asset — see 
 - Add a `sizes` attribute (e.g. `sizes="(max-width: 1024px) 90vw, min(50vw, 40rem)"`) when an image's rendered width is genuinely viewport-proportional (check the CSS — look for `vw`/`%` widths that actually change across the mobile breakpoint). That makes enhanced-img generate a real multi-width responsive `srcset` instead of just a 1x/2x pair. Don't add `sizes` to small/fixed-size images (logo, decorative shapes, sponsor logos) — it's not worth the extra generated variants.
 - SVGs (`logo.svg`) and anything in `static/` are already an optimal web format or deliberately unprocessed — don't route them through `enhanced:img`.
 - The GitHub Actions workflow's `optimize-images`/`exiftool` step (`.github/workflows/deploy.yml`) only runs against `static/` now, not `src/lib/images`. Running that blunt lossy compressor against the enhanced-img sources would double-compress them (and defeat "keep the original") for no benefit, since the Vite build pipeline already compresses/reformats properly from the pristine original.
+
+## Deployment / infrastructure
+
+Production is **AWS S3 + CloudFront**, deployed from `.github/workflows/deploy.yml`'s `build-and-deploy` job on every push to `main` (after `npm-audit` and `compress-and-remove-exif` pass):
+
+1. `npm run build` produces `build/` (same output as local).
+2. The workflow assumes an AWS IAM role via **GitHub OIDC** (`aws-actions/configure-aws-credentials`, `permissions: id-token: write`) — there are no long-lived AWS access keys stored as GitHub secrets, by design. Don't add any; if a step needs AWS access, extend the existing role's permissions instead.
+3. Two `aws s3 sync --delete` passes upload `build/` to the bucket with different `Cache-Control` headers, split by `--include`/`--exclude` on `_app/immutable/*`:
+   - `_app/immutable/*` (content-hashed JS/CSS/image assets) → `public,max-age=31536000,immutable` — safe to cache forever since the filename changes whenever the content does.
+   - everything else (HTML pages, fonts, favicons, non-hashed images) → `public,max-age=0,must-revalidate` — these can change without a filename change, so the browser/CDN must revalidate.
+4. `aws cloudfront create-invalidation --paths "/*"` clears the CDN cache so the new deploy is visible immediately rather than waiting out the old `max-age`.
+
+**Required GitHub repo (or `production` environment) variables** — plain *Variables*, not secrets; none of these are sensitive on their own, the actual access control is the IAM role's trust policy:
+- `AWS_REGION`
+- `AWS_S3_BUCKET`
+- `AWS_CLOUDFRONT_DISTRIBUTION_ID`
+- `AWS_DEPLOY_ROLE_ARN`
+
+**AWS-side setup** (one-time, done by a human with AWS console/CLI access — not something to automate from inside this repo):
+- An S3 bucket with **static website hosting** enabled, index document `index.html`, error document `404.html`. Website hosting (not the plain REST/OAC origin pattern) is the deliberate choice here specifically because it natively resolves `/om-oss/` → `/om-oss/index.html` and serves `404.html` with an actual 404 status for unmatched keys — this site's output is a plain directory-of-`index.html`-per-route tree (`trailingSlash = 'always'` in `src/routes/+layout.js`), so this needs zero extra CloudFront Functions/Lambda@Edge to work correctly. The trade-off (website endpoints don't support OAC/SigV4, so the bucket's website endpoint is reachable directly, not just via CloudFront) is acceptable because this is public marketing content with no access control requirements anyway.
+- A CloudFront distribution with a **custom origin** pointing at that bucket's *website endpoint* (`<bucket>.s3-website-<region>.amazonaws.com`), origin protocol policy HTTP-only (S3 website endpoints don't support HTTPS — CloudFront still serves HTTPS to visitors; only the CloudFront→S3 hop is HTTP, which is the standard documented pattern for this setup).
+- An IAM OIDC identity provider for `token.actions.githubusercontent.com` (if the AWS account doesn't already have one) and a role trusted by it, scoped to this repo (and ideally the `main` branch / `production` environment) via the trust policy's `token.actions.githubusercontent.com:sub` condition. Permissions: `s3:PutObject`/`s3:DeleteObject`/`s3:ListBucket` on the bucket, `cloudfront:CreateInvalidation` on the distribution.
+- Point DNS (and an ACM certificate, if using a custom domain on the CloudFront distribution) at the distribution.
+
+If any of this AWS infrastructure doesn't exist yet, `build-and-deploy` will simply fail at `configure-aws-credentials` or the `aws s3 sync` step — that's expected until it's provisioned; it's not something to work around in the workflow.
 
 ## Toolchain notes
 
