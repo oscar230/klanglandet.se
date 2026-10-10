@@ -1,15 +1,18 @@
 <script>
-  import BuyButton from '$lib/components/BuyButton.svelte';
   import Header from '$lib/components/Header.svelte';
 </script>
 
 <div class="no-match-page">
   <Header />
   <div>
-    <h1>Åh nej!</h1>
-    <p>Nu har du gått vilse i Klanglandet... Sidan du letar efter finns inte.</p>
-    <a href="/" class="link">Gå till start</a>
-    <BuyButton>köp biljetter</BuyButton>
+    <div class="no-match-page__image">
+      <enhanced:img
+        src="$lib/images/404.jpg"
+        sizes="(max-width: 1024px) 90vw, min(60vw, 50rem)"
+        alt="En person cyklar iväg på en gräsig stig mot skogen"
+      />
+    </div>
+    <p>Den här sidan finns inte, cykla vidare till <a href="/" class="link-inline">startsidan</a>.</p>
   </div>
 </div>
 
@@ -24,5 +27,16 @@
     flex-direction: column;
     align-items: center;
     gap: 2rem;
+  }
+
+  .no-match-page__image {
+    width: 90vw;
+    max-width: 50rem;
+  }
+
+  @media screen and (min-width: 1025px) {
+    .no-match-page__image {
+      width: 60vw;
+    }
   }
 </style>
