@@ -22,7 +22,7 @@
   <div class="header__section">
     <figure class="header__logo">
       <a href="/">
-        <img src="/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
+        <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
       </a>
     </figure>
     {#if $isDesktop}

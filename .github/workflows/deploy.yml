@@ -53,8 +53,14 @@ jobs:
 
       - name: Compress images and strip EXIF
         run: |
-          optimize-images ./ -jobs 16
-          exiftool -all:all= -r ./ -overwrite_original
+          # src/lib/images holds the full-quality source images used by the
+          # SvelteKit build's own sharp-based image pipeline (@sveltejs/enhanced-img),
+          # which already compresses/reformats them to AVIF/WebP at build time.
+          # Running a second lossy pass here would just degrade those sources
+          # further for no benefit, so only touch the plain static/ passthrough
+          # assets (favicons, unused/legacy sponsor logos, etc).
+          optimize-images ./static -jobs 16
+          exiftool -all:all= -r ./static -overwrite_original
 
       # Make the processed files available to the build job
       - name: Upload processed workspace

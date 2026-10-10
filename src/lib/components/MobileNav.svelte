@@ -30,7 +30,7 @@
   </nav>
   <BuyButton>Köp biljetter</BuyButton>
   <figure class="mobile-nav__logo" onclick={navigateHome}>
-    <img src="/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
+    <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
   </figure>
 </section>
 

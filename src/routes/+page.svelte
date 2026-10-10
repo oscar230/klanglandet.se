@@ -14,7 +14,7 @@
   <FadeIn delay={0.3}>
     <section class="landing-page__hero">
       <figure>
-        <img src="/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
+        <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
       </figure>
       <nav class="landing-page__nav">
         <a href="/festival/" class="landing-page__link">Festival</a>

@@ -20,7 +20,7 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
         <p>Adress: Östanås 610, 655 98 Molkom <a href="https://maps.app.goo.gl/PMfaNqd94QF1vhwS9" aria-label="Länk till Google Maps" class="link-inline">(Google Maps)</a></p>
       </div>
       <div class="konstbrigaden-page__content__poster">
-        <img src="/images/konstbrigaden/poster.png" alt="" />
+        <enhanced:img src="$lib/images/konstbrigaden/poster.png" sizes="(max-width: 1024px) 90vw, min(50vw, 40rem)" alt="" />
       </div>
       <div>
         <h2>TAG. TIER. TAKEOVER.</h2>
@@ -50,7 +50,7 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
         <p>Konstbrigaden är ett konstnärskollektiv grundat 2026 och kureras av Alice Ekelöf och Olof Kolthoff Guldbrandsson inom Klanglandets kulturförening</p>
       </div>
       <div class="konstbrigaden-page__content__poster">
-        <img src="/images/konstbrigaden/alice-olof.jpg" alt="" />
+        <enhanced:img src="$lib/images/konstbrigaden/alice-olof.jpg" sizes="(max-width: 1024px) 90vw, min(50vw, 40rem)" alt="" />
       </div>
       <div>
         <p><i>Konstbrigaden är ett ideellt initiativ och en plattform för samtida konst, där konstnärer ges möjlighet att mötas, arbeta och utveckla sina praktiker i dialog med varandra.</i></p>
@@ -64,13 +64,13 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
         <p>Kontakta oss via hej@klanglandet.se</p>
         <div>
           <h3>Alice Ekelöf</h3>
-          <img src="/images/konstbrigaden/alice.jpg" alt="" />
+          <enhanced:img src="$lib/images/konstbrigaden/alice.jpg" sizes="(max-width: 1024px) 90vw, min(50vw, 40rem)" alt="" />
           <p>Konstnär och tjänstedesigner by day, kurerar Konstbrigaden by night.</p>
           <p>Konst och kultur är avgörande för en hållbar samhällsutveckling – en plats för nyfikenhet, gemenskap och nya sätt att se världen. Jag vill skapa fler möjligheter för människor att vrida och vända på vår tids utmaningar genom konstnärliga processer.</p>
         </div>
         <div>
           <h3>Olof Kolthoff Guldbrandsson</h3>
-          <img src="/images/konstbrigaden/olof.jpg" alt="" />
+          <enhanced:img src="$lib/images/konstbrigaden/olof.jpg" sizes="(max-width: 1024px) 90vw, min(50vw, 40rem)" alt="" />
           <p>Ordförande och grundare i föreningen, med rötter i undergroundkultur och en livslång relation till gatukonst. Jag drivs av att skapa innovativa platser där konst, musik och människor möts på riktigt. Genom kultur vill jag bygga gemenskap, öppna nya perspektiv och ge plats åt uttryck som annars lätt hamnar i marginalen.</p>
         </div>
       </div>

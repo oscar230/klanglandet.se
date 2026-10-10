@@ -22,9 +22,9 @@
 
       <h2>Klanglandet i samarbete med Event Sweden</h2>
       <p>Uthyrning av tält, golv, möbler, staket och sanitet. Mer information på <a href="https://eventswed.se/" target="_blank" rel="noopener noreferrer">eventswed.se</a> eller via telefon på 070-822 02 03.</p>
-      <img src="/images/sponsors/eventsweden.png" alt="Event Sweden" class="funding" />
+      <enhanced:img src="$lib/images/sponsors/eventsweden.png" alt="Event Sweden" class="funding" />
       <h2>Klanglandet i samarbete med Karlstads kommun</h2>
-      <img src="/images/sponsors/karlstads-kommun/PV_Karlstad_RGB_NEG_72.png" alt="Karlstads kommun" class="funding" />
+      <enhanced:img src="$lib/images/sponsors/karlstads-kommun/PV_Karlstad_RGB_NEG_72.png" alt="Karlstads kommun" class="funding" />
     </div>
   </FadeIn>
 

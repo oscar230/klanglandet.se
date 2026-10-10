@@ -22,7 +22,11 @@
         <p>Mvh Klanglandet crew.</p>
       </div>
       <div class="the-festival-page__content__poster">
-        <img src="/images/wide.jpg" alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida." />
+        <enhanced:img
+          src="$lib/images/wide.jpg"
+          sizes="(max-width: 1024px) 90vw, min(50vw, 40rem)"
+          alt="En rosa och grön affish av en blomma, all informativ text i bilden återfinns i brödtexten på denna sida."
+        />
       </div>
     </section>
   </FadeIn>
