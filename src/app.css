@@ -77,6 +77,31 @@ a:hover {
   color: var(--yellow);
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 200;
+  padding: .5rem 1rem;
+  background-color: var(--bg-black);
+  border: 1px solid var(--yellow);
+  border-radius: var(--border-radius);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
 :focus-visible {
   outline: 2px solid var(--yellow);
   outline-offset: 4px;

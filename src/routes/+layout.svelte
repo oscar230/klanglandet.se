@@ -10,5 +10,8 @@
   });
 </script>
 
-{@render children()}
+<a class="skip-link" href="#main">Hoppa till innehållet</a>
+<main id="main">
+  {@render children()}
+</main>
 <Footer />
