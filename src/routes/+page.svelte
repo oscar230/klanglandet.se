@@ -20,7 +20,7 @@
         <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandets logotyp, en rund bild med blommor och sol" />
       </figure>
       <nav class="landing-page__nav">
-        <a href="/festival/" class="landing-page__link">Festival</a>
+        <a href="/festival/" class="landing-page__link">Festivalen</a>
         <a href="/konstbrigaden/" class="landing-page__link">Konstbrigaden</a>
         <a href="/om-oss/" class="landing-page__link">Om oss</a>
         {#if $isDesktop}
