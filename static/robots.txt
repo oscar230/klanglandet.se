@@ -1,7 +1,3 @@
-User-agent: Googlebot
-Disallow: /qr/
-Disallow: /biljett/
-
 User-agent: *
 Allow: /
 
