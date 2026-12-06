@@ -45,9 +45,7 @@
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
-    flex-wrap: wrap;
     gap: 1rem;
-    max-height: 6.5rem;
   }
 
   .footer__nav a {
@@ -74,7 +72,6 @@
     }
 
     .footer__nav {
-      max-height: none;
       align-items: center;
     }
 
