@@ -59,12 +59,14 @@ jobs:
           optimize-images ./static -jobs 16
           exiftool -all:all= -r ./static -overwrite_original
 
-      # Make the processed files available to the build job
-      - name: Upload processed workspace
+      # Hand only the processed static/ folder to the build job. (Uploading the
+      # whole workspace would drop dotfiles such as .dockerignore, because
+      # upload-artifact skips hidden files, and must not include .git.)
+      - name: Upload processed static files
         uses: actions/upload-artifact@v4
         with:
-          name: processed-workspace
-          path: .
+          name: processed-static
+          path: static
           retention-days: 1
 
   build-and-push:
@@ -76,11 +78,13 @@ jobs:
       contents: read
       packages: write
     steps:
-      - name: Download processed workspace
+      - uses: actions/checkout@v7
+
+      - name: Download processed static files
         uses: actions/download-artifact@v4
         with:
-          name: processed-workspace
-          path: .
+          name: processed-static
+          path: static
 
       - name: Extract version from package.json
         id: package_version
