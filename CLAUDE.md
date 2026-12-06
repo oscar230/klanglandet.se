@@ -11,7 +11,7 @@ This is a small, static marketing/festival site for Klanglandet. There is no bac
 
 ## Conventions
 
-- Shared UI lives in `src/lib/components/*.svelte` (`Header`, `Footer`, `MobileNav`, `BuyButton`, `Curve`, `FadeIn`, `SocialMedia`). Reuse these instead of duplicating markup/CSS across pages. If a new piece of UI is used on more than one route, make it a component here.
+- Shared UI lives in `src/lib/components/*.svelte` (`Header`, `Footer`, `MobileNav`, `BuyButton`, `Curve`, `FadeIn`, `SocialMedia`, `Seo`). Reuse these instead of duplicating markup/CSS across pages. If a new piece of UI is used on more than one route, make it a component here.
 - Routes live in `src/routes/**/+page.svelte`, one folder per URL segment (SvelteKit file-based routing). The 404/catch-all page is `src/routes/+error.svelte`.
 - `Footer` is rendered once, globally, from the root `src/routes/+layout.svelte`. `Header` is **not** global — it's imported per-page (every page except the landing page, which has its own simpler inline header).
 - Fonts, favicons, manifest, `robots.txt`, `sitemap.txt`, and the few images that need no processing (currently just the Konstbrigaden `logo.svg`) live in `static/` and are referenced by absolute path (e.g. `/fonts/...`, `/images/konstbrigaden/logo.svg`). Vite copies these through untouched — don't move something into `src/` unless it actually needs processing. Delete unused images instead of parking them in `static/` (git history keeps them).
@@ -38,8 +38,8 @@ Every image that's actually rendered on a page (not a dead/unused asset — see 
 Deployed from `.github/workflows/deploy.yml`, modelled on the `klanghan` repo's `docker-image.yml`. On every push to `main` (and on pull requests to `main`, which only verify the build):
 
 1. `npm-audit` runs `npm audit --audit-level=critical` — critical advisories only, since every dependency is build-time-only and the known `sharp`/`kit` findings can't be fixed on Node 20 (see "Toolchain notes").
-2. `compress-and-remove-exif` runs `optimize-images` + `exiftool` against `static/` and uploads the processed workspace as an artifact.
-3. `build-and-push` downloads that workspace and builds the `Dockerfile` (`npm ci && npm run build`, served by static-web-server) for `linux/amd64` and `linux/arm64`. On `main` it pushes `ghcr.io/<owner>/<repo>` tagged **`latest`** and the **`version` from `package.json`** (so bump `version` to publish a new versioned tag; re-pushing the same version overwrites that tag). Pull requests build without pushing and without logging in to GHCR.
+2. `compress-and-remove-exif` runs `optimize-images` + `exiftool` against `static/` and uploads the processed `static/` folder as an artifact (only `static/` — `upload-artifact` skips dotfiles like `.dockerignore`, so the whole workspace can't be handed over).
+3. `build-and-push` checks the repo out, overlays that processed `static/` folder and builds the `Dockerfile` (`npm ci && npm run build`, served by static-web-server) for `linux/amd64` and `linux/arm64`. On `main` it pushes `ghcr.io/<owner>/<repo>` tagged **`latest`** and the **`version` from `package.json`** (so bump `version` to publish a new versioned tag; re-pushing the same version overwrites that tag). Pull requests build without pushing and without logging in to GHCR.
 
 There's no deploy step: the server that hosts the site pulls the image from GHCR itself (e.g. `docker compose pull && docker compose up -d`). There is no Discord notification and no AWS/OIDC setup — don't add long-lived credentials to the repo.
 
