@@ -15,7 +15,8 @@ RUN npm run build
 # Serve
 FROM ghcr.io/static-web-server/static-web-server:2 AS server
 COPY --from=build /app/build /public
-# SvelteKit prerenders the root +error.svelte to 404.html; serve it as the
-# fallback for unmatched paths instead of a bare server 404.
+# adapter-static writes 404.html as the SPA fallback shell (see
+# svelte.config.js); it hydrates and renders +error.svelte. Serve it for
+# unmatched paths instead of a bare server 404.
 ENV SERVER_PAGE404=/public/404.html
 EXPOSE 80
