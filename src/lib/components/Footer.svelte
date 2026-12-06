@@ -8,7 +8,7 @@
 <footer class="footer">
   <section class="footer__section">
     <h2>Klanglandet</h2>
-    <time dateTime="2027-07-16 12:00">16-18 Juli 2027</time>
+    <time datetime="2027-07-16">16-18 Juli 2027</time>
     <p>ÖSTANÅS, Värmland</p>
     <SocialMedia />
   </section>
