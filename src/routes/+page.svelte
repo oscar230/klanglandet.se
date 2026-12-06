@@ -14,7 +14,7 @@
   <FadeIn delay={0.3}>
     <section class="landing-page__hero">
       <figure>
-        <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
+        <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandets logotyp, en rund bild med blommor och sol" />
       </figure>
       <nav class="landing-page__nav">
         <a href="/festival/" class="landing-page__link">Festival</a>
@@ -33,7 +33,7 @@
             </svg>
           </div>
         {:else}
-          <BuyButton>KÖP BILJETTER<br />24-26 Juli</BuyButton>
+          <BuyButton>KÖP BILJETTER<br />16-18 Juli</BuyButton>
         {/if}
       </nav>
     </section>
@@ -150,6 +150,7 @@
 
     .landing-page__nav {
       align-items: center;
+      min-width: 0;
     }
 
     .landing-page__nav :global(.buy-button) {

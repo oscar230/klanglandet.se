@@ -9,7 +9,7 @@
   <FadeIn>
     <section class="konstbrigaden-page__content">
       <div>
-        <img class="konstbrigaden-page__content__logo" src="/images/konstbrigaden/logo.svg" alt="Konstbrigadens abstrakta logotyp utan text" width="5px" />
+        <img class="konstbrigaden-page__content__logo" src="/images/konstbrigaden/logo.svg" alt="Konstbrigadens abstrakta logotyp utan text" />
         <h1>KONSTBRIGADEN</h1>
         <p class="subtitle">Konstbrigaden är ett konstnärskollektiv inom Klanglandets kulturförening som
 arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>

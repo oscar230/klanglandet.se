@@ -36,11 +36,6 @@
 </div>
 
 <style>
-  :global(.about-page li) {
-    margin-top: 1rem;
-    list-style: auto;
-  }
-
   .about-page {
     position: relative;
   }
@@ -80,11 +75,6 @@
     margin: auto;
     padding-top: 2rem;
     padding-bottom: 12rem;
-  }
-
-  .about-page__content > :global(ol) {
-    max-width: 39rem;
-    margin: 0 1rem;
   }
 
   @media screen and (max-width: 1024px) {

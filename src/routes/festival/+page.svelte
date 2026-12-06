@@ -186,13 +186,6 @@
     z-index: -1;
   }
 
-  .the-festival-page__btn-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 2rem 0;
-  }
-
   .the-festival-page__content__poster {
     height: auto;
     width: 50vw;

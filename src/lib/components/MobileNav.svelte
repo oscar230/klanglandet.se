@@ -1,15 +1,9 @@
 <script>
-  import { goto } from '$app/navigation';
   import { page } from '$app/stores';
   import { fadeScale } from '$lib/transitions.js';
   import BuyButton from './BuyButton.svelte';
 
   let { toggle } = $props();
-
-  function navigateHome() {
-    toggle();
-    goto('/');
-  }
 
   const navLinks = [
     { href: '/festival/', label: 'Festivalen' },
@@ -29,8 +23,10 @@
     {/each}
   </nav>
   <BuyButton>Köp biljetter</BuyButton>
-  <figure class="mobile-nav__logo" onclick={navigateHome}>
-    <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
+  <figure class="mobile-nav__logo">
+    <a href="/" onclick={toggle}>
+      <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandets logotyp, en rund bild med blommor och sol" />
+    </a>
   </figure>
 </section>
 

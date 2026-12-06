@@ -22,7 +22,7 @@
   <div class="header__section">
     <figure class="header__logo">
       <a href="/">
-        <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandet logo. Round image with flowers and sun." />
+        <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandets logotyp, en rund bild med blommor och sol" />
       </a>
     </figure>
     {#if $isDesktop}
@@ -38,7 +38,16 @@
       <BuyButton>Köp biljetter</BuyButton>
     </div>
   {:else}
-    <div id="header__hamburger" onclick={toggleMenu} class={isOpen ? 'open' : ''}>
+    <div
+      id="header__hamburger"
+      role="button"
+      tabindex="0"
+      aria-label="Meny"
+      aria-expanded={isOpen}
+      onclick={toggleMenu}
+      onkeydown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), toggleMenu())}
+      class={isOpen ? 'open' : ''}
+    >
       <span></span>
       <span></span>
       <span></span>

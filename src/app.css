@@ -122,9 +122,8 @@ img {
 }
 
 ul li {
-    list-style-type: disc;
-    position: relative;
-    left: 2em;
+  list-style-type: disc;
+  margin-left: 2em;
 }
 
 img.funding {
