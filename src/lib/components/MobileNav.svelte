@@ -14,6 +14,7 @@
         href={link.href}
         onclick={toggle}
         class={page.url.pathname === link.href ? 'active' : ''}
+        aria-current={page.url.pathname === link.href ? 'page' : undefined}
       >{link.label}</a>
     {/each}
   </nav>

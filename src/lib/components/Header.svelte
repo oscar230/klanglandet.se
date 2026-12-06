@@ -23,7 +23,11 @@
     {#if $isDesktop}
       <nav class="header__nav">
         {#each mainNav as link}
-          <a href={link.href} class={page.url.pathname === link.href ? 'active' : ''}>{link.label}</a>
+          <a
+            href={link.href}
+            class={page.url.pathname === link.href ? 'active' : ''}
+            aria-current={page.url.pathname === link.href ? 'page' : undefined}
+          >{link.label}</a>
         {/each}
       </nav>
     {/if}
