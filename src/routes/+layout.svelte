@@ -5,7 +5,10 @@
 
   let { children } = $props();
 
-  afterNavigate(() => {
+  afterNavigate(({ type, to }) => {
+    // Keep the browser's scroll restoration for Back/Forward and let
+    // in-page #anchors scroll to their target.
+    if (type === 'popstate' || to?.url.hash) return;
     window.scrollTo(0, 0);
   });
 </script>
