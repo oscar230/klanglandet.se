@@ -20,17 +20,18 @@ $ npm run preview
 Fast, and good enough for most changes — but Vite's preview server doesn't exactly reproduce how the production static file server resolves a directory URL to its `index.html`, or serves the custom 404 page with a real 404 status.
 
 ### Full parity (do this before shipping anything that touches routing, the 404 page, or asset paths)
-Build and run the exact same image that CI publishes — same directory→`index.html` resolution, same 404 page and status code:
+Build and run the same image that CI publishes (minus CI's image-compression step on `static/`) — same directory→`index.html` resolution, same 404 page and status code:
 ```bash
 $ podman build -t klanglandet-se .
 $ podman run --rm -p 8080:80 klanglandet-se
 ```
 Then open http://localhost:8080 — try a few routes and a made-up path (e.g. `/does-not-exist`) to confirm the 404 page shows up with an actual 404 status. `docker` works the same way if you don't have `podman`. See [CLAUDE.md](./CLAUDE.md) for how the image is built and published (`.github/workflows/deploy.yml`).
 
-### Clean packages
-Update and removed unused packages
+### Check packages
+Report outdated and unused packages (report only — don't blindly apply major bumps, see the Node 20 pins in [CLAUDE.md](./CLAUDE.md#toolchain-notes)):
 ```bash
-$ npx --yes npm-check --update-all
+$ npm outdated
+$ npx --yes npm-check
 ```
 
 
