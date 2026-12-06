@@ -1,20 +1,15 @@
 <script>
   import { page } from '$app/state';
+  import { mainNav } from '$lib/nav.js';
   import { fadeScale } from '$lib/transitions.js';
   import BuyButton from './BuyButton.svelte';
 
   let { toggle } = $props();
-
-  const navLinks = [
-    { href: '/festival/', label: 'Festivalen' },
-    { href: '/konstbrigaden/', label: 'Konstbrigaden' },
-    { href: '/om-oss/', label: 'Om oss' },
-  ];
 </script>
 
 <section class="mobile-nav__container">
   <nav class="mobile-nav" in:fadeScale={{ duration: 500 }}>
-    {#each navLinks as link}
+    {#each mainNav as link}
       <a
         href={link.href}
         onclick={toggle}

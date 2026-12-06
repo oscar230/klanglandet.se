@@ -1,5 +1,6 @@
 <script>
   import { page } from '$app/state';
+  import { mainNav } from '$lib/nav.js';
   import { isDesktop } from '$lib/device.js';
   import BuyButton from './BuyButton.svelte';
   import MobileNav from './MobileNav.svelte';
@@ -10,12 +11,6 @@
     document.body.style.position = isOpen ? 'static' : 'fixed';
     isOpen = !isOpen;
   }
-
-  const navLinks = [
-    { href: '/festival/', label: 'Festivalen' },
-    { href: '/konstbrigaden/', label: 'Konstbrigaden' },
-    { href: '/om-oss/', label: 'Om oss' },
-  ];
 </script>
 
 <header class="header">
@@ -27,7 +22,7 @@
     </figure>
     {#if $isDesktop}
       <nav class="header__nav">
-        {#each navLinks as link}
+        {#each mainNav as link}
           <a href={link.href} class={page.url.pathname === link.href ? 'active' : ''}>{link.label}</a>
         {/each}
       </nav>
