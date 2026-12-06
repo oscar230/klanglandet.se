@@ -36,9 +36,7 @@ $ npx --yes npm-check --update-all
 
 ## Legal
 * Logotypes
-    * [Funded by the European Union](https://ec.europa.eu/regional_policy/information-sources/logo-download-center_en)
     * [Karlstads kommun](https://karlstad.se/flytta-till-karlstadsregionen/platsvarumarke/var-logotyp)
-    * [Region Värmland](https://www.regionvarmland.se/regionvarmland/om-regionen/grafisk-manual/logotyp)
 * Fonts
     * [Poiret One](https://fonts.google.com/specimen/Poiret+One)
     ```
