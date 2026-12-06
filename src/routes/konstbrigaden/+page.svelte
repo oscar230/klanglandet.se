@@ -12,7 +12,7 @@
   <FadeIn>
     <section class="konstbrigaden-page__content">
       <div>
-        <img class="konstbrigaden-page__content__logo" src="/images/konstbrigaden/logo.svg" alt="Konstbrigadens abstrakta logotyp utan text" />
+        <img class="konstbrigaden-page__content__logo" src="/images/konstbrigaden/logo.svg" alt="Konstbrigadens abstrakta logotyp utan text" width="161" height="183" />
         <h1>KONSTBRIGADEN</h1>
         <p class="subtitle">Konstbrigaden är ett konstnärskollektiv inom Klanglandets kulturförening som
 arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
@@ -22,7 +22,7 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
         <p>Konstbrigaden är ett konstnärskollektiv grundat 2026 och kureras av Alice Ekelöf och Olof Kolthoff Guldbrandsson inom Klanglandets kulturförening</p>
       </div>
       <div class="konstbrigaden-page__content__poster">
-        <enhanced:img src="$lib/images/konstbrigaden/alice-olof.jpg" sizes="(max-width: 1024px) 90vw, min(50vw, 40rem)" alt="" />
+        <enhanced:img src="$lib/images/konstbrigaden/alice-olof.jpg" sizes="(max-width: 1024px) 90vw, min(50vw, 40rem)" loading="lazy" alt="Alice Ekelöf och Olof Kolthoff Guldbrandsson i ett rum fullt av speglar" />
       </div>
       <div>
         <p><i>Konstbrigaden är ett ideellt initiativ och en plattform för samtida konst, där konstnärer ges möjlighet att mötas, arbeta och utveckla sina praktiker i dialog med varandra.</i></p>
