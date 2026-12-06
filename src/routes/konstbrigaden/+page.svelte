@@ -33,7 +33,7 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
       <div>
         <h2>Kontakta oss!</h2>
         <p>Du kanske är konstnär som söker ett nytt sammanhang? Eller så har du roliga idéer för samarbete!</p>
-        <p>Kontakta oss via hej@klanglandet.se</p>
+        <p>Kontakta oss via <a href="mailto:hej@klanglandet.se" class="link-inline">hej@klanglandet.se</a></p>
       </div>
     </section>
   </FadeIn>
