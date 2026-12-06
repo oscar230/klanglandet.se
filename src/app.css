@@ -160,6 +160,14 @@ img.funding {
     max-width: 20em;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: .01ms !important;
+  }
+}
+
 @media screen and (max-width: 1024px) {
   .link {
     font-size: 1.125rem;
