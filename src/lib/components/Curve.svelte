@@ -9,8 +9,6 @@
   const images = { blue, green, pink, yellow };
 </script>
 
-{#if images[color]}
+{#if Object.hasOwn(images, color)}
   <enhanced:img src={images[color]} class="curve--{color} curve" alt="" />
-{:else}
-  <p>Add props color.</p>
 {/if}
