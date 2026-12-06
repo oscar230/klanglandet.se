@@ -1,6 +1,9 @@
 <script>
+  import Seo from '$lib/components/Seo.svelte';
   import Header from '$lib/components/Header.svelte';
 </script>
+
+<Seo title="Sidan finns inte" description="Den här sidan finns inte, cykla vidare till startsidan." path="/" noindex />
 
 <div class="no-match-page">
   <Header />

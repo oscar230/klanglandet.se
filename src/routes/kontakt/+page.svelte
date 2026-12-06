@@ -1,9 +1,12 @@
 <script>
+  import Seo from '$lib/components/Seo.svelte';
   import Curve from '$lib/components/Curve.svelte';
   import FadeIn from '$lib/components/FadeIn.svelte';
   import Header from '$lib/components/Header.svelte';
   import SocialMedia from '$lib/components/SocialMedia.svelte';
 </script>
+
+<Seo title="Kontakt" description="Undrar du över något? Tveka inte med att kontakta Klanglandet via hej@klanglandet.se." path="/kontakt/" />
 
 <div class="contact-page">
   <Header />

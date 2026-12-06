@@ -1,9 +1,12 @@
 <script>
+  import Seo from '$lib/components/Seo.svelte';
   import { isDesktop } from '$lib/device.js';
   import Curve from '$lib/components/Curve.svelte';
   import BuyButton from '$lib/components/BuyButton.svelte';
   import FadeIn from '$lib/components/FadeIn.svelte';
 </script>
+
+<Seo title="Klanglandet" description="Klanglandet är en ideell kulturförening som arrangerar en festival." path="/" />
 
 <div class="landing-page">
   {#if $isDesktop}

@@ -1,4 +1,5 @@
 <script>
+  import Seo from '$lib/components/Seo.svelte';
   import Curve from '$lib/components/Curve.svelte';
   import FadeIn from '$lib/components/FadeIn.svelte';
   import Header from '$lib/components/Header.svelte';
@@ -7,6 +8,8 @@
   const instagramLink = 'https://www.instagram.com/klanglandet/';
   const billettoLink = 'https://billetto.se/e/klanglandet-2027-biljetter-2098225';
 </script>
+
+<Seo title="Festivalen" description="Klanglandet Festival 2027, 16-18 juli i Östanås, Värmland. Musik, dans, gemenskap och kreativitet – mitt i naturen." path="/festival/" />
 
 <div class="the-festival-page">
   <Header />

@@ -1,8 +1,11 @@
 <script>
+  import Seo from '$lib/components/Seo.svelte';
   import Curve from '$lib/components/Curve.svelte';
   import Header from '$lib/components/Header.svelte';
   import FadeIn from '$lib/components/FadeIn.svelte';
 </script>
+
+<Seo title="Om oss" description="Klanglandet är en ideellt driven kulturplattform och festival i Värmland, där elektronisk musik, konst, dans och kreativa möten står i centrum." path="/om-oss/" />
 
 <div class="about-page">
   <Header />

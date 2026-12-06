@@ -1,8 +1,11 @@
 <script>
+  import Seo from '$lib/components/Seo.svelte';
   import Curve from '$lib/components/Curve.svelte';
   import FadeIn from '$lib/components/FadeIn.svelte';
   import Header from '$lib/components/Header.svelte';
 </script>
+
+<Seo title="Konstbrigaden" description="Konstbrigaden är ett konstnärskollektiv inom Klanglandets kulturförening som arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige." path="/konstbrigaden/" />
 
 <div class="konstbrigaden-page">
   <Header />
