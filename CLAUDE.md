@@ -19,7 +19,7 @@ This is a small, static marketing/festival site for Klanglandet. There is no bac
 - Each component's styles live in its own scoped `<style>` block — don't reintroduce separate `.css` files per component. Truly global rules (CSS variables, `.link`/`.button-lookalike` helpers, base typography) stay in `src/app.css`.
 - Watch out for cross-component styling: `Curve` and `BuyButton` are rendered as **child components**, so a parent page's `<style>` block must use `:global(.curve)` / `:global(.buy-button)` etc. to target them — Svelte strips unscoped selectors that don't match an element literally written in that component's own template.
 - Animations use Svelte's built-in `svelte/transition` / `svelte/motion` (see `src/lib/transitions.js`'s `fadeScale`). Don't add a third-party animation library (e.g. framer-motion is React-only and was removed in the Svelte rewrite).
-- The `isDesktop` breakpoint check lives in `src/lib/device.js` as a Svelte store; it's SSR-safe (defaults to `false` during prerendering, hydrates on the client). Reuse it rather than re-implementing a `matchMedia`/resize check.
+- Desktop vs. mobile layout is decided in CSS only, with `@media screen and (max-width: 1024px)` — don't switch layouts on JS state (e.g. a `matchMedia` store): the prerendered HTML is the first thing desktop visitors see, so JS-driven switching causes a visible layout shift on hydration. Render both variants and hide one with CSS.
 - Preserve Swedish copy exactly as written when editing page content — don't "fix" or rephrase it.
 
 ## Images

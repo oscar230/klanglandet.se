@@ -1,7 +1,6 @@
 <script>
   import { page } from '$app/state';
   import { mainNav } from '$lib/nav.js';
-  import { isDesktop } from '$lib/device.js';
   import BuyButton from './BuyButton.svelte';
   import MobileNav from './MobileNav.svelte';
 
@@ -20,41 +19,37 @@
         <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandet, till startsidan" />
       </a>
     </figure>
-    {#if $isDesktop}
-      <nav class="header__nav">
-        {#each mainNav as link}
-          <a
-            href={link.href}
-            class={page.url.pathname === link.href ? 'active' : ''}
-            aria-current={page.url.pathname === link.href ? 'page' : undefined}
-          >{link.label}</a>
-        {/each}
-      </nav>
-    {/if}
+    <nav class="header__nav">
+      {#each mainNav as link}
+        <a
+          href={link.href}
+          class={page.url.pathname === link.href ? 'active' : ''}
+          aria-current={page.url.pathname === link.href ? 'page' : undefined}
+        >{link.label}</a>
+      {/each}
+    </nav>
   </div>
-  {#if $isDesktop}
-    <div>
-      <BuyButton>Köp biljetter</BuyButton>
-    </div>
-  {:else}
-    <div
-      id="header__hamburger"
-      role="button"
-      tabindex="0"
-      aria-label="Meny"
-      aria-expanded={isOpen}
-      onclick={toggleMenu}
-      onkeydown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), toggleMenu())}
-      class={isOpen ? 'open' : ''}
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-  {/if}
+  <div class="header__cta">
+    <BuyButton>Köp biljetter</BuyButton>
+  </div>
+  <div
+    id="header__hamburger"
+    role="button"
+    tabindex="0"
+    aria-label="Meny"
+    aria-expanded={isOpen}
+    aria-controls="mobile-nav"
+    onclick={toggleMenu}
+    onkeydown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), toggleMenu())}
+    class={isOpen ? 'open' : ''}
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
 </header>
 {#if isOpen}
   <MobileNav toggle={toggleMenu} />
@@ -181,5 +176,22 @@
   #header__hamburger.open span:nth-child(6) {
     left: calc(50% - 5px);
     top: 29px;
+  }
+
+  /* Desktop vs mobile is decided here in CSS (not in JS) so the prerendered
+     HTML already has the right header and nothing shifts after hydration. */
+  #header__hamburger {
+    display: none;
+  }
+
+  @media screen and (max-width: 1024px) {
+    .header__nav,
+    .header__cta {
+      display: none;
+    }
+
+    #header__hamburger {
+      display: block;
+    }
   }
 </style>
