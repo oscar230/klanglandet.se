@@ -1,19 +1,17 @@
-name: Build & Deploy
+name: Build & Publish
 
 on:
   push:
-    branches:
-      - main
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
 
 permissions:
   contents: read
-
-# Never run two deploys at once: both use `aws s3 sync --delete` against the
-# same bucket. A newer push waits for (rather than cancels) the running deploy
-# so a half-synced bucket is never left behind.
-concurrency:
-  group: deploy-production
-  cancel-in-progress: false
 
 jobs:
   npm-audit:
@@ -69,22 +67,14 @@ jobs:
           path: .
           retention-days: 1
 
-  # ── Build the static site and deploy it to S3 + CloudFront ──────────────────
-  build-and-deploy:
+  build-and-push:
     needs:
-      - compress-and-remove-exif
       - npm-audit
+      - compress-and-remove-exif
     runs-on: ubuntu-latest
-    environment: production
-    # id-token: write is required to assume the AWS deploy role via GitHub's
-    # OIDC provider — no long-lived AWS access keys are stored as secrets.
     permissions:
       contents: read
-      id-token: write
-    env:
-      AWS_REGION: ${{ vars.AWS_REGION }}
-      AWS_S3_BUCKET: ${{ vars.AWS_S3_BUCKET }}
-      AWS_CLOUDFRONT_DISTRIBUTION_ID: ${{ vars.AWS_CLOUDFRONT_DISTRIBUTION_ID }}
+      packages: write
     steps:
       - name: Download processed workspace
         uses: actions/download-artifact@v4
@@ -92,84 +82,40 @@ jobs:
           name: processed-workspace
           path: .
 
-      - uses: actions/setup-node@v6
+      - name: Extract version from package.json
+        id: package_version
+        run: |
+          VERSION=$(jq -r .version package.json)
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to the Container registry
+        if: github.event_name != 'pull_request'
+        uses: docker/login-action@v3
         with:
-          node-version: lts/*
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Build static site
-        run: npm run build
-
-      - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v4
+      - name: Extract metadata (tags, labels) for Docker
+        id: meta
+        uses: docker/metadata-action@v5
         with:
-          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
-          aws-region: ${{ env.AWS_REGION }}
+          images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          tags: |
+            type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}
+            type=raw,value=${{ steps.package_version.outputs.version }}
 
-      # 1. Upload the new content-hashed assets first (no --delete yet) so the
-      #    new HTML never points at files that aren't in the bucket.
-      - name: Sync hashed assets (long-lived cache)
-        run: |
-          aws s3 sync build/ "s3://${AWS_S3_BUCKET}/" \
-            --cache-control "public,max-age=31536000,immutable" \
-            --exclude "*" \
-            --include "_app/immutable/*"
-
-      # 2. Switch the site over: HTML, fonts, images, favicons (short cache).
-      - name: Sync everything else (HTML, fonts, images, favicons — short cache)
-        run: |
-          aws s3 sync build/ "s3://${AWS_S3_BUCKET}/" \
-            --delete \
-            --cache-control "public,max-age=0,must-revalidate" \
-            --exclude "_app/immutable/*"
-
-      - name: Invalidate CloudFront cache
-        run: |
-          aws cloudfront create-invalidation \
-            --distribution-id "${AWS_CLOUDFRONT_DISTRIBUTION_ID}" \
-            --paths "/*"
-
-      # 3. Only now remove hashed assets from previous deploys, since nothing
-      #    references them any more.
-      - name: Remove stale hashed assets
-        run: |
-          aws s3 sync build/ "s3://${AWS_S3_BUCKET}/" \
-            --delete \
-            --cache-control "public,max-age=31536000,immutable" \
-            --exclude "*" \
-            --include "_app/immutable/*"
-
-  # ── Discord build notification (any outcome) ────────────────────────────────
-  discord-notification-build:
-    needs:
-      - npm-audit
-      - compress-and-remove-exif
-      - build-and-deploy
-    if: always()
-    environment: production
-    runs-on: ubuntu-latest
-    steps:
-      - name: Send Discord notification
-        env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          RESULT: ${{ needs.build-and-deploy.result }}
-          REPO: ${{ github.event.repository.name }}
-          REF_NAME: ${{ github.ref_name }}
-          SHA: ${{ github.sha }}
-          COMMIT_URL: ${{ github.event.head_commit.url }}
-          ACTOR: ${{ github.actor }}
-          RUN_NUMBER: ${{ github.run_number }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          if [[ "$RESULT" == "success" ]]; then
-            EMOJI="✅"; LABEL="SUCCESS"
-          else
-            EMOJI="❌"; LABEL="FAILURE"
-          fi
-          CONTENT=$(printf '%s Repository `[%s/%s]` triggered by event `[PUSH]` for build.\n    - Commit [[`%s`](%s)]\n    - Author `[%s]`\n    - GitHub Actions run [[#%s](%s)] reported `[%s]`' \
-            "$EMOJI" "$REPO" "$REF_NAME" "$SHA" "$COMMIT_URL" "$ACTOR" "$RUN_NUMBER" "$RUN_URL" "$LABEL")
-          # jq builds the JSON so no value can break out of the payload
-          jq -n --arg content "$CONTENT" '{content: $content}' \
-            | curl -sf -X POST "$DISCORD_WEBHOOK_URL" -H "Content-Type: application/json" -d @-
+      - name: Build and push Docker image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          # Pull requests only verify that the image builds; they must not overwrite published tags
+          push: ${{ github.event_name != 'pull_request' }}
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

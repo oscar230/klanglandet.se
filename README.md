@@ -10,22 +10,22 @@ $ npm run dev
 Requires Node.js 20 LTS (or any version SvelteKit 2.x supports — see [CLAUDE.md](./CLAUDE.md#toolchain-notes)).
 
 ## Test the production build locally
-Production (klanglandet.se) is a fully static export served from AWS S3 behind CloudFront — there is no Node server at runtime. Two ways to check that locally, in order of fidelity:
+Production (klanglandet.se) is a fully static export served by a plain static file server in a container image published to GHCR — there is no Node server at runtime. Two ways to check that locally, in order of fidelity:
 
 ### Quick check
 ```bash
 $ npm run build
 $ npm run preview
 ```
-Fast, and good enough for most changes — but Vite's preview server doesn't exactly reproduce how S3 (website hosting) + CloudFront resolve a directory URL to its `index.html`, or serve the custom 404 page with a real 404 status.
+Fast, and good enough for most changes — but Vite's preview server doesn't exactly reproduce how the production static file server resolves a directory URL to its `index.html`, or serves the custom 404 page with a real 404 status.
 
 ### Full parity (do this before shipping anything that touches routing, the 404 page, or asset paths)
-Build and serve the exact same `build/` output through a plain static file server configured the same way S3 + CloudFront serve it in production — same directory→`index.html` resolution, same 404 page and status code:
+Build and run the exact same image that CI publishes — same directory→`index.html` resolution, same 404 page and status code:
 ```bash
 $ podman build -t klanglandet-se .
 $ podman run --rm -p 8080:80 klanglandet-se
 ```
-Then open http://localhost:8080 — try a few routes and a made-up path (e.g. `/does-not-exist`) to confirm the 404 page shows up with an actual 404 status. `docker` works the same way if you don't have `podman`. This container is a local testing tool only; it's not what runs in production — see [CLAUDE.md](./CLAUDE.md) for the real AWS architecture and how deploys work.
+Then open http://localhost:8080 — try a few routes and a made-up path (e.g. `/does-not-exist`) to confirm the 404 page shows up with an actual 404 status. `docker` works the same way if you don't have `podman`. See [CLAUDE.md](./CLAUDE.md) for how the image is built and published (`.github/workflows/deploy.yml`).
 
 ### Clean packages
 Update and removed unused packages
