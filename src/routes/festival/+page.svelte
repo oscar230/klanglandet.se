@@ -236,12 +236,6 @@
       padding-bottom: 10rem;
     }
 
-    .the-festival-page :global(.buy-button) {
-      font-size: 1.3rem;
-      background-color: var(--bg-black);
-      margin-bottom: 2rem;
-    }
-
     .the-festival-page__content div {
       width: 90vw;
     }
