@@ -17,8 +17,8 @@
       <SocialMedia />
     </div>
   </FadeIn>
-  <Curve color="blue" />
-  <Curve color="green" />
+  <Curve color="blue" placement="top-right" />
+  <Curve color="green" placement="bottom-left" />
 </div>
 
 <style>
@@ -40,39 +40,9 @@
     gap: 4rem;
   }
 
-  .contact-page :global(.curve) {
-    position: absolute;
-    height: auto;
-    z-index: -1;
-  }
-
-  .contact-page :global(.curve--blue) {
-    transform: rotateX(180deg);
-    top: -1rem;
-    right: -1rem;
-    max-width: 40%;
-  }
-
-  .contact-page :global(.curve--green) {
-    left: -1rem;
-    bottom: 0;
-    height: 50%;
-    width: auto;
-    z-index: -1;
-  }
-
   @media screen and (max-width: 1024px) {
     .contact-page {
       text-align: center;
-    }
-
-    .contact-page :global(.curve--green) {
-      height: auto;
-      max-width: 100%;
-    }
-
-    .contact-page :global(.curve--blue) {
-      max-width: 65%;
     }
   }
 </style>

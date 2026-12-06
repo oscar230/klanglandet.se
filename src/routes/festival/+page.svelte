@@ -148,8 +148,8 @@
       </div>
     </section>
   </FadeIn>
-  <Curve color="blue" />
-  <Curve color="pink" />
+  <Curve color="blue" placement="top-right" />
+  <Curve color="pink" placement="bottom-right" />
 </div>
 
 <style>
@@ -197,25 +197,6 @@
     margin: 1rem 0;
   }
 
-  .the-festival-page :global(.curve--blue) {
-    position: absolute;
-    transform: rotateX(180deg);
-    top: -1rem;
-    right: -1rem;
-    z-index: -1;
-    max-width: 40%;
-    height: auto;
-  }
-
-  .the-festival-page :global(.curve--pink) {
-    position: absolute;
-    right: -1rem;
-    bottom: 0;
-    height: 20%;
-    width: auto;
-    z-index: -1;
-  }
-
   .the-festival-page__content__poster {
     height: auto;
     width: 50vw;
@@ -223,15 +204,6 @@
   }
 
   @media screen and (max-width: 1024px) {
-    .the-festival-page :global(.curve--pink) {
-      height: auto;
-      max-width: 100%;
-    }
-
-    .the-festival-page :global(.curve--blue) {
-      max-width: 65%;
-    }
-
     .the-festival-page__content {
       padding-bottom: 10rem;
     }

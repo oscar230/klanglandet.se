@@ -32,7 +32,7 @@
   </FadeIn>
 
   <section class="about-page__curves">
-    <Curve color="blue" />
+    <Curve color="blue" placement="top-right" />
     <Curve color="yellow" />
     <Curve color="green" />
   </section>
@@ -41,16 +41,6 @@
 <style>
   .about-page {
     position: relative;
-  }
-
-  .about-page :global(.curve--blue) {
-    position: absolute;
-    transform: rotateX(180deg);
-    top: -1rem;
-    right: -1rem;
-    z-index: -1;
-    max-width: 40%;
-    height: auto;
   }
 
   .about-page :global(.curve--green),

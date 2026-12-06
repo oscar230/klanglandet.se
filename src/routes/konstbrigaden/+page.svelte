@@ -37,8 +37,8 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
       </div>
     </section>
   </FadeIn>
-  <Curve color="blue" />
-  <Curve color="pink" />
+  <Curve color="blue" placement="top-right" />
+  <Curve color="pink" placement="bottom-right" />
 </div>
 
 <style>
@@ -89,35 +89,7 @@ arrangerar utställningar, konstnärsresidens och konstmarknader i Sverige.</p>
     filter: invert(1);
   }
 
-  .konstbrigaden-page :global(.curve--blue) {
-    position: absolute;
-    transform: rotateX(180deg);
-    top: -1rem;
-    right: -1rem;
-    z-index: -1;
-    max-width: 40%;
-    height: auto;
-  }
-
-  .konstbrigaden-page :global(.curve--pink) {
-    position: absolute;
-    right: -1rem;
-    bottom: 0;
-    height: 20%;
-    width: auto;
-    z-index: -1;
-  }
-
   @media screen and (max-width: 1024px) {
-    .konstbrigaden-page :global(.curve--pink) {
-      height: auto;
-      max-width: 100%;
-    }
-
-    .konstbrigaden-page :global(.curve--blue) {
-      max-width: 65%;
-    }
-
     .konstbrigaden-page__content {
       padding-bottom: 10rem;
     }
