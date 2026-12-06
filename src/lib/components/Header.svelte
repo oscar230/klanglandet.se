@@ -58,15 +58,13 @@
   <div class="header__cta">
     <BuyButton>Köp biljetter</BuyButton>
   </div>
-  <div
+  <button
+    type="button"
     id="header__hamburger"
-    role="button"
-    tabindex="0"
     aria-label="Meny"
     aria-expanded={isOpen}
     aria-controls="mobile-nav"
     onclick={toggleMenu}
-    onkeydown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), toggleMenu())}
     class={isOpen ? 'open' : ''}
   >
     <span></span>
@@ -75,7 +73,7 @@
     <span></span>
     <span></span>
     <span></span>
-  </div>
+  </button>
 </header>
 {#if isOpen}
   <MobileNav toggle={toggleMenu} />
@@ -117,7 +115,13 @@
   }
 
   /* Hamburger and animation for hamburger icon */
+  /* A real <button> now: neutralise the global button look (pill border,
+     padding, fill on hover) so it stays the plain three-bar icon. */
   #header__hamburger {
+    appearance: none;
+    border: none;
+    border-radius: 0;
+    background: transparent;
     width: 60px;
     height: 45px;
     position: relative;
