@@ -1,17 +1,16 @@
 <script>
-  let { children } = $props();
+  import { TICKET_URL } from '$lib/links.js';
 
-  function navigate() {
-    window.open('https://billetto.se/e/klanglandet-2027-biljetter-2098225?bref=eyJzIjoiYmlsbGV0dG8gYWR2ZXJ0aXNpbmciLCJtIjoiYmlsbGV0dG8iLCJjIjoic2hhcmUiLCJjbyI6IjItZXAtU0UiLCJ0IjoxNzk2NTUyNzkxfQ%3D%3D', '_blank');
-  }
+  let { children } = $props();
 </script>
 
-<button class="buy-button" onclick={navigate}>
+<a class="buy-button button-lookalike" href={TICKET_URL} target="_blank" rel="noopener noreferrer">
   {@render children?.()}
-</button>
+</a>
 
 <style>
   .buy-button {
+    display: inline-block;
     cursor: pointer;
     transition: background-color .4s, color .3s, transform .15s;
   }

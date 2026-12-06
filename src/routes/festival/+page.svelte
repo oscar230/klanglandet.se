@@ -4,8 +4,8 @@
   import FadeIn from '$lib/components/FadeIn.svelte';
   import Header from '$lib/components/Header.svelte';
   import BuyButton from '$lib/components/BuyButton.svelte';
+  import { INSTAGRAM_URL, TICKET_URL } from '$lib/links.js';
 
-  const instagramLink = 'https://www.instagram.com/klanglandet/';
   const eventJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Event',
@@ -28,7 +28,6 @@
     image: 'https://klanglandet.se/og-image.jpg',
     url: 'https://klanglandet.se/festival/',
   };
-  const billettoLink = 'https://billetto.se/e/klanglandet-2027-biljetter-2098225';
 </script>
 
 <Seo title="Festivalen" description="Klanglandet Festival 2027, 16-18 juli i Östanås, Värmland. Musik, dans, gemenskap och kreativitet – mitt i naturen." path="/festival/" jsonLd={eventJsonLd} />
@@ -59,7 +58,7 @@
       <BuyButton>Köp biljetter</BuyButton>
       <div>
         <h2>Musik & Workshops</h2>
-        <p>Artister eller workshops presenteras på <a href={instagramLink} aria-label="Länk till instagram" class="link-inline">Instagram</a>.</p>
+        <p>Artister eller workshops presenteras på <a href={INSTAGRAM_URL} aria-label="Länk till instagram" class="link-inline">Instagram</a>.</p>
       </div>
       <div>
         <h2>Mat och aktiviteter</h2>
@@ -142,8 +141,8 @@
         <h2>Följ oss & håll dig uppdaterad</h2>
         <p>För senaste information om lineup, workshops, tider och praktiska detaljer:</p>
         <ul>
-          <li><a class="link-inline" href={instagramLink} target="_blank" rel="noopener noreferrer">Instagram</a></li>
-          <li><a class="link-inline" href={billettoLink} target="_blank" rel="noopener noreferrer">Biljetter på Billetto</a></li>
+          <li><a class="link-inline" href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a class="link-inline" href={TICKET_URL} target="_blank" rel="noopener noreferrer">Biljetter på Billetto</a></li>
           <li><a href="/kontakt/" class="link-inline">Kontakta oss</a></li>
         </ul>
       </div>

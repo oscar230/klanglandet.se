@@ -1,6 +1,7 @@
 <script>
   import Seo from '$lib/components/Seo.svelte';
   import { isDesktop } from '$lib/device.js';
+  import { TICKET_URL } from '$lib/links.js';
   import Curve from '$lib/components/Curve.svelte';
   import BuyButton from '$lib/components/BuyButton.svelte';
   import FadeIn from '$lib/components/FadeIn.svelte';
@@ -26,7 +27,7 @@
         {#if $isDesktop}
           <div class="landing-page__cta">
             <a
-              href="https://billetto.se/e/klanglandet-2027-biljetter-2098225?bref=eyJzIjoiYmlsbGV0dG8iLCJtIjoiYmlsbGV0dG8iLCJjIjoiZmluZCIsImNvIjoiM1NFIiwidCI6MTc5NjU1Mjc1M30%3D"
+              href={TICKET_URL}
               target="_blank"
               rel="noopener noreferrer"
               class="landing-page__link"
