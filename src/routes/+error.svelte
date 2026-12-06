@@ -8,6 +8,7 @@
 <div class="no-match-page">
   <Header />
   <div>
+    <h1 class="visually-hidden">Sidan finns inte</h1>
     <div class="no-match-page__image">
       <enhanced:img
         src="$lib/images/404.jpg"

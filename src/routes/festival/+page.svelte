@@ -52,7 +52,7 @@
         />
       </div>
       <div>
-        <h1>Välkommen till 2027!</h1>
+        <h2 class="the-festival-page__welcome">Välkommen till 2027!</h2>
         <p>I sommar ses vi igen för fjärde året i Östanås, strax utanför Molkom. Under två dagar samlas vi för musik, dans, gemenskap och kreativitet – mitt i naturen. För att få släppa taget om vardagen en stund och bara vara här och nu.</p>
       </div>
       <BuyButton>Köp biljetter</BuyButton>
@@ -157,8 +157,14 @@
     position: relative;
   }
 
-  .the-festival-page h1 {
+  .the-festival-page h1,
+  .the-festival-page__welcome {
     text-align: center;
+  }
+
+  .the-festival-page__content .the-festival-page__welcome {
+    font-size: 2.25rem;
+    margin-bottom: 0;
   }
 
   .the-festival-page__content {

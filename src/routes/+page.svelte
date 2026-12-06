@@ -10,6 +10,7 @@
 <Seo title="Klanglandet" description="Klanglandet är en ideell kulturförening som arrangerar en festival." path="/" />
 
 <div class="landing-page">
+  <h1 class="visually-hidden">Klanglandet</h1>
   {#if $isDesktop}
     <header class="landing-page__header">
       <BuyButton>Köp biljetter</BuyButton>
