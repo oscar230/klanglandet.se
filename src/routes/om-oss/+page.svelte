@@ -22,7 +22,12 @@
       <p>Vår ambition är att fortsätta utveckla Klanglandet som en trygg, inspirerande och meningsfull mötesplats – där konst, musik och människor får ta plats på sina egna villkor.</p>
       <p>Tillsammans skapar vi Klanglandet.</p>
       <a href="/kontakt/" class="link">Kontakta oss</a>
-
+      <h2 id="alkohol-och-drogpolicy">Alkohol- och drogpolicy</h2>
+      <p>Klanglandet är en kulturfestival och inte en krog eller klubb. Det ska råda respekt på området, och den upprätthålls av våra trygghetsvärdar.</p>
+      <p>Festivalen har ingen alkoholservering.</p>
+      <p>Innehav, bruk och försäljning av narkotika är förbjudet på hela området.</p>
+      <p>Hög berusningsgrad accepteras inte, oavsett substans. Den som stör andra eller är en risk för sig själv får tillsägelse, och kan avvisas från festivalen.</p>
+      <p>Prata med en trygghetsvärd eller någon annan i personalen om du eller någon annan behöver hjälp.</p>
       <h2>Klanglandet i samarbete med Event Sweden</h2>
       <p>Uthyrning av tält, golv, möbler, staket och sanitet. Mer information på <a href="https://eventswed.se/" target="_blank" rel="noopener noreferrer">eventswed.se</a> eller via telefon på 070-822 02 03.</p>
       <enhanced:img src="$lib/images/sponsors/eventsweden.png" alt="Event Sweden" class="funding" loading="lazy" />

@@ -126,6 +126,10 @@
     <p>Hundar är välkomna om de är kopplade.</p>
   </div>
   <div>
+    <h2>Alkohol & droger</h2>
+    <p>Klanglandet är en kulturfestival och inte en krog eller klubb. Festivalen har ingen alkoholservering, därav får egen dryck tas med om detta önskas. Olagliga substanser och hög berusningsgrad accepteras inte. Här kan du läsa hela vår <a href="/om-oss/#alkohol-och-drogpolicy" class="link-inline">alkohol- och drogpolicy</a>.</p>
+  </div>
+  <div>
     <h2>Biljetter</h2>
     <p>Ett begränsat antal Early Bird-biljetter släpps till reducerat pris. Därefter gäller ordinarie pris.</p>
     <p>Först till kvarn gäller.</p>
