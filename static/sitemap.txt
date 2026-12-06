@@ -1,4 +1,5 @@
-https://klanglandet.se
-https://klanglandet.se/festival
-https://klanglandet.se/om-oss
-https://klanglandet.se/kontakt
+https://klanglandet.se/
+https://klanglandet.se/festival/
+https://klanglandet.se/konstbrigaden/
+https://klanglandet.se/om-oss/
+https://klanglandet.se/kontakt/
