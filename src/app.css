@@ -109,16 +109,13 @@ a:hover {
 .link,
 .link-inline {
   color: var(--yellow);
-  transition: border 0.3s, color 0.3s;
+  transition: color 0.3s;
   cursor: pointer;
-  border-left: 1px solid var(--blue);
-  border-right: 1px solid var(--blue);
   padding: 0 .5rem;
 }
 
 .link-inline {
   text-decoration: underline;
-  border: none;
   transition: none;
   padding: 0;
 }
@@ -126,15 +123,6 @@ a:hover {
 .link:hover,
 .link-inline:hover {
   color: var(--pink);
-  border-left: 1px solid transparent;
-  border-right: 1px solid transparent;
-}
-
-/* Footer.css previously carried this unscoped override, which (being a plain
-   global import) applied to every .link on the site, not just the footer's.
-   Kept global here to preserve that existing visual behavior. */
-.link {
-  border: none !important;
 }
 
 img {
