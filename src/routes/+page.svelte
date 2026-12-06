@@ -23,7 +23,7 @@
         {#if $isDesktop}
           <div class="landing-page__cta">
             <a
-              href="https://billetto.se/e/klanglandet-festival-2026-biljetter-1808122"
+              href="https://billetto.se/e/klanglandet-2027-biljetter-2098225?bref=eyJzIjoiYmlsbGV0dG8iLCJtIjoiYmlsbGV0dG8iLCJjIjoiZmluZCIsImNvIjoiM1NFIiwidCI6MTc5NjU1Mjc1M30%3D"
               target="_blank"
               rel="noopener noreferrer"
               class="landing-page__link"

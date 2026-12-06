@@ -2,7 +2,7 @@
   let { children } = $props();
 
   function navigate() {
-    window.open('https://billetto.se/e/klanglandet-festival-2026-biljetter-1808122', '_blank');
+    window.open('https://billetto.se/e/klanglandet-2027-biljetter-2098225?bref=eyJzIjoiYmlsbGV0dG8gYWR2ZXJ0aXNpbmciLCJtIjoiYmlsbGV0dG8iLCJjIjoic2hhcmUiLCJjbyI6IjItZXAtU0UiLCJ0IjoxNzk2NTUyNzkxfQ%3D%3D', '_blank');
   }
 </script>
 
