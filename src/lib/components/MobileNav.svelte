@@ -7,7 +7,7 @@
   let { toggle } = $props();
 </script>
 
-<section class="mobile-nav__container">
+<section id="mobile-nav" class="mobile-nav__container">
   <nav class="mobile-nav" in:fadeScale={{ duration: 500 }}>
     {#each mainNav as link}
       <a

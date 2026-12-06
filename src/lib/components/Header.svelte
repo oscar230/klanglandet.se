@@ -7,10 +7,36 @@
   let isOpen = $state(false);
 
   function toggleMenu() {
-    document.body.style.position = isOpen ? 'static' : 'fixed';
     isOpen = !isOpen;
   }
+
+  // Lock page scroll while the mobile menu is open. The cleanup also runs if
+  // the header is destroyed with the menu open (e.g. browser Back), so the
+  // page can never stay locked.
+  $effect(() => {
+    if (!isOpen) return;
+    const scrollY = window.scrollY;
+    const { position, top, width } = document.body.style;
+    Object.assign(document.body.style, { position: 'fixed', top: `-${scrollY}px`, width: '100%' });
+    return () => {
+      Object.assign(document.body.style, { position, top, width });
+      window.scrollTo(0, scrollY);
+    };
+  });
+
+  // The menu only exists below the desktop breakpoint; close it if the
+  // window is resized past it.
+  $effect(() => {
+    const desktop = window.matchMedia('(min-width: 1025px)');
+    const closeOnDesktop = (event) => {
+      if (event.matches) isOpen = false;
+    };
+    desktop.addEventListener('change', closeOnDesktop);
+    return () => desktop.removeEventListener('change', closeOnDesktop);
+  });
 </script>
+
+<svelte:window onkeydown={(event) => event.key === 'Escape' && (isOpen = false)} />
 
 <header class="header">
   <div class="header__section">
