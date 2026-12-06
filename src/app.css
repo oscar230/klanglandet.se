@@ -77,6 +77,11 @@ a:hover {
   color: var(--yellow);
 }
 
+:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 4px;
+}
+
 .link,
 .link-inline {
   color: var(--yellow);
