@@ -6,10 +6,32 @@
   import BuyButton from '$lib/components/BuyButton.svelte';
 
   const instagramLink = 'https://www.instagram.com/klanglandet/';
+  const eventJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Event',
+    name: 'Klanglandet Festival 2027',
+    startDate: '2027-07-16',
+    endDate: '2027-07-18',
+    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+    location: {
+      '@type': 'Place',
+      name: 'Östanås',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Östanås 610',
+        postalCode: '655 98',
+        addressLocality: 'Molkom',
+        addressCountry: 'SE',
+      },
+    },
+    organizer: { '@type': 'Organization', name: 'Klanglandet', url: 'https://klanglandet.se/' },
+    image: 'https://klanglandet.se/og-image.jpg',
+    url: 'https://klanglandet.se/festival/',
+  };
   const billettoLink = 'https://billetto.se/e/klanglandet-2027-biljetter-2098225';
 </script>
 
-<Seo title="Festivalen" description="Klanglandet Festival 2027, 16-18 juli i Östanås, Värmland. Musik, dans, gemenskap och kreativitet – mitt i naturen." path="/festival/" />
+<Seo title="Festivalen" description="Klanglandet Festival 2027, 16-18 juli i Östanås, Värmland. Musik, dans, gemenskap och kreativitet – mitt i naturen." path="/festival/" jsonLd={eventJsonLd} />
 
 <div class="the-festival-page">
   <Header />
