@@ -21,7 +21,7 @@
   <BuyButton>Köp biljetter</BuyButton>
   <figure class="mobile-nav__logo">
     <a href="/" onclick={toggle}>
-      <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandets logotyp, en rund bild med blommor och sol" />
+      <enhanced:img src="$lib/images/logo-round.png" alt="Klanglandet, till startsidan" />
     </a>
   </figure>
 </section>
