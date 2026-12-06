@@ -58,7 +58,7 @@
       <BuyButton>Köp biljetter</BuyButton>
       <div>
         <h2>Musik & Workshops</h2>
-        <p>Artister eller workshops presenteras på <a href={INSTAGRAM_URL} aria-label="Länk till instagram" class="link-inline">Instagram</a>.</p>
+        <p>Artister eller workshops presenteras på <a href={INSTAGRAM_URL} class="link-inline">Instagram</a>.</p>
       </div>
       <div>
         <h2>Mat och aktiviteter</h2>
