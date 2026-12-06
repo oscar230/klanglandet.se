@@ -53,11 +53,9 @@
   }
 
   .watermark {
-    position: absolute;
-    padding-bottom: 1rem;
-    right: 1rem;
+    padding: 0 1rem 1rem;
     font-size: .8rem;
-    opacity: .3;
+    opacity: .6;
     font-style: italic;
     text-align: right;
   }
