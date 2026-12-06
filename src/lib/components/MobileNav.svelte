@@ -29,6 +29,7 @@
 <style>
   .mobile-nav__container {
     height: 100vh;
+    height: 100dvh;
     position: absolute;
     left: -1rem;
     top: -1rem;
@@ -59,7 +60,7 @@
   }
 
   .mobile-nav :global(.active) {
-    color: var(--pink)
+    color: var(--pink);
   }
 
   .mobile-nav__container :global(.buy-button) {
