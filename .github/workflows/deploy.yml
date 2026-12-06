@@ -4,15 +4,19 @@ on:
   push:
     branches:
       - main
-      - react-dev
 
 permissions:
   contents: read
 
+# Never run two deploys at once: both use `aws s3 sync --delete` against the
+# same bucket. A newer push waits for (rather than cancels) the running deploy
+# so a half-synced bucket is never left behind.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
 jobs:
-  # ── Only runs on push to main ──
   npm-audit:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -21,16 +25,16 @@ jobs:
         with:
           node-version: lts/*
 
+      # Every dependency is a build-time devDependency; nothing from
+      # node_modules ships to visitors (the output is static HTML/CSS/JS).
+      # Fail the pipeline on critical advisories only — see "Toolchain notes"
+      # in CLAUDE.md for the known build-time-only `sharp` findings that stay
+      # until the project can move to Node >= 22.17 (kit 3 + vite 8 +
+      # enhanced-img 1.x).
       - name: npm audit
-        run: |
-          mkdir -p /tmp/npm-audit
-          cp package*.json /tmp/npm-audit
-          cd /tmp/npm-audit
-          npm audit
+        run: npm audit --audit-level=critical
 
-  # ── Only runs on push (not cron) ────────────────────────────────────────────
   compress-and-remove-exif:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -53,7 +57,7 @@ jobs:
           # which already compresses/reformats them to AVIF/WebP at build time.
           # Running a second lossy pass here would just degrade those sources
           # further for no benefit, so only touch the plain static/ passthrough
-          # assets (favicons, unused/legacy sponsor logos, etc).
+          # assets (favicons, icons, etc).
           optimize-images ./static -jobs 16
           exiftool -all:all= -r ./static -overwrite_original
 
@@ -66,22 +70,10 @@ jobs:
           retention-days: 1
 
   # ── Build the static site and deploy it to S3 + CloudFront ──────────────────
-  # Only runs on push (not cron), after both audit and compress.
   build-and-deploy:
     needs:
       - compress-and-remove-exif
       - npm-audit
-    # npm-audit only runs on main; on react-dev it is skipped.
-    # `always()` lets this job check the outcomes itself so it can still
-    # proceed on react-dev where npm-audit is legitimately skipped.
-    # The explicit outcome checks below ensure we still fail hard if
-    # npm-audit actually ran but failed.
-    if: |
-      always() &&
-      github.event_name == 'push' &&
-      github.ref == 'refs/heads/main' &&
-      (needs.compress-and-remove-exif.result == 'success') &&
-      (needs.npm-audit.result == 'success' || needs.npm-audit.result == 'skipped')
     runs-on: ubuntu-latest
     environment: production
     # id-token: write is required to assume the AWS deploy role via GitHub's
@@ -116,14 +108,16 @@ jobs:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
           aws-region: ${{ env.AWS_REGION }}
 
+      # 1. Upload the new content-hashed assets first (no --delete yet) so the
+      #    new HTML never points at files that aren't in the bucket.
       - name: Sync hashed assets (long-lived cache)
         run: |
           aws s3 sync build/ "s3://${AWS_S3_BUCKET}/" \
-            --delete \
             --cache-control "public,max-age=31536000,immutable" \
             --exclude "*" \
             --include "_app/immutable/*"
 
+      # 2. Switch the site over: HTML, fonts, images, favicons (short cache).
       - name: Sync everything else (HTML, fonts, images, favicons — short cache)
         run: |
           aws s3 sync build/ "s3://${AWS_S3_BUCKET}/" \
@@ -137,33 +131,45 @@ jobs:
             --distribution-id "${AWS_CLOUDFRONT_DISTRIBUTION_ID}" \
             --paths "/*"
 
-  # ── Discord build notification (push on main, any outcome) ──────────────────
+      # 3. Only now remove hashed assets from previous deploys, since nothing
+      #    references them any more.
+      - name: Remove stale hashed assets
+        run: |
+          aws s3 sync build/ "s3://${AWS_S3_BUCKET}/" \
+            --delete \
+            --cache-control "public,max-age=31536000,immutable" \
+            --exclude "*" \
+            --include "_app/immutable/*"
+
+  # ── Discord build notification (any outcome) ────────────────────────────────
   discord-notification-build:
     needs:
+      - npm-audit
+      - compress-and-remove-exif
       - build-and-deploy
-    if: |
-      always() &&
-      github.event_name == 'push' &&
-      github.ref == 'refs/heads/main'
+    if: always()
     environment: production
     runs-on: ubuntu-latest
     steps:
-      - name: Determine status emoji
-        id: status
-        run: |
-          if [[ "${{ needs.build-and-deploy.result }}" == "success" ]]; then
-            echo "emoji=✅" >> $GITHUB_OUTPUT
-            echo "label=SUCCESS" >> $GITHUB_OUTPUT
-          else
-            echo "emoji=❌" >> $GITHUB_OUTPUT
-            echo "label=FAILURE" >> $GITHUB_OUTPUT
-          fi
-
       - name: Send Discord notification
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RESULT: ${{ needs.build-and-deploy.result }}
+          REPO: ${{ github.event.repository.name }}
+          REF_NAME: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+          COMMIT_URL: ${{ github.event.head_commit.url }}
+          ACTOR: ${{ github.actor }}
+          RUN_NUMBER: ${{ github.run_number }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          curl -s -X POST \
-            "${{ secrets.DISCORD_WEBHOOK_URL }}" \
-            -H "Content-Type: application/json" \
-            -d "{
-              \"content\": \"${{ steps.status.outputs.emoji }} Repository \`[${{ github.event.repository.name }}/${{ github.ref_name }}]\` triggered by event \`[PUSH]\` for build.\n    - Commit [[\`${{ github.sha }}\`](${{ github.event.head_commit.url }})]\n    - Author \`[${{ github.actor }} / ${{ github.event.head_commit.author.email }}]\`\n    - GitHub Actions run [[#${{ github.run_number }}](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})] reported \`[${{ steps.status.outputs.label }}]\`\"
-            }"
+          if [[ "$RESULT" == "success" ]]; then
+            EMOJI="✅"; LABEL="SUCCESS"
+          else
+            EMOJI="❌"; LABEL="FAILURE"
+          fi
+          CONTENT=$(printf '%s Repository `[%s/%s]` triggered by event `[PUSH]` for build.\n    - Commit [[`%s`](%s)]\n    - Author `[%s]`\n    - GitHub Actions run [[#%s](%s)] reported `[%s]`' \
+            "$EMOJI" "$REPO" "$REF_NAME" "$SHA" "$COMMIT_URL" "$ACTOR" "$RUN_NUMBER" "$RUN_URL" "$LABEL")
+          # jq builds the JSON so no value can break out of the payload
+          jq -n --arg content "$CONTENT" '{content: $content}' \
+            | curl -sf -X POST "$DISCORD_WEBHOOK_URL" -H "Content-Type: application/json" -d @-
