@@ -11,7 +11,7 @@ This is a small, static marketing/festival site for Klanglandet. There is no bac
 
 ## Conventions
 
-- Shared UI lives in `src/lib/components/*.svelte` (`Header`, `Footer`, `MobileNav`, `BuyButton`, `Curve`, `FadeIn`, `SocialMedia`, `Seo`). Reuse these instead of duplicating markup/CSS across pages. If a new piece of UI is used on more than one route, make it a component here.
+- Shared UI lives in `src/lib/components/*.svelte` (`Header`, `Footer`, `MobileNav`, `BuyButton`, `Curve`, `FadeIn`, `SocialMedia`, `Seo`, `ContentPage`). Reuse these instead of duplicating markup/CSS across pages. If a new piece of UI is used on more than one route, make it a component here.
 - Routes live in `src/routes/**/+page.svelte`, one folder per URL segment (SvelteKit file-based routing). The 404/catch-all page is `src/routes/+error.svelte`.
 - `Footer` is rendered once, globally, from the root `src/routes/+layout.svelte`. `Header` is **not** global — it's imported per-page (every page except the landing page, which has its own simpler inline header).
 - Fonts, favicons, manifest, `robots.txt`, `sitemap.txt`, and the few images that need no processing (currently just the Konstbrigaden `logo.svg`) live in `static/` and are referenced by absolute path (e.g. `/fonts/...`, `/images/konstbrigaden/logo.svg`). Vite copies these through untouched — don't move something into `src/` unless it actually needs processing. Delete unused images instead of parking them in `static/` (git history keeps them).
