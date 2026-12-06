@@ -1,5 +1,5 @@
 <script>
-  import { page } from '$app/stores';
+  import { page } from '$app/state';
   import { isDesktop } from '$lib/device.js';
   import BuyButton from './BuyButton.svelte';
   import MobileNav from './MobileNav.svelte';
@@ -28,7 +28,7 @@
     {#if $isDesktop}
       <nav class="header__nav">
         {#each navLinks as link}
-          <a href={link.href} class={$page.url.pathname === link.href ? 'active' : ''}>{link.label}</a>
+          <a href={link.href} class={page.url.pathname === link.href ? 'active' : ''}>{link.label}</a>
         {/each}
       </nav>
     {/if}

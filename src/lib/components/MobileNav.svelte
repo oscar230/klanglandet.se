@@ -1,5 +1,5 @@
 <script>
-  import { page } from '$app/stores';
+  import { page } from '$app/state';
   import { fadeScale } from '$lib/transitions.js';
   import BuyButton from './BuyButton.svelte';
 
@@ -18,7 +18,7 @@
       <a
         href={link.href}
         onclick={toggle}
-        class={$page.url.pathname === link.href ? 'active' : ''}
+        class={page.url.pathname === link.href ? 'active' : ''}
       >{link.label}</a>
     {/each}
   </nav>
