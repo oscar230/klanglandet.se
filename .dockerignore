@@ -1,3 +1,7 @@
+*.md
+.github
+node_modules
+build
 .svelte-kit
 .git
 .vscode
